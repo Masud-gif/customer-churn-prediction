@@ -1,0 +1,3021 @@
+customer_id,age,gender,city,signup_year,subscription_type,tenure_months,monthly_spend,num_orders,support_tickets,payment_method,satisfaction_rating,discount_used,churn
+1072,26,Female,sylhet,2023,Premium,10.0,34.6,7,1,COD,5.0,1,0
+1822,26,Male,Rajshahi,2021,Standard,36.0,40.26,6,0,Credit Card,3.0,1,0
+178,39,Female,Sylhet,2021,Standard,5.0,23.83,6,1,credit card,1.0,1,0
+1025,29,Female,Dhaka,2024,Premium,22.0,40.54,7,1,CC,1.0,0,0
+2133,36,Male,Rajshai,2024,Premium,27.0,5.0,5,0,debit card,5.0,0,0
+160,22,Female,Sylhet,2021,Premium,20.0,9.6,5,1,Debit Card,4.0,1,0
+2012,45,Male,rajshahi,2022,Basic,12.0,5.0,8,0,DC,5.0,0,0
+2514,21,Male,dhaka,2023,Basic,13.0,29.52,5,1,Credit Card,5.0,0,1
+1037,24,Female,Chattogram,2024,Basic,8.0,57.03,9,1,E-Wallet,4.0,0,0
+138,24,Male,Dhaka ,2024,Standard,1.0,32.38,3,0,Credit Card,5.0,0,0
+2311,49,Male,Chittagong,2021,Standard,28.0,23.3,7,0,CC,5.0,0,1
+2072,26,Male,Rajshahi,2023,Basic,9.0,11.76,6,1,E-Wallet,4.0,1,1
+1463,43,Male,Chittagong,2023,Standard,1.0,49.3,6,0,Credit Card,3.0,1,1
+2458,60,Female,Dhka,2024,Standard,7.0,78.09,9,1,creditcard,3.0,1,1
+1059,28,Other,DHAKA,2024,Standard,22.0,38.59,10,1,Credit Card,4.0,1,0
+2622,33,Male,khulna,2022,Basic,1.0,68.31,2,2,creditcard,5.0,0,1
+466,28,Female,chattogram,2024,Standard,1.0,19.99,2,0,CC,2.0,0,0
+1848,53,Male,Dhaka,2024,Basic,8.0,26.79,7,1,Cash on Delivery,5.0,0,1
+621,43,Female,Chittagong,2024,Basic,1.0,42.47,5,2,creditcard,4.0,0,1
+470,58,Male,rajshahi,2023,Basic,35.0,29.06,5,2,Ewallet,3.0,0,0
+275,65,Female,silhet,2024,Standard,11.0,26.94,6,2,Debit Card,4.0,1,0
+1738,51,Female,Dhka,2023,Basic,21.0,7.54,8,1,DC,3.0,0,0
+143,67,Female,Khulna,2021,Basic,15.0,41.69,4,0,ewallet,,0,1
+2678,28,Male,Chittagong,2022,Standard,21.0,15.65,2,1,Ewallet,5.0,0,0
+1213,57,Male,Dhka,2023,Premium,2.0,53.24,2,0,E-Wallet,4.0,1,0
+2464,51,Male,DHAKA,2022,Basic,4.0,27.06,5,1,ewallet,4.0,0,1
+832,56,Male,SYLHET,2024,Basic,16.0,47.42,15,3,e-wallet,4.0,0,1
+2256,27,Female,Dhka,2021,Standard,1.0,33.55,6,1,Credit Card,5.0,1,0
+498,35,Male,sylhet,2024,Premium,15.0,41.88,6,1,e-wallet,1.0,0,1
+1874,18,Female,rajshahi,2023,Standard,5.0,28.39,6,2,Credit Card,3.0,0,0
+897,64,Male,silhet,2022,Basic,11.0,47.82,4,0,COD,3.0,1,0
+1100,22,Other,rajshahi,2024,Standard,29.0,39.21,18,0,creditcard,4.0,1,0
+270,46,Female,Khlna,2024,Basic,2.0,23.59,8,3,DC,1.0,0,1
+958,26,Male,ctg,2021,Standard,20.0,33.87,4,3,Debit Card,5.0,1,0
+1868,61,Female,Khulna,2024,Basic,5.0,13.9,5,1,ewallet,1.0,0,1
+1061,28,Female,dhaka,2023,Premium,15.0,11.42,2,1,creditcard,1.0,0,0
+2969,43,Female,DHAKA,2023,Standard,33.0,39.09,5,1,Debit Card,2.0,0,0
+2279,24,Female,silhet,2023,Basic,20.0,16.34,9,0,Credit Card,3.0,0,1
+2598,69,Female,Dhaka,2024,Standard,8.0,30.75,9,3,ewallet,4.0,1,0
+1451,42,Female,Dhka,2023,Standard,20.0,53.27,5,1,Credit Card,4.0,0,0
+907,62,Male,silhet,2022,Basic,8.0,28.94,8,0,credit card,1.0,0,1
+15,44,Male,Sylhet,2024,Standard,1.0,47.38,8,0,DC,4.0,1,0
+884,57,Male,Rajshahi,2023,Basic,4.0,12.7,5,1,e-wallet,5.0,0,1
+1967,63,Male,Chattogram,2024,Standard,36.0,48.28,7,0,credit card,1.0,0,0
+1817,30,Female,khulna,2024,Basic,6.0,50.3,8,1,COD,5.0,0,0
+1859,46,Female,sylhet,2021,Standard,16.0,25.98,4,2,DC,5.0,1,0
+1779,69,Female,Dhka,2024,Premium,8.0,42.07,7,0,Credit Card,2.0,0,1
+2472,50,Male,dhaka,2023,Basic,14.0,35.39,5,3,creditcard,4.0,0,1
+918,31,Male,Dhaka,2022,Basic,12.0,48.75,4,0,e-wallet,3.0,0,1
+1608,66,Male,chattogram,2021,Basic,8.0,,8,3,credit card,5.0,0,0
+1248,50,Female,Khulna,2024,Basic,11.0,59.26,7,1,Credit Card,2.0,0,0
+1823,36,Female,Chittagong,2024,Basic,22.0,52.56,5,0,cod,3.0,0,0
+845,40,Male,Dhaka,2021,Standard,48.0,46.68,4,2,DC,4.0,0,0
+1689,44,Female,Chattogram,2022,Standard,13.0,26.05,5,2,ewallet,2.0,1,0
+568,31,Female,chattogram,2021,Basic,2.0,32.0,8,1,DC,1.0,1,1
+1741,68,Female,ctg,2021,Standard,6.0,5.0,6,2,e-wallet,2.0,0,0
+2225,27,Male,Dhaka,2022,Standard,10.0,38.29,5,1,Credit Card,1.0,0,1
+2744,26,Female,Khlna,2021,Basic,16.0,43.0,5,1,E-Wallet,5.0,1,0
+1516,49,Female,sylhet,2021,Basic,8.0,19.28,5,2,creditcard,5.0,1,1
+1574,42,Male,chattogram,2023,Basic,7.0,44.14,6,0,COD,4.0,1,0
+2121,38,Male,dhaka,2021,Standard,2.0,25.85,2,1,CC,1.0,0,0
+2014,51,Male,chattogram,2023,Basic,1.0,32.19,4,0,ewallet,2.0,1,1
+1454,67,Female,Khlna,2023,Standard,42.0,37.32,9,1,Credit Card,5.0,1,0
+2609,48,Female,DHAKA,2023,Basic,27.0,39.93,7,0,creditcard,3.0,1,0
+2163,50,Female,dhaka,2022,Basic,25.0,28.62,5,1,Debit Card,1.0,1,0
+2847,50,Male,DHAKA,2022,Basic,19.0,16.5,5,0,credit card,1.0,0,1
+2532,20,Male,dhaka,2023,Standard,1.0,47.38,5,0,Credit Card,2.0,0,1
+1716,68,Female,silhet,2022,Standard,15.0,29.75,9,0,Ewallet,4.0,0,0
+2966,51,Female,Khulna,2023,Premium,11.0,39.35,9,0,CC,3.0,1,0
+1203,58,Female,SYLHET,2022,Basic,11.0,44.54,5,0,Credit Card,5.0,0,0
+2277,60,Male,SYLHET,2022,Basic,8.0,28.6,4,1,Debit Card,3.0,0,0
+1527,28,Female,Rajshai,2024,Standard,5.0,21.85,5,3,DC,1.0,1,1
+2340,31,Female,DHAKA,2024,Basic,1.0,22.8,6,1,COD,1.0,0,1
+670,22,Female,dhaka,2024,Premium,46.0,22.95,5,1,COD,3.0,0,0
+2336,36,Female,sylhet,2023,Basic,8.0,27.32,9,3,COD,5.0,0,1
+2563,55,Female,Khlna,2024,Standard,13.0,51.73,5,0,DC,2.0,0,1
+2997,41,Female,Dhaka,2023,Standard,1.0,,9,0,Cash on Delivery,1.0,1,0
+1961,63,Male,Chattogram,2021,Standard,8.0,29.33,7,0,Credit Card,1.0,0,0
+432,27,Female,Khulna,2022,Basic,4.0,22.8,6,1,Credit Card,4.0,0,0
+297,30,Other,ctg,2023,Standard,21.0,36.39,7,1,Debit Card,3.0,1,0
+1252,54,Female,SYLHET,2023,Premium,1.0,42.98,4,3,Credit Card,1.0,1,1
+2427,39,Other,sylhet,2023,Basic,16.0,23.95,5,3,ewallet,2.0,0,1
+1999,24,Female,Rajshahi,2024,Premium,29.0,37.51,7,0,DC,3.0,0,1
+1241,57,Male,Chattogram,2024,Standard,46.0,40.59,4,2,creditcard,1.0,0,0
+2750,28,Female,Dhaka,2024,Basic,11.0,61.8,8,1,cash on delivery,5.0,0,0
+1862,44,Male,dhaka,2023,Basic,9.0,29.63,5,1,,1.0,1,1
+2397,34,Male,Rajshahi,2023,Basic,38.0,40.83,3,2,Debit Card,4.0,1,0
+2789,68,Male,Dhaka,2023,Standard,28.0,58.55,10,0,CC,2.0,0,1
+1583,43,Male,dhaka,2022,Standard,1.0,43.52,8,0,debit card,3.0,0,1
+1104,32,Female,dhaka,2022,Basic,21.0,5.0,9,1,E-Wallet,4.0,1,1
+2455,47,Male,chattogram,2022,Standard,3.0,33.05,6,1,COD,4.0,0,1
+1339,47,Male,Dhaka ,2023,Standard,3.0,30.5,7,0,Debit Card,2.0,1,1
+1014,44,Female,Sylhet,2022,Basic,12.0,21.33,12,3,Cash on Delivery,3.0,1,0
+229,51,Male,Khulna,2023,Standard,31.0,59.68,5,2,ewallet,2.0,0,0
+1712,53,Male,Rajshahi,2023,Premium,4.0,54.32,10,0,Ewallet,2.0,0,0
+1491,50,Female,SYLHET,2023,Standard,10.0,45.01,5,2,creditcard,5.0,1,1
+1185,46,Female,DHAKA,2022,Basic,17.0,23.07,6,0,cod,5.0,0,0
+1630,19,Other,Rajshahi,2024,Premium,20.0,55.51,5,1,Credit Card,5.0,0,0
+314,61,Male,DHAKA,2023,Premium,3.0,58.96,4,1,CC,,1,1
+1098,58,Female,DHAKA,2022,Premium,13.0,6.97,3,1,credit card,1.0,1,1
+1116,34,Male,Dhka,2021,Standard,13.0,27.73,2,3,creditcard,1.0,0,0
+1680,60,Female,Dhaka,2023,Standard,15.0,22.62,4,2,e-wallet,5.0,0,1
+2671,47,Female,Khulna,2023,Basic,22.0,20.26,7,0,credit card,5.0,1,0
+2886,18,Male,Dhaka,2022,Premium,10.0,43.02,5,2,Credit Card,4.0,0,1
+351,40,Male,Dhaka ,2023,Premium,4.0,5.0,10,1,debit card,2.0,0,1
+2625,22,Female,rajshahi,2024,Premium,14.0,34.0,8,0,creditcard,1.0,0,1
+577,18,Female,Rajshahi,2024,Standard,7.0,22.84,3,0,Credit Card,5.0,1,0
+2791,62,Male,chattogram,2023,Premium,27.0,27.01,1,3,cod,4.0,0,0
+170,61,Female,ctg,2022,Basic,4.0,52.95,6,1,Ewallet,4.0,1,0
+948,40,Female,Dhka,2022,Standard,10.0,27.73,9,1,Credit Card,3.0,0,0
+272,68,Male,sylhet,2021,Standard,4.0,19.25,7,1,Ewallet,2.0,1,0
+530,25,Female,Chittagong,2024,Standard,21.0,36.96,7,0,ewallet,3.0,1,0
+570,51,Female,Chittagong,2024,Standard,13.0,55.23,6,1,Credit Card,5.0,0,0
+499,28,Male,Chattogram,2023,Basic,17.0,39.62,9,2,creditcard,3.0,0,1
+2119,59,Male,rajshahi,2023,Basic,7.0,47.55,6,2,DC,2.0,1,1
+2257,20,Male,Dhaka,2022,Standard,2.0,43.21,8,4,Debit Card,1.0,0,1
+2815,27,Female,Chittagong,2021,Standard,15.0,53.94,3,1,Debit Card,4.0,0,0
+2782,39,Male,Dhka,2023,Standard,7.0,25.88,7,1,Cash on Delivery,3.0,0,0
+1234,47,Female,Rajshahi,2024,Basic,10.0,20.15,9,3,CC,3.0,1,0
+1214,42,Male,DHAKA,2023,Standard,25.0,30.98,9,1,CC,3.0,1,0
+2369,56,Female,dhaka,2024,Basic,1.0,30.62,9,0,e-wallet,5.0,1,0
+1099,39,Male,Dhaka,2024,Premium,12.0,,8,0,debit card,3.0,0,1
+1870,60,Male,SYLHET,2021,Standard,3.0,35.58,3,1,Debit Card,4.0,1,0
+634,68,Male,Rajshahi,2023,Basic,5.0,39.56,5,1,CC,4.0,1,0
+937,66,Male,DHAKA,2024,Standard,19.0,38.98,7,1,CC,4.0,0,0
+1803,21,Female,Khulna,2023,Standard,30.0,32.74,3,2,creditcard,1.0,1,0
+964,41,Female,Dhaka,2024,Standard,23.0,85.49,10,1,DC,3.0,1,0
+1138,25,Female,chattogram,2024,Basic,14.0,21.38,8,2,Debit Card,2.0,0,0
+2446,69,Female,ctg,2022,Standard,2.0,29.78,5,0,ewallet,4.0,1,0
+57,18,Female,ctg,2022,Standard,10.0,44.9,8,1,CC,1.0,0,1
+271,65,Male,sylhet,2023,Basic,14.0,22.87,3,5,e-wallet,4.0,1,1
+281,21,Male,Dhaka,2024,Standard,9.0,17.8,8,2,,5.0,1,1
+1984,19,Female,Sylhet,2023,Standard,12.0,18.62,7,0,creditcard,1.0,0,1
+2958,23,Male,DHAKA,2021,Standard,10.0,21.05,8,1,E-Wallet,4.0,1,0
+360,39,Male,DHAKA,2022,Premium,6.0,58.81,8,0,debit card,3.0,0,0
+2883,49,Other,sylhet,2024,Basic,11.0,27.06,14,0,DC,2.0,0,0
+869,64,Female,Rajshahi,2021,Standard,1.0,39.58,7,2,e-wallet,2.0,0,1
+1860,46,Other,rajshahi,2022,Basic,7.0,35.69,4,2,DC,5.0,1,1
+1212,37,Female,Dhaka ,2021,Basic,4.0,23.5,6,1,Credit Card,2.0,0,1
+1704,52,Female,Chittagong,2024,Basic,42.0,5.0,4,2,creditcard,1.0,1,0
+1316,30,Male,Khlna,2023,Premium,8.0,30.16,5,2,debit card,2.0,0,1
+1087,30,Female,Sylhet,2024,Standard,5.0,33.86,5,1,creditcard,1.0,0,1
+58,25,Female,rajshahi,2024,Basic,14.0,35.88,4,0,Credit Card,5.0,1,1
+2236,25,Male,DHAKA,2024,Basic,5.0,31.96,8,0,cash on delivery,5.0,1,1
+1597,53,Male,Dhaka ,2022,Premium,28.0,,11,1,DC,,0,0
+2543,35,Male,dhaka,2022,Premium,9.0,48.79,4,1,creditcard,2.0,0,1
+1843,52,Male,Chattogram,2021,Standard,10.0,60.08,8,0,creditcard,1.0,1,1
+1534,21,Male,Khlna,2024,Premium,1.0,80.35,4,1,e-wallet,1.0,1,0
+895,35,Male,,2022,Basic,15.0,54.8,11,1,creditcard,4.0,0,0
+2781,32,Male,Rajshahi,2024,Basic,1.0,30.56,10,3,Ewallet,3.0,0,0
+1160,39,Male,Rajshai,2021,Basic,8.0,33.68,10,2,Debit Card,2.0,1,0
+2571,45,Male,SYLHET,2022,Standard,8.0,43.23,9,0,E-Wallet,3.0,1,0
+2026,24,Male,DHAKA,2023,Standard,18.0,47.47,4,3,E-Wallet,1.0,0,1
+1434,25,Female,Khulna,2023,Standard,2.0,52.15,9,1,debit card,5.0,0,0
+954,27,Male,Dhaka,2023,Standard,2.0,5.0,5,2,DC,4.0,0,1
+1333,43,Female,Sylhet,2022,Standard,39.0,53.6,4,0,creditcard,2.0,0,0
+1841,37,Female,Dhaka,2024,Premium,24.0,13.6,2,2,E-Wallet,4.0,1,0
+2894,25,Male,Rajshai,2023,Basic,13.0,26.31,5,0,Cash on Delivery,,1,1
+591,44,Female,khulna,2024,Basic,2.0,56.03,10,3,E-Wallet,2.0,1,1
+2345,55,Female,Chattogram,2024,Standard,1.0,37.61,5,2,e-wallet,5.0,1,1
+2765,18,Male,sylhet,2022,Basic,12.0,34.63,5,0,DC,3.0,0,1
+1910,21,Female,Dhaka,2024,Standard,19.0,44.87,5,1,CC,3.0,0,0
+2507,37,Other,SYLHET,2023,Standard,5.0,28.32,6,2,DC,1.0,1,1
+2897,21,Male,ctg,2021,Premium,48.0,44.17,5,0,credit card,5.0,1,0
+2103,69,Female,sylhet,2024,Standard,19.0,25.79,8,1,CC,4.0,0,0
+2304,50,Female,dhaka,2024,Basic,8.0,43.03,8,2,,1.0,1,1
+915,44,Female,sylhet,2023,Standard,23.0,53.95,4,0,Debit Card,2.0,1,0
+1189,65,Male,silhet,2023,Premium,3.0,40.1,6,1,creditcard,2.0,0,1
+768,18,Female,Dhaka ,2024,Basic,22.0,30.52,7,0,COD,5.0,0,0
+2795,69,Female,Rajshai,2021,Standard,2.0,29.35,3,2,e-wallet,3.0,1,0
+91,61,Male,chattogram,2023,Basic,5.0,45.05,6,0,,1.0,1,0
+1271,69,Male,Dhka,2021,Premium,47.0,,2,2,E-Wallet,3.0,1,0
+1609,45,Female,Khulna,2023,Basic,13.0,43.14,3,0,DC,4.0,0,0
+812,59,Male,Chittagong,2021,Basic,8.0,52.81,2,0,credit card,3.0,1,0
+2218,28,Male,Khlna,2023,Premium,7.0,35.26,5,0,CC,5.0,1,1
+2742,57,Male,Khlna,2023,Premium,13.0,26.37,5,1,Debit Card,4.0,0,1
+477,26,Female,DHAKA,2024,Basic,4.0,53.37,4,1,ewallet,3.0,0,1
+255,29,Female,khulna,2024,Standard,15.0,59.83,4,1,debit card,1.0,1,1
+2475,62,Other,dhaka,2022,Standard,22.0,30.82,6,0,ewallet,1.0,1,1
+722,40,Male,Khulna,2023,Basic,2.0,29.15,7,2,credit card,2.0,1,1
+2271,51,Male,Chattogram,2023,Premium,11.0,44.23,9,1,CC,4.0,1,0
+1049,62,Male,Dhka,2021,Standard,2.0,29.97,6,1,creditcard,2.0,0,0
+2493,20,Female,Chittagong,2024,Basic,5.0,35.16,11,0,COD,1.0,0,1
+1691,57,Male,sylhet,2021,Standard,17.0,18.29,6,1,CC,3.0,0,0
+2390,21,Female,khulna,2024,Standard,34.0,67.52,5,0,CC,5.0,1,0
+1782,18,Male,DHAKA,2024,Premium,8.0,56.17,3,1,E-Wallet,3.0,0,0
+2984,65,Male,Dhka,2023,Standard,14.0,10.88,5,1,Credit Card,5.0,0,0
+674,44,Male,Chattogram,2023,Basic,28.0,47.59,5,2,credit card,3.0,0,0
+2301,58,Male,sylhet,2024,Basic,21.0,47.57,9,0,e-wallet,4.0,0,1
+606,60,Male,Dhka,2023,Standard,4.0,23.89,5,1,CC,4.0,0,0
+1726,59,Male,khulna,2024,Basic,10.0,24.23,12,0,Debit Card,1.0,1,1
+1934,51,Female,Dhaka ,2023,Basic,48.0,22.02,10,6,creditcard,1.0,0,0
+2550,34,Female,Chattogram,2023,Standard,48.0,35.87,7,2,e-wallet,2.0,0,0
+1128,20,Male,Dhaka ,2023,Basic,16.0,46.48,7,1,Credit Card,3.0,1,0
+1603,64,Female,Dhka,2024,Basic,12.0,5.0,5,2,credit card,4.0,0,0
+865,30,Male,Dhka,2022,Basic,11.0,47.5,6,1,debit card,2.0,1,0
+2641,51,Female,Dhaka,2023,Basic,42.0,26.55,5,3,Debit Card,2.0,0,0
+686,67,Female,rajshahi,2024,Basic,7.0,60.23,7,2,cod,5.0,1,0
+26,37,Female,Chattogram,2022,Standard,1.0,38.37,9,2,Cash on Delivery,1.0,0,0
+1287,31,Female,chattogram,2024,Standard,38.0,55.85,7,0,CC,2.0,0,0
+1807,28,Female,Dhaka,2023,Premium,25.0,24.15,2,1,CC,3.0,0,1
+617,53,Female,Khlna,2022,Basic,6.0,33.93,4,0,Ewallet,3.0,1,1
+1939,55,Female,DHAKA,2023,Standard,8.0,34.84,6,2,Credit Card,5.0,1,0
+2540,51,Female,Khulna,2023,Standard,1.0,65.34,7,0,DC,5.0,1,1
+2143,32,Male,dhaka,2022,Basic,4.0,44.98,10,0,creditcard,2.0,1,1
+171,46,Female,Dhaka,2024,Basic,4.0,50.93,2,0,CC,3.0,0,1
+280,42,Male,chattogram,2021,Premium,1.0,47.79,2,0,cash on delivery,3.0,0,0
+348,24,Female,Rajshahi,2022,Basic,10.0,23.25,2,2,Debit Card,1.0,0,1
+1430,34,Male,Khlna,2023,Premium,2.0,36.88,7,2,debit card,2.0,0,0
+1593,44,Female,Dhaka ,2024,Basic,12.0,22.62,9,1,COD,1.0,0,0
+2871,26,Female,Dhaka ,2021,Basic,24.0,35.59,5,1,E-Wallet,5.0,0,0
+706,63,Male,Dhaka ,2022,Premium,9.0,,4,0,cod,4.0,0,1
+1119,37,Female,Chittagong,2023,Standard,15.0,17.93,9,0,Ewallet,5.0,0,0
+2712,31,Female,sylhet,2024,Premium,24.0,23.77,5,2,cod,4.0,1,0
+110,68,Male,rajshahi,2023,Standard,6.0,49.71,6,1,Cash on Delivery,5.0,1,0
+51,46,Male,Rajshai,2023,Basic,7.0,6.08,7,0,e-wallet,3.0,1,0
+2949,39,Female,chattogram,2023,Basic,21.0,40.64,4,0,creditcard,2.0,0,0
+857,50,Female,Dhka,2024,Standard,8.0,18.55,4,1,CC,2.0,0,0
+2988,66,Male,DHAKA,2021,Basic,15.0,29.52,3,2,creditcard,2.0,0,0
+1294,57,Male,Rajshahi,2024,Standard,5.0,10.92,1,1,Ewallet,1.0,0,0
+2792,35,Male,Dhka,2023,Basic,3.0,41.65,5,0,credit card,4.0,0,1
+2636,41,Female,ctg,2021,Standard,10.0,5.0,3,0,debit card,5.0,0,0
+403,44,Male,SYLHET,2023,Basic,26.0,58.95,2,2,Credit Card,3.0,0,0
+207,27,Male,silhet,2022,Standard,1.0,24.19,7,0,CC,5.0,0,1
+805,61,Female,Dhka,2021,Premium,1.0,22.6,1,1,debit card,1.0,1,1
+2140,57,Male,DHAKA,2023,Premium,5.0,62.91,8,0,cod,4.0,0,0
+375,25,Female,Sylhet,2023,Basic,18.0,54.61,5,0,credit card,5.0,1,0
+1041,64,Male,dhaka,2021,Standard,2.0,49.25,6,4,Credit Card,4.0,0,1
+692,63,Male,sylhet,2023,Premium,46.0,19.56,6,2,CC,2.0,0,0
+2049,61,Male,Dhka,2023,Premium,4.0,,8,0,DC,1.0,0,1
+632,45,Male,SYLHET,2023,Standard,2.0,21.61,8,1,credit card,,1,0
+1319,19,Male,Rajshai,2021,Premium,3.0,40.65,5,0,E-Wallet,4.0,1,0
+274,32,Male,rajshahi,2024,Basic,19.0,,10,2,CC,1.0,0,1
+1524,68,Male,Dhka,2023,Basic,16.0,28.59,3,1,e-wallet,3.0,1,1
+1536,20,Male,Dhaka ,2024,Basic,1.0,25.64,5,1,e-wallet,5.0,0,1
+556,39,Female,DHAKA,2023,Basic,20.0,33.23,5,0,ewallet,3.0,1,0
+1858,35,Female,Rajshahi,2021,Standard,2.0,21.24,2,0,COD,5.0,0,0
+817,29,Female,Rajshai,2021,Standard,21.0,12.94,3,0,debit card,3.0,1,0
+705,19,Male,Rajshai,2022,Basic,13.0,33.3,4,2,e-wallet,1.0,1,0
+236,25,Male,khulna,2022,Basic,11.0,52.99,5,1,E-Wallet,4.0,0,1
+167,39,Female,chattogram,2022,Standard,5.0,50.39,3,1,Credit Card,1.0,0,1
+194,58,Male,Chittagong,2024,Premium,6.0,35.03,6,2,cash on delivery,2.0,0,0
+639,35,Male,Dhaka,2024,Basic,6.0,15.22,6,0,Ewallet,4.0,1,1
+451,68,Male,Khlna,2023,Standard,8.0,16.9,7,0,creditcard,4.0,1,1
+783,55,Male,ctg,2023,Basic,4.0,32.43,5,0,Cash on Delivery,3.0,0,1
+2473,23,Male,dhaka,2023,Standard,25.0,31.01,8,0,E-Wallet,3.0,0,1
+1792,37,Female,Rajshahi,2023,Basic,14.0,29.96,8,1,CC,1.0,0,0
+1473,26,Female,dhaka,2023,Standard,48.0,53.42,7,2,Ewallet,5.0,0,0
+2117,33,Female,Sylhet,2024,Basic,6.0,47.27,8,0,E-Wallet,1.0,1,0
+2962,28,Female,Chattogram,2023,Basic,9.0,43.48,4,2,e-wallet,4.0,0,1
+1508,19,Male,Chittagong,2023,Basic,12.0,62.08,7,1,Ewallet,1.0,1,1
+2768,39,Male,ctg,2024,Standard,16.0,42.06,8,0,credit card,1.0,1,1
+1778,42,Male,silhet,2022,Premium,3.0,18.88,6,1,CC,2.0,0,1
+113,47,Female,Khulna,2023,Basic,8.0,55.13,8,0,Ewallet,2.0,1,0
+358,50,Female,khulna,2023,Basic,4.0,51.2,4,1,cash on delivery,2.0,0,1
+2807,41,Male,Dhaka,2023,Basic,18.0,21.17,5,1,cash on delivery,2.0,1,1
+1754,39,Male,DHAKA,2022,Basic,13.0,48.15,4,0,cash on delivery,1.0,0,1
+710,22,Male,Dhaka,2024,Premium,31.0,47.72,12,2,DC,3.0,1,0
+2091,34,Female,DHAKA,2022,Standard,10.0,28.8,7,2,Debit Card,2.0,0,1
+1496,22,Male,Dhka,2023,Premium,9.0,28.74,7,4,credit card,5.0,1,1
+1898,43,Male,Rajshai,2023,Standard,5.0,43.23,5,1,ewallet,5.0,1,1
+2977,52,Male,Rajshahi,2024,Basic,37.0,28.43,6,1,credit card,4.0,1,0
+210,61,Other,Rajshahi,2023,Standard,16.0,35.23,1,3,cod,5.0,0,1
+1371,18,Male,Rajshahi,2024,Basic,8.0,24.61,5,1,ewallet,2.0,1,0
+1336,35,Male,Dhaka ,2022,Basic,21.0,25.72,7,2,DC,3.0,0,0
+1324,51,Female,DHAKA,2024,Premium,4.0,24.89,5,1,Credit Card,4.0,0,0
+2615,51,Male,Khlna,2023,Standard,23.0,39.88,8,1,creditcard,1.0,0,0
+828,52,Male,Dhaka ,2022,Basic,10.0,23.25,4,0,cash on delivery,1.0,1,1
+2891,65,Male,Sylhet,2024,Standard,7.0,60.28,5,1,ewallet,3.0,1,0
+2573,45,Female,DHAKA,2024,Standard,2.0,31.02,9,3,E-Wallet,2.0,1,1
+645,49,Female,sylhet,2023,Basic,3.0,44.16,5,1,COD,3.0,0,0
+912,57,Male,rajshahi,2021,Standard,11.0,46.37,4,0,creditcard,2.0,0,1
+2108,66,Female,Chattogram,2022,Basic,7.0,35.92,12,0,cod,5.0,0,0
+1993,19,Male,silhet,2024,Premium,35.0,9.91,13,0,DC,4.0,1,0
+97,32,Female,Khlna,2022,Standard,1.0,47.37,3,3,Credit Card,3.0,0,0
+1325,19,Male,chattogram,2022,Premium,25.0,59.97,3,0,ewallet,3.0,1,1
+2731,65,Male,rajshahi,2023,Premium,5.0,51.1,9,2,DC,5.0,0,0
+852,42,Female,Rajshai,2022,Standard,3.0,46.31,5,1,COD,2.0,1,1
+119,56,Female,Rajshai,2024,Premium,32.0,26.32,4,1,Debit Card,3.0,0,0
+1780,56,Male,Chattogram,2024,Standard,6.0,52.38,2,2,Credit Card,1.0,1,1
+52,25,Male,Dhaka,2023,Standard,3.0,25.56,3,2,Credit Card,5.0,0,0
+643,29,Male,SYLHET,2022,Basic,6.0,48.49,8,1,DC,3.0,0,0
+580,24,Male,dhaka,2021,Basic,19.0,32.84,8,1,debit card,5.0,0,0
+1265,47,Female,sylhet,2024,Premium,5.0,32.64,4,0,debit card,3.0,1,1
+6,41,Female,silhet,2023,Standard,5.0,28.79,4,1,CC,5.0,0,0
+1097,69,Male,rajshahi,2021,Standard,6.0,52.5,6,0,e-wallet,4.0,0,0
+2554,36,Female,Dhaka ,2024,Standard,1.0,16.83,5,1,E-Wallet,5.0,1,0
+486,66,Male,Chittagong,2024,Basic,13.0,33.59,7,1,CC,5.0,0,1
+1236,48,Male,Dhka,2021,Premium,8.0,42.15,11,0,Ewallet,2.0,1,0
+2756,67,Female,rajshahi,2023,Premium,5.0,37.3,7,2,E-Wallet,3.0,1,0
+724,61,Male,Rajshahi,2022,Standard,32.0,32.93,8,2,debit card,1.0,1,0
+782,46,Female,Chattogram,2021,Premium,11.0,26.72,6,2,cod,3.0,1,0
+48,49,Male,DHAKA,2021,Standard,8.0,5.0,4,2,Debit Card,1.0,0,1
+163,59,Male,Dhka,2024,Standard,25.0,42.02,9,1,E-Wallet,1.0,1,0
+2895,22,Female,Khulna,2022,Standard,3.0,31.22,8,0,Debit Card,3.0,0,1
+601,18,Male,Dhaka,2022,Standard,8.0,59.4,9,1,CC,2.0,1,0
+1202,63,Male,rajshahi,2024,Premium,6.0,,11,2,Credit Card,3.0,0,1
+2970,67,Male,ctg,2023,Basic,10.0,20.39,6,1,cod,2.0,1,1
+1444,62,Female,Rajshahi,2021,Basic,35.0,57.77,4,1,CC,1.0,0,1
+1143,65,Female,Rajshai,2024,Standard,18.0,55.57,7,1,creditcard,5.0,1,1
+989,36,Female,rajshahi,2021,Standard,2.0,26.05,8,2,credit card,3.0,0,1
+1017,37,Male,khulna,2022,Basic,25.0,34.91,7,0,,1.0,0,0
+2317,59,Male,Rajshahi,2021,Premium,28.0,46.06,8,0,cash on delivery,4.0,1,0
+2341,47,Male,Rajshai,2023,Basic,11.0,42.64,5,2,creditcard,5.0,0,0
+1170,38,Male,Dhaka ,2022,Standard,48.0,45.93,3,2,cash on delivery,5.0,0,0
+1959,54,Male,Dhka,2022,Basic,10.0,59.53,6,0,Ewallet,1.0,1,1
+1892,56,Female,chattogram,2022,Premium,11.0,37.12,3,1,Debit Card,2.0,0,0
+2852,65,Male,Chattogram,2023,Standard,7.0,5.0,6,0,Credit Card,3.0,0,0
+1291,56,Male,silhet,2023,Basic,13.0,37.47,8,1,ewallet,,1,1
+2777,25,Male,Dhaka,2024,Basic,20.0,74.88,6,4,ewallet,1.0,1,1
+738,34,Male,Khulna,2021,Basic,7.0,35.3,11,0,CC,1.0,1,0
+2635,57,Female,DHAKA,2022,Standard,17.0,40.71,4,0,creditcard,3.0,1,0
+2289,57,Female,Khulna,2021,Basic,2.0,46.3,6,1,ewallet,5.0,0,0
+2723,59,Other,dhaka,2024,Premium,14.0,47.89,4,0,cash on delivery,4.0,0,1
+906,63,Female,Rajshai,2024,Standard,13.0,19.7,4,0,credit card,3.0,1,1
+2428,58,Female,Dhaka,2021,Standard,30.0,28.13,7,3,CC,1.0,1,0
+416,20,Male,Rajshai,2021,Basic,12.0,21.16,6,0,ewallet,5.0,1,1
+457,42,Female,dhaka,2021,Premium,15.0,19.58,7,5,cash on delivery,1.0,1,0
+1389,51,Female,Chittagong,2024,Standard,5.0,52.83,8,4,Cash on Delivery,1.0,0,1
+187,53,Male,Dhaka,2024,Basic,37.0,31.72,4,1,cash on delivery,2.0,1,1
+1794,34,Male,rajshahi,2022,Premium,35.0,35.08,3,1,ewallet,3.0,1,0
+124,25,Male,Rajshahi,2021,Premium,16.0,59.94,7,0,Debit Card,3.0,1,0
+2120,19,Female,dhaka,2022,Premium,1.0,60.97,3,0,COD,3.0,1,0
+2190,39,Male,Chattogram,2021,Basic,2.0,24.3,2,0,Debit Card,2.0,0,1
+2628,64,Female,Chattogram,2022,Standard,14.0,32.04,5,2,Cash on Delivery,1.0,0,1
+976,24,Male,DHAKA,2024,Premium,1.0,32.87,5,1,COD,2.0,1,1
+1190,64,Female,Khlna,2024,Standard,16.0,43.59,8,0,Credit Card,2.0,0,1
+2494,18,Female,rajshahi,2024,Basic,2.0,27.78,6,4,Debit Card,3.0,1,1
+264,67,Female,rajshahi,2023,Basic,12.0,20.14,7,1,Ewallet,2.0,1,0
+2519,64,Other,chattogram,2021,Standard,4.0,33.4,14,1,cash on delivery,1.0,1,0
+137,30,Other,Dhka,2021,Standard,7.0,62.43,9,1,CC,4.0,0,0
+293,48,Female,chattogram,2022,Basic,30.0,32.91,6,2,creditcard,3.0,0,1
+1232,40,Female,Dhaka ,2022,Standard,1.0,54.57,8,3,creditcard,4.0,0,0
+996,25,Male,Dhaka,2024,Basic,47.0,42.09,6,0,CC,5.0,0,0
+89,30,Female,Dhka,2023,Basic,14.0,47.35,7,1,creditcard,5.0,1,0
+2356,37,Female,Rajshai,2021,Basic,36.0,45.66,9,1,credit card,1.0,1,1
+850,69,Other,rajshahi,2023,Basic,12.0,27.41,8,1,cod,4.0,1,0
+2717,63,Male,Sylhet,2021,Standard,23.0,24.53,4,3,creditcard,3.0,0,0
+2965,48,Male,Dhka,2022,Standard,1.0,7.93,4,1,E-Wallet,5.0,1,1
+1599,26,Male,Chattogram,2022,Standard,11.0,24.13,5,1,debit card,4.0,1,0
+1469,55,Male,SYLHET,2022,Basic,16.0,48.97,5,1,ewallet,1.0,0,0
+261,46,Male,Khlna,2022,Basic,29.0,40.39,3,1,DC,3.0,1,1
+1288,59,Female,dhaka,2023,Basic,3.0,24.75,8,1,E-Wallet,5.0,0,0
+219,51,Female,Khulna,2024,Premium,1.0,10.61,8,1,Credit Card,2.0,1,0
+1073,41,Female,Dhaka ,2023,Basic,11.0,38.27,8,0,Credit Card,1.0,0,1
+834,68,Male,Chattogram,2021,Basic,30.0,45.65,7,1,Ewallet,3.0,0,0
+322,57,Male,rajshahi,2022,Standard,22.0,35.71,11,1,COD,5.0,1,0
+562,47,Female,dhaka,2021,Basic,15.0,26.94,2,1,e-wallet,4.0,1,0
+2884,23,Male,Chattogram,2021,Premium,29.0,31.06,2,2,ewallet,4.0,0,0
+2280,52,Female,silhet,2023,Basic,18.0,33.14,7,0,credit card,4.0,1,0
+823,32,Female,Chittagong,2021,Standard,5.0,38.1,6,1,cash on delivery,3.0,1,1
+2583,36,Female,Rajshahi,2024,Standard,1.0,17.4,5,1,CC,5.0,1,1
+2155,33,Male,Rajshahi,2023,Standard,48.0,5.0,6,1,debit card,1.0,0,0
+75,55,Female,chattogram,2021,Standard,9.0,10.13,4,0,debit card,5.0,0,1
+1137,61,Female,Rajshai,2021,Standard,14.0,44.2,7,1,Cash on Delivery,4.0,1,1
+1290,58,Female,dhaka,2023,Standard,2.0,31.19,8,1,CC,3.0,1,1
+2454,25,Male,Dhaka,2023,Premium,20.0,25.88,8,0,debit card,4.0,0,1
+1282,21,Male,DHAKA,2022,Standard,1.0,42.81,5,0,CC,1.0,1,1
+1009,38,Male,chattogram,2021,Basic,12.0,42.43,1,0,debit card,1.0,1,0
+1330,53,Male,Rajshai,2022,Standard,7.0,50.48,8,0,debit card,1.0,0,0
+866,63,Male,silhet,2023,Standard,4.0,39.09,5,2,credit card,1.0,0,1
+2874,43,Female,silhet,2022,Standard,2.0,5.0,6,0,credit card,4.0,1,0
+41,21,Female,Chittagong,2024,Basic,13.0,51.96,9,0,Debit Card,3.0,1,1
+1394,34,Male,Rajshahi,2023,Basic,15.0,21.09,11,0,Credit Card,4.0,1,1
+2696,35,Male,chattogram,2023,Premium,26.0,57.09,7,1,CC,2.0,1,0
+1790,52,Male,SYLHET,2023,Basic,7.0,30.94,6,0,CC,5.0,1,0
+414,68,Female,SYLHET,2023,Basic,31.0,38.44,7,1,CC,4.0,0,0
+827,19,Male,sylhet,2021,Basic,1.0,15.91,6,2,DC,5.0,1,1
+1654,50,Male,Sylhet,2023,Premium,29.0,46.36,7,1,credit card,1.0,1,0
+1821,68,Female,silhet,2023,Basic,8.0,26.83,8,1,debit card,3.0,1,0
+30,66,Male,Dhaka,2023,Basic,37.0,41.23,6,2,CC,1.0,1,1
+2229,52,Female,Chattogram,2023,Premium,22.0,31.27,6,0,creditcard,2.0,0,0
+149,33,Other,silhet,2024,Standard,4.0,29.73,3,0,Debit Card,2.0,1,0
+1548,20,Male,Sylhet,2023,Basic,14.0,20.07,4,1,CC,3.0,0,1
+1810,43,Other,DHAKA,2024,Premium,34.0,45.22,6,2,Credit Card,4.0,0,0
+892,67,Male,Chattogram,2022,Premium,18.0,37.09,7,0,credit card,5.0,0,0
+1724,20,Male,rajshahi,2024,Premium,7.0,42.85,10,2,debit card,5.0,0,1
+2527,29,Other,Sylhet,2023,Basic,7.0,41.13,7,0,cod,4.0,0,0
+2251,53,Female,SYLHET,2023,Standard,14.0,18.41,4,1,CC,5.0,0,0
+2513,47,Male,sylhet,2022,Standard,1.0,33.75,2,0,debit card,5.0,0,0
+2343,32,Female,Chittagong,2023,Basic,10.0,13.15,4,1,cash on delivery,2.0,0,0
+1207,23,Male,Dhaka,2022,Basic,5.0,52.31,3,1,debit card,3.0,1,0
+201,52,Female,khulna,2021,Premium,10.0,27.24,8,0,credit card,4.0,1,0
+1415,63,Female,Chattogram,2023,Standard,1.0,37.69,5,1,debit card,2.0,1,0
+628,41,Female,silhet,2024,Standard,26.0,42.05,9,1,Debit Card,4.0,1,0
+1777,68,Male,rajshahi,2021,Basic,3.0,19.65,9,1,debit card,2.0,0,1
+2154,52,Male,,2022,Standard,13.0,29.88,5,0,creditcard,2.0,0,0
+352,67,Male,Chittagong,2022,Standard,18.0,,7,1,DC,1.0,0,1
+2144,37,Female,Dhka,2023,Standard,2.0,48.99,6,0,Credit Card,5.0,1,1
+2925,37,Male,,2024,Basic,17.0,48.46,5,1,Ewallet,1.0,0,1
+1580,60,Male,Khulna,2024,Standard,5.0,42.9,5,1,Cash on Delivery,5.0,0,0
+1161,47,Female,Rajshai,2022,Standard,2.0,47.13,8,4,Debit Card,4.0,1,1
+2538,43,Male,Sylhet,2023,Basic,3.0,31.53,6,1,DC,2.0,1,1
+713,54,Female,dhaka,2024,Premium,17.0,30.84,8,4,debit card,4.0,0,1
+575,22,Female,Dhka,2022,Premium,7.0,35.36,12,1,Ewallet,5.0,1,1
+2985,55,Male,chattogram,2022,Standard,3.0,25.95,8,1,CC,1.0,1,1
+1113,37,Male,Khulna,2022,Premium,14.0,31.71,7,0,cod,2.0,0,0
+810,18,Female,rajshahi,2022,Basic,44.0,18.06,9,1,E-Wallet,2.0,1,0
+2047,48,Male,Chattogram,2023,Basic,9.0,47.04,4,2,credit card,3.0,0,1
+341,23,Female,dhaka,2024,Basic,31.0,5.0,7,1,debit card,3.0,0,0
+1933,53,Female,Chattogram,2022,Basic,6.0,44.5,6,2,Credit Card,4.0,1,1
+485,49,Female,khulna,2022,Basic,22.0,33.05,9,0,DC,4.0,0,1
+151,30,Female,Khulna,2022,Basic,1.0,16.4,8,0,e-wallet,5.0,1,1
+2642,46,Female,sylhet,2021,Basic,20.0,50.69,8,1,debit card,4.0,0,0
+2530,67,Male,SYLHET,2022,Premium,2.0,5.0,6,1,Credit Card,3.0,1,1
+2520,42,Female,khulna,2024,Basic,3.0,32.78,10,1,Credit Card,3.0,1,1
+174,30,Male,Chittagong,2024,Premium,48.0,29.14,12,0,ewallet,5.0,1,0
+2945,39,Male,Rajshai,2021,Basic,3.0,55.21,7,1,cash on delivery,,0,0
+742,20,Female,Rajshai,2024,Basic,2.0,36.34,6,2,CC,3.0,1,1
+596,46,Male,khulna,2021,Standard,4.0,48.3,6,1,debit card,,0,0
+193,63,Male,Khlna,2023,Standard,1.0,,8,1,Ewallet,2.0,0,1
+1791,27,Male,chattogram,2023,Standard,20.0,52.84,6,0,cod,5.0,1,0
+2160,38,Male,,2023,Basic,4.0,21.6,6,1,credit card,1.0,1,0
+2697,47,Male,sylhet,2022,Standard,9.0,45.19,6,0,Cash on Delivery,5.0,0,0
+1335,40,Female,Dhka,2021,Standard,14.0,28.91,8,0,credit card,4.0,0,0
+2366,59,Male,Chittagong,2023,Standard,48.0,43.54,5,0,creditcard,2.0,0,0
+1958,47,Male,,2022,Standard,19.0,,8,1,creditcard,1.0,1,0
+1403,32,Female,silhet,2024,Basic,15.0,25.61,7,4,debit card,3.0,1,1
+2778,59,Female,Sylhet,2023,Standard,7.0,32.28,6,1,Credit Card,1.0,1,1
+2810,46,Male,khulna,2022,Premium,2.0,38.72,5,1,ewallet,5.0,0,0
+847,64,Male,Dhka,2023,Standard,6.0,21.18,6,1,ewallet,5.0,1,0
+1601,49,Other,Dhaka ,2024,Basic,2.0,16.48,2,3,Credit Card,4.0,0,1
+2075,59,Male,sylhet,2021,Premium,13.0,24.18,5,0,e-wallet,5.0,1,0
+1342,34,Male,Dhaka,2022,Premium,4.0,43.14,3,6,ewallet,5.0,0,1
+1836,38,Female,ctg,2021,Basic,1.0,19.76,10,1,CC,2.0,1,0
+1000,18,Female,Dhaka,2024,Standard,15.0,53.49,6,1,credit card,1.0,1,1
+1699,35,Female,Dhka,2022,Standard,22.0,39.39,10,2,Debit Card,3.0,0,0
+2492,37,Male,Khulna,2024,Standard,4.0,46.23,6,1,Debit Card,,0,1
+16,26,Female,sylhet,2023,Basic,3.0,27.19,7,1,CC,2.0,1,0
+2675,49,Female,rajshahi,2023,Basic,3.0,53.71,4,1,E-Wallet,1.0,0,0
+666,66,Male,ctg,2023,Basic,20.0,34.68,2,0,credit card,2.0,1,0
+81,37,Male,DHAKA,2023,Standard,32.0,8.64,11,2,Cash on Delivery,2.0,0,0
+763,39,Male,Dhka,2022,Basic,32.0,29.78,5,0,E-Wallet,2.0,0,1
+2860,31,Female,sylhet,2023,Basic,3.0,23.58,8,2,DC,3.0,0,0
+2708,35,Male,ctg,2024,Basic,14.0,44.65,7,0,E-Wallet,1.0,1,0
+2044,49,Other,Khlna,2024,Premium,19.0,5.0,8,2,COD,4.0,0,1
+739,20,Female,rajshahi,2021,Standard,13.0,57.66,6,0,E-Wallet,1.0,0,0
+1029,61,Female,Rajshai,2023,Standard,15.0,44.59,10,0,COD,,1,0
+2403,37,Male,khulna,2024,Basic,17.0,31.42,3,3,Cash on Delivery,,0,0
+1894,53,Female,chattogram,2022,Premium,33.0,45.82,11,1,Cash on Delivery,3.0,1,0
+2408,35,Female,Chittagong,2021,Standard,1.0,33.28,2,4,DC,5.0,1,1
+325,24,Male,Rajshai,2024,Standard,3.0,43.96,6,0,creditcard,2.0,0,0
+597,46,Female,Dhka,2021,Premium,1.0,50.96,7,2,credit card,2.0,1,1
+1373,24,Female,ctg,2024,Standard,31.0,23.09,5,0,Credit Card,3.0,0,1
+364,38,Female,sylhet,2024,Premium,1.0,32.15,5,1,cod,4.0,0,0
+1030,19,Male,Dhaka ,2023,Premium,21.0,6.83,9,2,credit card,4.0,1,0
+382,68,Male,Rajshai,2022,Standard,8.0,33.3,4,1,E-Wallet,1.0,0,0
+2761,26,Female,DHAKA,2024,Basic,2.0,30.94,7,1,CC,1.0,1,1
+488,66,Male,Chittagong,2023,Basic,23.0,47.47,8,1,creditcard,4.0,0,0
+221,37,Female,Rajshahi,2024,Basic,6.0,5.0,5,0,ewallet,4.0,1,0
+92,59,Female,rajshahi,2024,Standard,35.0,32.66,6,0,creditcard,1.0,0,1
+905,22,Female,Chattogram,2024,Standard,1.0,42.42,10,2,Credit Card,4.0,0,0
+1390,23,Female,ctg,2021,Standard,11.0,24.75,6,3,Debit Card,5.0,0,0
+663,50,Female,Rajshahi,2022,Basic,12.0,37.9,4,0,ewallet,4.0,1,0
+2690,50,Female,Chattogram,2024,Standard,2.0,21.28,9,2,Credit Card,5.0,0,1
+2709,34,Female,DHAKA,2024,Premium,8.0,32.57,13,1,credit card,3.0,0,0
+2239,53,Male,Khulna,2022,Basic,6.0,18.69,5,0,Ewallet,4.0,0,1
+1925,51,Male,Dhaka,2023,Basic,4.0,23.54,6,1,Debit Card,2.0,1,1
+1487,40,Female,Chattogram,2021,Standard,32.0,56.01,5,1,ewallet,5.0,0,0
+1623,59,Male,Khulna,2022,Basic,4.0,37.61,8,1,cod,2.0,1,1
+522,57,Male,Rajshahi,2022,Standard,35.0,36.66,6,1,Credit Card,5.0,0,0
+795,53,Male,chattogram,2022,Basic,22.0,43.58,8,1,cash on delivery,5.0,1,0
+2033,67,Male,Khulna,2023,Basic,19.0,5.0,8,1,Debit Card,4.0,1,1
+283,67,Female,khulna,2023,Standard,3.0,,7,0,E-Wallet,5.0,1,1
+2913,27,Male,rajshahi,2022,Basic,2.0,40.6,5,2,Cash on Delivery,5.0,0,1
+1200,28,Female,khulna,2021,Basic,3.0,24.71,4,1,DC,5.0,1,1
+1220,47,Male,Chattogram,2024,Standard,3.0,48.13,6,0,Ewallet,5.0,1,1
+2141,21,Male,ctg,2021,Basic,7.0,39.14,7,1,DC,3.0,0,0
+707,50,Female,DHAKA,2023,Basic,8.0,39.57,5,1,ewallet,5.0,1,0
+637,55,Female,Chittagong,2024,Basic,15.0,,0,0,COD,1.0,0,1
+1697,45,Female,Dhaka ,2024,Premium,11.0,31.14,5,1,DC,5.0,0,0
+1559,24,Female,ctg,2023,Standard,22.0,19.43,4,1,,3.0,1,0
+950,35,Male,ctg,2022,Standard,11.0,33.93,5,1,Credit Card,2.0,0,0
+1592,68,Male,rajshahi,2023,Basic,1.0,38.04,1,1,cod,5.0,0,1
+1386,48,Male,Khlna,2024,Basic,12.0,41.17,7,2,creditcard,1.0,1,1
+2664,61,Male,,2022,Basic,41.0,70.55,7,1,Credit Card,2.0,0,1
+2248,35,Male,chattogram,2023,Standard,9.0,47.61,6,1,cod,5.0,1,0
+23,18,Male,sylhet,2023,Basic,8.0,31.72,7,2,debit card,3.0,0,0
+2922,60,Female,dhaka,2024,Basic,16.0,47.16,6,1,debit card,1.0,1,1
+1439,66,Female,Rajshai,2022,Basic,7.0,42.83,3,0,creditcard,4.0,1,0
+1332,63,Female,khulna,2022,Basic,27.0,47.53,4,2,debit card,1.0,0,0
+2881,64,Female,Dhka,2022,Standard,3.0,26.32,6,0,debit card,4.0,1,1
+700,23,Female,sylhet,2022,Basic,5.0,23.7,6,1,ewallet,5.0,1,0
+1818,34,Female,Dhaka,2023,Standard,12.0,38.91,11,1,E-Wallet,2.0,1,0
+2127,44,Male,Rajshahi,2023,Standard,6.0,45.25,4,2,cod,2.0,1,1
+2679,35,Female,silhet,2024,Basic,26.0,35.41,6,0,debit card,4.0,0,0
+1876,36,Female,chattogram,2024,Standard,4.0,30.03,8,2,debit card,2.0,0,1
+2451,21,Female,Khulna,2021,Standard,3.0,44.97,5,1,Debit Card,4.0,0,0
+691,36,Male,Rajshai,2024,Basic,32.0,33.84,6,1,creditcard,3.0,0,0
+797,58,Male,chattogram,2024,Standard,4.0,64.62,5,0,e-wallet,4.0,0,0
+1250,62,Female,Dhaka ,2021,Standard,27.0,34.11,5,0,Credit Card,1.0,0,0
+2402,32,Female,DHAKA,2022,Standard,10.0,44.79,8,0,Credit Card,1.0,1,1
+2293,68,Male,khulna,2022,Basic,15.0,33.19,7,4,DC,3.0,0,1
+1668,37,Female,Dhaka ,2023,Standard,12.0,43.09,5,0,credit card,2.0,0,0
+482,41,Male,Khlna,2022,Standard,26.0,41.47,8,0,E-Wallet,4.0,1,0
+772,57,Male,Khulna,2024,Basic,9.0,27.07,6,1,Credit Card,1.0,1,1
+2736,43,Male,DHAKA,2024,Basic,15.0,29.79,9,4,Credit Card,5.0,0,1
+2823,23,Male,Chattogram,2024,Basic,39.0,37.57,4,1,DC,2.0,1,1
+886,32,Female,Sylhet,2024,Standard,27.0,26.07,8,1,DC,1.0,0,0
+88,34,Female,chattogram,2021,Basic,17.0,5.0,7,1,E-Wallet,5.0,0,0
+855,34,Female,Dhaka,2022,Standard,48.0,26.51,4,0,Credit Card,5.0,1,0
+1720,22,Male,DHAKA,2022,Basic,5.0,71.12,7,0,E-Wallet,3.0,0,1
+1667,46,Female,Chattogram,2023,Basic,11.0,56.92,9,0,Ewallet,1.0,1,1
+2979,67,Female,Chattogram,2022,Standard,22.0,45.71,7,1,Debit Card,4.0,0,0
+1869,18,Female,khulna,2021,Basic,14.0,48.83,4,1,Debit Card,3.0,0,0
+2921,32,Male,Dhaka,2023,Standard,19.0,26.69,2,3,Credit Card,3.0,1,0
+1805,62,Female,dhaka,2023,Basic,31.0,28.57,1,2,e-wallet,4.0,1,1
+1077,49,Female,Sylhet,2024,Standard,33.0,34.76,5,2,e-wallet,5.0,1,0
+1382,22,Male,silhet,2022,Standard,34.0,31.99,9,2,e-wallet,5.0,1,0
+347,32,Male,khulna,2021,Standard,4.0,37.85,7,3,E-Wallet,4.0,1,0
+1208,24,Female,khulna,2021,Standard,48.0,47.29,5,1,COD,1.0,1,0
+887,55,Male,DHAKA,2021,Basic,45.0,26.02,4,2,cod,2.0,1,1
+2159,59,Female,ctg,2021,Basic,15.0,26.58,3,3,cod,2.0,0,1
+1546,37,Female,ctg,2024,Standard,8.0,66.88,9,1,CC,5.0,0,0
+2920,20,Male,DHAKA,2023,Basic,48.0,59.0,9,2,Credit Card,4.0,1,0
+423,63,Female,DHAKA,2023,Basic,7.0,57.67,2,4,creditcard,1.0,0,1
+501,18,Female,rajshahi,2022,Standard,3.0,29.33,7,2,COD,2.0,0,1
+2890,21,Female,khulna,2021,Basic,9.0,43.72,7,1,Credit Card,5.0,1,0
+157,27,Male,DHAKA,2023,Basic,14.0,26.89,9,0,e-wallet,1.0,0,1
+84,39,Male,Dhaka,2023,Basic,43.0,46.3,2,1,ewallet,1.0,1,0
+177,25,Female,DHAKA,2024,Basic,10.0,20.66,9,0,e-wallet,1.0,0,1
+2030,45,Male,Khlna,2024,Standard,7.0,40.21,7,1,cash on delivery,4.0,0,0
+1618,60,Female,Chattogram,2022,Basic,3.0,38.43,3,0,credit card,5.0,0,1
+345,62,Male,Khulna,2021,Basic,24.0,33.83,9,1,creditcard,1.0,0,0
+183,36,Male,Dhaka ,2023,Basic,1.0,33.36,4,2,Cash on Delivery,2.0,1,0
+1622,46,Female,Khlna,2024,Standard,11.0,21.82,3,1,credit card,4.0,1,1
+755,22,Female,silhet,2024,Basic,48.0,73.87,4,1,credit card,1.0,0,0
+2898,64,Female,DHAKA,2024,Premium,28.0,48.01,6,0,ewallet,1.0,0,0
+1828,21,Female,khulna,2024,Basic,23.0,13.5,5,0,DC,5.0,1,0
+776,37,Male,Dhka,2023,Standard,1.0,28.35,9,2,Ewallet,1.0,0,0
+1168,38,Female,sylhet,2022,Basic,2.0,24.12,3,2,Credit Card,5.0,0,1
+2420,61,Male,Khulna,2023,Basic,1.0,15.83,1,0,e-wallet,4.0,0,1
+794,23,Male,Rajshai,2021,Standard,1.0,59.94,8,1,cash on delivery,5.0,0,1
+1375,66,Male,Dhaka,2023,Basic,32.0,32.69,7,1,creditcard,5.0,0,0
+1665,32,Female,rajshahi,2024,Standard,22.0,61.54,4,0,Cash on Delivery,2.0,1,0
+1889,33,Male,Khlna,2024,Standard,17.0,21.62,5,0,CC,4.0,1,0
+528,35,Female,Chattogram,2023,Basic,2.0,24.68,7,0,Ewallet,4.0,1,0
+2024,48,Female,Dhaka ,2022,Standard,5.0,39.2,10,1,DC,4.0,1,0
+287,29,Male,Dhaka ,2021,Standard,14.0,5.0,5,0,,3.0,1,0
+288,45,Female,Chattogram,2023,Basic,3.0,54.18,6,1,Ewallet,3.0,0,1
+408,55,Male,Dhaka ,2024,Standard,19.0,36.49,6,2,CC,4.0,0,1
+2483,65,Female,Rajshai,2023,Premium,24.0,59.96,6,1,Debit Card,2.0,0,1
+585,20,Male,DHAKA,2023,Premium,9.0,21.84,3,1,ewallet,4.0,0,0
+2869,47,Female,silhet,2023,Basic,4.0,20.45,7,2,Debit Card,1.0,0,1
+478,47,Female,Chittagong,2023,Standard,31.0,60.02,6,3,CC,2.0,1,0
+61,50,Male,Dhaka,2021,Standard,28.0,40.95,5,0,Cash on Delivery,2.0,1,0
+878,62,Female,dhaka,2024,Premium,23.0,24.32,9,3,creditcard,4.0,1,0
+2171,32,Female,dhaka,2023,Premium,41.0,46.07,11,1,cod,1.0,1,0
+2264,58,Female,rajshahi,2024,Premium,2.0,24.61,10,0,Debit Card,1.0,0,1
+353,64,Male,Dhaka,2023,Standard,32.0,41.25,4,0,Debit Card,5.0,0,1
+2826,27,Male,Khlna,2023,Standard,34.0,38.7,1,0,Debit Card,5.0,1,0
+2657,26,Male,Chattogram,2023,Premium,2.0,41.73,7,1,credit card,1.0,1,1
+2957,23,Female,rajshahi,2024,Basic,6.0,5.0,10,0,debit card,5.0,0,1
+1412,42,Female,Chattogram,2024,Standard,30.0,54.76,5,1,DC,1.0,1,0
+1718,36,Other,Rajshai,2024,Standard,1.0,32.46,8,0,Credit Card,4.0,0,0
+1001,39,Female,SYLHET,2024,Standard,4.0,55.1,3,1,debit card,1.0,0,1
+2659,30,Male,SYLHET,2024,Standard,2.0,68.33,6,2,Ewallet,5.0,0,1
+2694,58,Male,DHAKA,2023,Basic,39.0,45.41,3,1,Debit Card,1.0,1,1
+2790,50,Female,ctg,2024,Standard,21.0,34.12,5,1,e-wallet,4.0,0,0
+198,59,Other,khulna,2023,Basic,1.0,49.21,3,0,CC,2.0,0,1
+2526,65,Female,ctg,2024,Basic,29.0,27.59,4,2,credit card,1.0,0,0
+2719,62,Female,Sylhet,2023,Premium,1.0,20.84,9,0,cod,5.0,0,0
+381,63,Female,Dhaka,2022,Basic,48.0,49.52,7,0,debit card,4.0,0,0
+1426,64,Female,SYLHET,2024,Premium,12.0,32.61,4,1,Credit Card,2.0,0,1
+2786,21,Male,Dhaka ,2024,Premium,11.0,28.21,7,2,debit card,2.0,0,1
+1338,56,Female,Dhaka ,2022,Premium,19.0,33.31,9,2,credit card,5.0,0,0
+2165,35,Other,Chattogram,2024,Premium,8.0,39.17,5,1,cash on delivery,5.0,0,0
+579,27,Male,Dhaka,2022,Standard,1.0,9.67,3,2,Credit Card,5.0,0,1
+2414,56,Male,khulna,2023,Standard,4.0,23.39,9,0,E-Wallet,1.0,0,1
+1206,49,Female,DHAKA,2024,Standard,4.0,43.5,12,2,E-Wallet,4.0,0,0
+1092,53,Male,Khlna,2024,Premium,1.0,28.12,6,2,ewallet,2.0,0,1
+760,28,Female,dhaka,2023,Basic,1.0,58.33,6,3,Debit Card,3.0,1,1
+36,22,Male,rajshahi,2023,Standard,4.0,45.24,8,4,debit card,2.0,0,0
+1441,29,Female,Dhaka ,2024,Standard,2.0,49.54,2,3,DC,1.0,0,1
+2291,26,Other,rajshahi,2021,Basic,48.0,50.17,6,0,Credit Card,4.0,1,0
+1569,61,Male,Chittagong,2021,Basic,10.0,43.26,6,1,Credit Card,4.0,0,1
+2063,26,Female,ctg,2022,Premium,18.0,22.19,14,1,Credit Card,1.0,1,0
+329,60,Female,Chittagong,2023,Standard,4.0,41.13,4,1,cash on delivery,3.0,1,0
+2623,28,Female,DHAKA,2024,Standard,7.0,35.82,6,0,Ewallet,4.0,1,1
+2299,39,Male,sylhet,2023,Standard,10.0,43.59,7,3,e-wallet,4.0,0,1
+571,56,Male,Dhka,2022,Basic,13.0,49.47,5,0,ewallet,2.0,1,0
+1676,41,Male,dhaka,2024,Standard,19.0,63.52,5,2,Ewallet,4.0,0,0
+1655,33,Female,Dhaka,2022,Standard,6.0,29.39,5,1,debit card,4.0,1,1
+2637,63,Male,Dhka,2023,Basic,1.0,58.48,4,1,debit card,1.0,0,0
+703,69,Male,Dhaka,2021,Standard,7.0,39.89,6,1,DC,3.0,1,0
+1417,33,Other,dhaka,2023,Basic,5.0,40.66,12,2,ewallet,4.0,1,0
+2648,22,Female,Khulna,2022,Basic,2.0,20.25,2,0,Ewallet,5.0,1,0
+980,31,Female,Dhka,2023,Standard,6.0,52.37,6,2,debit card,4.0,0,1
+1563,47,Female,chattogram,2024,Basic,4.0,54.18,11,0,credit card,2.0,1,1
+2559,59,Female,ctg,2024,Premium,9.0,20.6,8,0,Debit Card,1.0,1,0
+2904,32,Female,Rajshai,2022,Standard,4.0,31.31,10,0,ewallet,3.0,0,1
+793,69,Female,khulna,2022,Standard,11.0,47.26,3,0,Ewallet,3.0,0,0
+1547,58,Male,Chittagong,2022,Basic,3.0,33.34,7,1,creditcard,2.0,0,0
+135,40,Female,rajshahi,2023,Standard,37.0,5.0,3,2,Debit Card,5.0,1,0
+1681,36,Male,Dhaka,2024,Basic,17.0,23.08,6,0,CC,4.0,0,0
+527,44,Male,Chittagong,2022,Premium,8.0,35.34,7,1,e-wallet,3.0,0,1
+2612,43,Female,SYLHET,2021,Basic,8.0,49.01,4,2,credit card,3.0,0,1
+613,41,Female,Dhaka,2021,Basic,4.0,45.69,2,1,debit card,1.0,0,1
+377,39,Female,ctg,2023,Standard,8.0,6.94,6,0,Ewallet,1.0,1,1
+1223,43,Female,DHAKA,2022,Basic,26.0,40.01,4,1,E-Wallet,1.0,0,0
+554,67,Male,Chattogram,2022,Basic,48.0,46.23,4,2,DC,2.0,0,0
+1260,67,Male,SYLHET,2022,Premium,1.0,53.2,10,1,debit card,3.0,0,0
+211,19,Female,Dhka,2023,Basic,6.0,45.97,9,2,ewallet,2.0,1,1
+2037,56,Male,silhet,2022,Premium,24.0,27.72,5,3,e-wallet,4.0,1,0
+156,55,Male,Dhaka ,2021,Basic,7.0,25.2,8,1,ewallet,1.0,0,1
+1982,19,Male,Rajshahi,2023,Premium,2.0,51.59,6,3,creditcard,3.0,0,1
+1359,19,Male,DHAKA,2024,Standard,6.0,53.81,9,0,Ewallet,5.0,0,0
+1164,39,Male,ctg,2023,Basic,6.0,66.94,9,2,debit card,4.0,0,0
+383,53,Female,Chattogram,2024,Premium,1.0,52.55,5,1,E-Wallet,5.0,0,0
+754,33,Male,Sylhet,2024,Basic,21.0,27.0,2,3,cod,5.0,1,0
+1887,46,Male,DHAKA,2022,Standard,8.0,33.65,4,0,DC,3.0,0,1
+2131,25,Male,ctg,2021,Basic,6.0,41.65,7,1,cod,2.0,0,1
+141,60,Male,Dhka,2022,Standard,24.0,40.49,9,1,creditcard,2.0,0,0
+1644,42,Male,ctg,2024,Basic,24.0,5.0,4,1,creditcard,1.0,0,0
+984,65,Female,DHAKA,2021,Standard,2.0,28.41,8,2,credit card,4.0,0,0
+2327,62,Male,ctg,2024,Standard,4.0,30.14,13,1,Credit Card,5.0,1,0
+2270,42,Other,ctg,2023,Premium,1.0,56.4,5,2,debit card,5.0,1,1
+2172,30,Male,,2022,Standard,5.0,53.65,8,2,ewallet,2.0,0,0
+103,61,Female,Khlna,2023,Basic,6.0,9.27,6,1,Debit Card,4.0,0,0
+651,18,Female,Dhka,2024,Standard,6.0,37.47,8,2,E-Wallet,4.0,0,0
+2435,56,Male,Khulna,2023,Standard,3.0,20.09,5,0,CC,5.0,1,0
+2216,67,Female,khulna,2023,Standard,17.0,36.86,1,4,ewallet,1.0,0,0
+2546,19,Female,Khulna,2022,Standard,19.0,21.71,9,1,credit card,3.0,1,0
+42,26,Other,chattogram,2024,Basic,48.0,,7,0,CC,4.0,0,0
+1266,53,Female,Khlna,2024,Standard,6.0,,10,1,cod,4.0,1,0
+317,39,Male,Dhka,2023,Standard,10.0,7.25,10,3,debit card,5.0,0,1
+369,65,Male,Rajshahi,2022,Basic,12.0,28.26,5,1,DC,2.0,0,0
+2704,57,Male,DHAKA,2024,Basic,30.0,52.31,3,2,DC,1.0,1,0
+735,24,Male,Chittagong,2022,Premium,5.0,36.2,12,0,ewallet,5.0,1,1
+2061,31,Female,Khlna,2021,Standard,48.0,20.92,7,1,Ewallet,1.0,1,0
+1421,51,Other,ctg,2024,Basic,4.0,41.72,7,2,CC,3.0,1,0
+993,34,Female,Sylhet,2021,Premium,30.0,22.23,4,1,Credit Card,2.0,0,0
+2487,43,Male,sylhet,2024,Premium,18.0,24.78,6,1,debit card,4.0,0,1
+2430,48,Female,Chattogram,2021,Standard,1.0,18.95,5,0,creditcard,2.0,0,1
+1638,50,Female,Dhka,2022,Standard,15.0,37.73,4,3,Debit Card,4.0,0,0
+361,24,Male,Dhka,2024,Premium,9.0,51.65,4,2,debit card,4.0,1,0
+777,40,Female,SYLHET,2023,Standard,2.0,14.31,3,1,Debit Card,4.0,0,0
+2016,48,Female,Dhka,2024,Basic,14.0,28.22,4,2,credit card,4.0,0,1
+1652,31,Male,Rajshai,2023,Basic,1.0,38.22,6,0,creditcard,4.0,0,1
+2136,56,Male,khulna,2023,Standard,24.0,30.28,8,2,CC,3.0,1,0
+2411,63,Female,ctg,2022,Premium,14.0,35.43,6,0,DC,3.0,0,1
+1558,22,Male,Khlna,2022,Standard,28.0,47.18,5,2,ewallet,5.0,0,0
+2153,65,Male,Chittagong,2024,Premium,3.0,35.78,7,0,credit card,5.0,1,0
+2521,27,Male,Khulna,2023,Standard,4.0,33.78,8,1,COD,4.0,0,0
+2238,38,Female,SYLHET,2023,Standard,21.0,44.46,8,2,E-Wallet,1.0,1,1
+32,52,Male,Khulna,2021,Basic,5.0,32.76,7,2,E-Wallet,2.0,1,1
+2025,22,Male,Dhaka,2024,Basic,27.0,54.22,6,1,cash on delivery,1.0,1,1
+422,50,Male,khulna,2023,Basic,12.0,49.96,2,0,cash on delivery,3.0,1,0
+2328,52,Male,dhaka,2024,Basic,15.0,16.43,1,0,Credit Card,4.0,0,0
+1977,40,Male,Dhaka ,2023,Premium,24.0,20.0,5,1,CC,5.0,1,0
+1183,34,Female,sylhet,2023,Basic,16.0,15.94,8,0,credit card,1.0,0,1
+2443,38,Female,DHAKA,2022,Standard,3.0,48.19,7,0,e-wallet,4.0,0,1
+1414,33,Female,Chittagong,2023,Premium,12.0,46.48,4,1,CC,4.0,1,0
+934,62,Male,Dhka,2022,Premium,29.0,53.0,5,0,cash on delivery,2.0,1,0
+1115,22,Female,DHAKA,2022,Standard,14.0,54.17,5,3,E-Wallet,5.0,0,1
+1384,65,Female,Rajshai,2024,Standard,3.0,19.48,9,2,DC,4.0,0,0
+2183,31,Female,rajshahi,2023,Premium,18.0,30.04,8,0,Ewallet,2.0,0,1
+569,53,Female,SYLHET,2024,Basic,12.0,23.11,5,1,E-Wallet,2.0,0,1
+1996,61,Male,dhaka,2023,Standard,8.0,38.26,5,1,cash on delivery,5.0,1,0
+1768,43,Female,ctg,2024,Basic,10.0,62.57,6,1,DC,1.0,0,0
+1528,35,Female,SYLHET,2021,Standard,23.0,21.57,6,0,Credit Card,4.0,0,0
+1410,64,Female,SYLHET,2022,Premium,14.0,25.93,5,1,credit card,,0,0
+1749,66,Male,Chittagong,2022,Standard,8.0,10.67,7,3,COD,1.0,1,1
+1419,19,Other,rajshahi,2022,Standard,10.0,75.52,6,0,ewallet,3.0,1,0
+1369,18,Female,DHAKA,2023,Premium,13.0,51.35,4,1,COD,2.0,0,0
+1007,27,Female,dhaka,2023,Basic,10.0,48.28,6,2,CC,2.0,1,1
+2220,57,Male,dhaka,2023,Basic,6.0,42.38,5,0,DC,2.0,0,1
+2896,59,Female,Dhaka ,2022,Premium,11.0,43.55,2,1,DC,3.0,1,0
+765,63,Male,Dhka,2021,Standard,5.0,49.32,7,1,COD,3.0,1,1
+38,27,Female,DHAKA,2024,Basic,16.0,13.11,10,1,cod,2.0,0,0
+2584,66,Male,Dhka,2022,Standard,19.0,7.7,7,0,e-wallet,1.0,1,0
+2259,20,Male,Dhka,2023,Basic,4.0,5.0,8,1,Debit Card,5.0,1,1
+196,32,Female,sylhet,2021,Standard,12.0,36.87,7,1,CC,1.0,0,1
+825,27,Male,sylhet,2021,Premium,15.0,41.28,9,0,ewallet,4.0,0,1
+2721,66,Male,Dhka,2024,Standard,22.0,18.06,1,0,ewallet,4.0,0,0
+1505,38,Male,SYLHET,2021,Basic,48.0,38.39,6,1,COD,3.0,1,0
+2568,19,Male,Dhaka ,2021,Standard,48.0,16.94,3,0,cod,5.0,1,0
+1986,55,Other,Rajshai,2021,Standard,16.0,5.0,10,1,creditcard,3.0,0,0
+169,48,Female,Dhaka ,2022,Standard,19.0,58.85,7,2,Debit Card,5.0,0,0
+2489,58,Female,ctg,2024,Basic,3.0,30.2,7,3,CC,1.0,0,0
+192,51,Male,DHAKA,2022,Basic,33.0,7.87,7,0,DC,3.0,0,0
+1117,54,Female,Chattogram,2024,Standard,14.0,57.65,11,0,Credit Card,4.0,0,0
+973,18,Male,chattogram,2024,Basic,6.0,24.18,5,1,Debit Card,3.0,0,1
+2375,68,Female,Khulna,2022,Premium,1.0,19.69,7,5,debit card,5.0,0,1
+1685,38,Male,Dhaka ,2024,Premium,18.0,35.56,6,2,Debit Card,1.0,1,1
+2963,40,Female,silhet,2022,Premium,12.0,54.88,4,1,Credit Card,5.0,1,0
+1635,67,Male,Chittagong,2021,Premium,4.0,37.55,6,0,credit card,4.0,1,0
+22,62,Female,,2022,Premium,4.0,32.55,7,1,debit card,1.0,1,0
+1775,18,Male,chattogram,2024,Premium,3.0,33.34,4,2,DC,2.0,0,1
+2102,54,Female,ctg,2021,Standard,8.0,58.44,5,0,e-wallet,5.0,0,0
+13,64,Female,DHAKA,2023,Standard,9.0,51.91,7,1,debit card,5.0,1,0
+1916,58,Female,khulna,2024,Basic,14.0,37.05,5,0,e-wallet,5.0,1,1
+2566,65,Male,Khlna,2023,Basic,20.0,42.88,7,0,Credit Card,2.0,0,0
+2752,45,Male,Dhaka,2024,Standard,9.0,43.04,5,1,cod,1.0,0,1
+1372,26,Male,Dhaka,2021,Standard,3.0,32.37,6,2,debit card,3.0,1,1
+962,18,Male,Rajshahi,2023,Basic,21.0,30.84,6,0,E-Wallet,3.0,1,1
+1226,38,Female,Khlna,2023,Standard,8.0,,4,1,debit card,2.0,1,1
+19,22,Female,ctg,2022,Standard,1.0,31.54,6,2,DC,4.0,0,0
+458,29,Female,chattogram,2023,Premium,41.0,42.32,6,0,DC,2.0,1,0
+2261,46,Other,SYLHET,2023,Basic,4.0,42.0,5,0,e-wallet,5.0,0,1
+2186,55,Male,dhaka,2022,Standard,3.0,56.47,6,1,Debit Card,2.0,0,1
+2086,43,Female,Dhaka ,2023,Premium,1.0,48.2,9,0,e-wallet,3.0,0,0
+1523,67,Other,Chittagong,2024,Standard,11.0,37.59,5,3,COD,1.0,1,1
+195,45,Female,ctg,2024,Premium,13.0,21.31,1,0,ewallet,3.0,0,1
+1422,47,Male,Chattogram,2024,Basic,7.0,14.23,6,0,Debit Card,1.0,1,1
+2504,49,Male,rajshahi,2022,Premium,7.0,39.25,6,1,credit card,3.0,0,0
+1679,63,Female,dhaka,2023,Premium,14.0,26.94,1,0,cod,1.0,1,1
+2909,39,Female,Dhaka,2023,Premium,5.0,42.48,5,0,Cash on Delivery,1.0,1,0
+1707,23,Female,Rajshahi,2022,Standard,24.0,36.41,4,0,cash on delivery,3.0,0,0
+2295,29,Other,khulna,2023,Standard,28.0,33.22,12,1,debit card,5.0,1,0
+938,58,Female,rajshahi,2023,Basic,5.0,35.61,9,1,credit card,5.0,0,1
+2184,58,Female,Dhka,2021,Premium,8.0,56.74,8,1,Ewallet,4.0,1,0
+542,58,Male,Khlna,2024,Standard,10.0,28.55,4,2,Credit Card,5.0,1,1
+2180,28,Male,dhaka,2024,Premium,2.0,34.85,6,2,debit card,1.0,1,0
+447,64,Male,DHAKA,2024,Standard,2.0,42.61,8,4,Credit Card,3.0,0,1
+2508,51,Male,rajshahi,2022,Standard,22.0,50.67,6,2,cash on delivery,2.0,0,1
+2686,27,Female,dhaka,2023,Basic,21.0,67.37,5,2,CC,1.0,0,0
+343,47,Female,Dhaka ,2024,Standard,20.0,45.52,11,2,E-Wallet,5.0,1,1
+2490,39,Female,Dhaka ,2023,Standard,19.0,75.06,7,1,creditcard,5.0,0,0
+112,21,Male,Dhaka,2023,Basic,1.0,36.35,11,1,cash on delivery,2.0,0,1
+616,45,Male,silhet,2023,Standard,16.0,48.03,7,2,e-wallet,3.0,0,1
+863,36,Other,Chattogram,2021,Premium,8.0,46.11,4,1,Ewallet,5.0,0,0
+656,62,Male,chattogram,2024,Premium,9.0,50.12,6,0,creditcard,2.0,1,1
+1257,27,Male,Chattogram,2023,Premium,12.0,29.05,3,1,Debit Card,4.0,0,0
+608,40,Male,chattogram,2021,Basic,7.0,23.1,6,3,ewallet,2.0,0,1
+161,45,Female,dhaka,2023,Basic,1.0,59.69,1,1,debit card,5.0,0,0
+1027,18,Female,SYLHET,2022,Premium,5.0,20.47,7,1,creditcard,5.0,0,1
+1619,37,Female,Khlna,2021,Standard,14.0,30.44,10,0,debit card,5.0,1,0
+615,69,Male,SYLHET,2024,Standard,16.0,55.77,9,1,debit card,1.0,1,0
+205,36,Male,DHAKA,2024,Basic,2.0,21.27,9,3,cod,1.0,1,1
+2071,19,Other,Rajshahi,2022,Standard,9.0,37.01,9,0,e-wallet,2.0,0,0
+1457,42,Female,chattogram,2024,Basic,2.0,49.25,5,3,Debit Card,4.0,1,1
+1509,32,Female,Dhaka,2022,Standard,25.0,,4,1,cod,2.0,1,0
+411,45,Female,DHAKA,2023,Basic,1.0,18.88,6,0,cod,1.0,0,1
+1079,30,Male,DHAKA,2022,Basic,31.0,48.89,7,1,Ewallet,1.0,0,0
+407,55,Male,Dhka,2024,Basic,10.0,42.68,8,2,Debit Card,4.0,1,0
+1832,46,Female,chattogram,2024,Basic,3.0,37.29,4,0,credit card,5.0,0,0
+2500,37,Male,Dhaka ,2021,Premium,7.0,34.87,9,2,DC,,0,0
+133,44,Male,chattogram,2024,Basic,6.0,23.88,5,2,ewallet,4.0,0,0
+2797,69,Male,Rajshahi,2022,Basic,42.0,30.68,8,0,Credit Card,4.0,1,0
+877,65,Male,DHAKA,2022,Premium,2.0,31.93,9,0,Credit Card,4.0,1,1
+2445,22,Female,Chittagong,2022,Premium,3.0,39.43,5,2,Debit Card,1.0,1,1
+1687,58,Male,Dhaka ,2022,Standard,6.0,24.94,3,0,Debit Card,4.0,0,0
+2587,41,Male,khulna,2024,Standard,1.0,21.08,5,1,cash on delivery,2.0,1,1
+609,61,Male,DHAKA,2023,Standard,20.0,40.99,6,1,debit card,1.0,0,1
+1331,28,Female,Chittagong,2024,Basic,8.0,47.4,2,1,Debit Card,5.0,1,0
+1853,25,Male,khulna,2024,Standard,2.0,45.99,4,0,E-Wallet,4.0,1,1
+402,50,Male,Sylhet,2023,Standard,30.0,41.21,4,2,cash on delivery,4.0,0,0
+890,45,Female,ctg,2023,Basic,15.0,5.0,4,2,CC,1.0,0,1
+2621,18,Male,Sylhet,2023,Standard,20.0,,4,2,debit card,4.0,1,0
+396,31,Female,silhet,2023,Basic,5.0,5.0,6,3,CC,5.0,0,1
+2831,32,Female,ctg,2024,Standard,10.0,44.0,5,3,Debit Card,5.0,1,0
+2357,33,Female,dhaka,2022,Standard,16.0,41.28,1,1,DC,1.0,1,0
+974,58,Female,dhaka,2024,Basic,3.0,36.41,5,0,creditcard,2.0,1,1
+2482,34,Female,Rajshai,2024,Standard,48.0,23.86,7,0,Credit Card,1.0,1,0
+654,33,Female,dhaka,2023,Basic,1.0,45.17,3,0,Credit Card,1.0,0,1
+961,64,Female,chattogram,2023,Basic,2.0,25.55,4,1,Ewallet,3.0,0,1
+107,65,Female,rajshahi,2024,Basic,12.0,6.03,5,2,debit card,1.0,1,0
+2166,22,Male,sylhet,2024,Basic,8.0,22.42,4,0,Credit Card,4.0,0,0
+1912,54,Male,Chattogram,2024,Premium,9.0,5.0,9,2,DC,5.0,0,0
+2640,64,Female,Dhaka ,2023,Premium,4.0,28.52,5,2,E-Wallet,3.0,0,0
+749,53,Female,dhaka,2022,Basic,35.0,36.26,8,0,Credit Card,3.0,0,0
+1581,54,Female,Rajshahi,2024,Basic,33.0,45.65,7,1,debit card,1.0,0,0
+2683,31,Female,Sylhet,2023,Basic,5.0,31.64,9,1,E-Wallet,5.0,0,1
+891,69,Female,rajshahi,2023,Basic,4.0,42.11,7,1,cod,3.0,1,1
+2275,19,Male,dhaka,2024,Standard,7.0,19.44,9,1,Debit Card,4.0,1,0
+1560,41,Female,silhet,2023,Basic,6.0,,5,2,e-wallet,2.0,1,1
+1166,67,Female,Chittagong,2022,Basic,23.0,37.67,7,1,Debit Card,1.0,1,1
+1084,56,Female,Khlna,2021,Basic,4.0,26.85,4,1,E-Wallet,1.0,0,1
+1180,31,Male,Sylhet,2024,Premium,1.0,30.43,8,0,debit card,1.0,0,1
+1443,27,Female,Dhaka,2023,Basic,34.0,36.13,2,0,CC,2.0,1,1
+1247,49,Female,chattogram,2023,Standard,5.0,52.94,9,3,Ewallet,3.0,0,0
+1318,29,Male,dhaka,2023,Basic,7.0,52.21,6,0,Ewallet,4.0,0,1
+1717,66,Male,Dhaka ,2023,Basic,11.0,43.87,5,0,Credit Card,1.0,1,0
+1348,52,Female,Rajshai,2021,Standard,9.0,14.2,2,1,Cash on Delivery,5.0,0,0
+56,53,Female,Khlna,2022,Premium,15.0,8.48,5,0,Credit Card,4.0,0,0
+2944,37,Female,SYLHET,2022,Basic,7.0,48.12,11,3,e-wallet,2.0,0,1
+1899,24,Male,Sylhet,2023,Premium,12.0,36.39,6,0,cod,1.0,1,0
+929,69,Female,Khulna,2023,Basic,11.0,51.03,4,0,credit card,5.0,0,0
+607,65,Female,chattogram,2024,Basic,16.0,16.97,9,0,DC,4.0,1,0
+594,38,Male,Dhka,2023,Premium,1.0,47.08,7,1,credit card,1.0,0,1
+1452,23,Female,khulna,2021,Basic,11.0,15.46,6,4,Credit Card,2.0,0,1
+2780,47,Male,Dhaka,2023,Premium,4.0,37.8,4,2,e-wallet,2.0,1,1
+1530,39,Male,Dhaka,2024,Standard,1.0,31.84,4,1,Ewallet,2.0,1,1
+586,49,Female,DHAKA,2022,Standard,18.0,39.8,5,1,Cash on Delivery,4.0,1,1
+2379,62,Female,DHAKA,2022,Basic,19.0,36.67,4,0,credit card,1.0,1,1
+2618,67,Male,SYLHET,2023,Basic,37.0,35.78,6,1,CC,2.0,1,0
+12,43,Male,khulna,2023,Standard,8.0,44.13,5,2,Ewallet,1.0,1,0
+337,42,Female,Chittagong,2022,Basic,18.0,39.49,7,1,COD,1.0,1,1
+2844,66,Female,chattogram,2022,Standard,2.0,35.03,5,0,cod,1.0,0,1
+1484,43,Male,Khulna,2024,Premium,5.0,20.18,4,1,DC,1.0,1,1
+1631,37,Female,khulna,2021,Premium,6.0,61.42,6,1,credit card,1.0,0,0
+642,47,Male,dhaka,2023,Basic,1.0,46.62,4,0,e-wallet,4.0,1,0
+2875,67,Male,Khlna,2021,Basic,4.0,59.35,5,1,ewallet,3.0,0,0
+664,57,Male,silhet,2023,Basic,18.0,27.8,2,1,debit card,5.0,0,0
+1978,64,Male,Chattogram,2024,Standard,27.0,48.79,5,1,Debit Card,4.0,0,0
+836,35,Male,Dhka,2024,Standard,12.0,20.39,3,0,CC,1.0,0,1
+1197,54,Female,Chattogram,2022,Premium,14.0,66.79,8,2,Credit Card,4.0,0,1
+2335,20,Female,Khulna,2021,Standard,12.0,42.54,7,3,DC,5.0,0,0
+1596,43,Female,Dhaka ,2022,Standard,11.0,36.31,8,1,Ewallet,2.0,0,0
+2994,37,Female,Khulna,2022,Basic,13.0,72.25,3,1,debit card,5.0,0,0
+2284,65,Female,dhaka,2024,Standard,24.0,12.64,5,2,E-Wallet,2.0,1,0
+537,46,Male,Khlna,2024,Basic,1.0,49.79,9,2,cod,5.0,0,0
+1620,22,Female,Rajshahi,2021,Standard,22.0,43.21,9,2,Credit Card,4.0,1,0
+2079,42,Male,dhaka,2024,Premium,35.0,30.01,5,3,cash on delivery,5.0,1,0
+1399,38,Female,dhaka,2023,Premium,9.0,36.29,9,2,E-Wallet,5.0,0,1
+1556,38,Female,Rajshahi,2022,Standard,11.0,37.91,3,1,e-wallet,3.0,0,0
+1318,29,Male,dhaka,2023,Basic,7.0,52.21,6,0,Ewallet,4.0,0,1
+1350,69,Male,Dhaka ,2024,Standard,8.0,38.85,5,5,credit card,5.0,0,1
+2953,23,Male,dhaka,2024,Standard,12.0,56.14,3,0,DC,3.0,1,0
+983,22,Female,sylhet,2021,Basic,16.0,24.74,4,2,cod,1.0,1,1
+2940,50,Female,Dhka,2023,Standard,20.0,34.74,8,0,debit card,3.0,0,0
+2355,21,Male,sylhet,2022,Premium,28.0,46.2,6,1,debit card,4.0,0,0
+2346,56,Female,Khlna,2023,Standard,48.0,30.73,7,1,Credit Card,1.0,0,0
+1019,31,Female,Dhaka,2024,Basic,37.0,33.12,3,1,Debit Card,3.0,1,0
+1678,64,Male,silhet,2023,Premium,5.0,54.86,7,3,Debit Card,4.0,1,1
+873,60,Female,dhaka,2023,Premium,20.0,30.05,6,1,CC,1.0,1,1
+2237,53,Male,khulna,2024,Premium,2.0,52.71,5,1,Ewallet,4.0,1,0
+736,25,Male,Khlna,2024,Basic,11.0,48.83,2,0,DC,2.0,0,0
+445,68,Female,Dhaka,2023,Standard,4.0,45.42,5,1,e-wallet,5.0,0,1
+305,48,Female,ctg,2023,Basic,3.0,29.43,8,0,creditcard,3.0,1,1
+1764,26,Female,DHAKA,2022,Basic,13.0,22.76,3,3,E-Wallet,,0,1
+2352,30,Female,Chittagong,2021,Standard,34.0,31.35,4,0,e-wallet,5.0,1,0
+2463,49,Female,Chattogram,2023,Standard,15.0,6.26,5,0,cash on delivery,4.0,0,1
+688,55,Male,Rajshahi,2024,Standard,13.0,46.68,5,1,Ewallet,4.0,1,0
+2017,53,Male,ctg,2023,Basic,21.0,78.73,5,1,ewallet,3.0,1,0
+2572,27,Female,Dhaka ,2022,Basic,28.0,49.46,4,1,debit card,1.0,1,0
+2620,48,Male,Khulna,2023,Basic,14.0,36.7,9,0,creditcard,1.0,1,1
+60,46,Male,Chattogram,2023,Premium,1.0,20.48,8,0,COD,2.0,1,1
+618,32,Female,Dhaka,2022,Basic,9.0,17.68,5,1,CC,1.0,0,1
+2233,52,Female,Chattogram,2024,Premium,9.0,32.89,4,1,CC,4.0,1,0
+1657,19,Male,Khlna,2021,Basic,35.0,34.98,4,0,COD,4.0,1,1
+1824,52,Other,silhet,2022,Premium,7.0,11.65,3,2,DC,3.0,0,1
+1486,26,Female,ctg,2022,Standard,2.0,43.46,8,0,Debit Card,2.0,1,0
+379,57,Female,Khulna,2023,Standard,42.0,52.28,5,0,E-Wallet,4.0,0,0
+223,18,Female,Khulna,2024,Basic,4.0,55.56,7,3,Debit Card,4.0,1,0
+814,51,Male,khulna,2021,Basic,16.0,47.04,10,1,CC,5.0,1,0
+2105,51,Female,khulna,2023,Basic,47.0,35.22,5,0,DC,2.0,1,1
+2068,55,Female,Dhaka,2024,Standard,11.0,36.11,7,0,e-wallet,3.0,1,0
+757,64,Female,Rajshai,2022,Standard,13.0,25.6,5,0,Ewallet,1.0,1,0
+2574,37,Female,Chittagong,2023,Premium,17.0,59.44,4,2,debit card,2.0,0,0
+483,38,Other,Khlna,2022,Basic,26.0,32.59,2,2,e-wallet,2.0,0,0
+2210,31,Male,Dhaka,2023,Basic,19.0,39.18,4,0,,2.0,1,0
+1406,24,Female,Dhaka ,2022,Premium,47.0,22.75,3,1,cod,4.0,1,0
+800,26,Male,Dhaka,2023,Basic,1.0,35.03,8,1,debit card,2.0,0,0
+2706,28,Female,sylhet,2021,Standard,1.0,30.24,4,1,Debit Card,3.0,0,1
+2488,21,Female,Khulna,2022,Standard,13.0,63.38,6,0,Cash on Delivery,1.0,1,0
+1363,35,Female,Rajshahi,2023,Basic,2.0,56.25,6,2,Debit Card,4.0,1,1
+1239,45,Female,Rajshahi,2021,Basic,6.0,62.57,7,3,Debit Card,3.0,1,0
+251,23,Male,,2023,Standard,15.0,64.63,6,1,creditcard,5.0,0,0
+1586,34,Male,DHAKA,2024,Standard,3.0,38.31,8,0,DC,4.0,0,0
+2610,29,Female,Dhka,2023,Basic,5.0,26.63,9,0,cash on delivery,1.0,0,1
+2767,18,Male,khulna,2022,Premium,48.0,60.85,4,1,e-wallet,2.0,0,1
+267,66,Male,rajshahi,2023,Basic,22.0,49.12,7,2,e-wallet,4.0,0,0
+1788,62,Female,silhet,2023,Premium,3.0,26.06,5,0,CC,2.0,1,1
+2285,63,Female,Khlna,2021,Basic,38.0,23.58,7,4,Debit Card,1.0,0,0
+2100,23,Female,dhaka,2024,Premium,5.0,22.0,8,0,creditcard,1.0,0,1
+2848,30,Female,Chittagong,2021,Standard,4.0,50.64,2,0,CC,4.0,0,1
+1507,36,Male,Chittagong,2023,Standard,5.0,5.54,7,0,E-Wallet,2.0,1,1
+2577,34,Male,ctg,2023,Basic,12.0,47.95,2,2,cash on delivery,1.0,1,1
+493,18,Female,Rajshahi,2023,Standard,9.0,45.68,10,2,Debit Card,1.0,0,1
+511,40,Female,dhaka,2024,Standard,15.0,49.3,4,0,DC,3.0,0,1
+1169,38,Female,Dhaka,2022,Standard,7.0,50.2,8,1,COD,3.0,1,0
+864,18,Female,Khulna,2021,Basic,40.0,27.72,6,0,COD,3.0,0,1
+2151,66,Female,Rajshai,2023,Premium,19.0,39.1,6,1,,1.0,0,0
+2817,54,Male,Chattogram,2023,Premium,26.0,24.16,1,2,debit card,4.0,0,1
+1951,52,Female,Rajshai,2021,Basic,4.0,,7,3,E-Wallet,4.0,1,0
+1216,55,Female,Dhka,2023,Basic,9.0,22.78,4,1,creditcard,5.0,0,1
+2002,68,Female,Dhaka,2024,Basic,42.0,6.6,9,2,Credit Card,3.0,1,0
+2170,67,Female,Chittagong,2024,Basic,2.0,51.5,9,0,Credit Card,2.0,1,1
+2092,26,Male,Khlna,2023,Standard,2.0,31.23,7,0,CC,2.0,1,1
+2001,59,Male,Khulna,2024,Standard,3.0,16.75,8,0,CC,1.0,0,0
+1686,21,Female,chattogram,2024,Premium,13.0,59.32,10,0,CC,2.0,0,1
+1303,51,Male,Chattogram,2024,Standard,6.0,18.41,5,1,e-wallet,2.0,0,1
+2080,39,Female,Dhaka ,2023,Basic,11.0,45.85,10,2,creditcard,2.0,1,1
+1476,20,Female,Rajshai,2021,Basic,12.0,77.78,7,2,cash on delivery,1.0,1,1
+2740,69,Male,Dhaka,2022,Standard,1.0,35.63,4,3,CC,4.0,1,0
+837,40,Female,khulna,2024,Premium,18.0,24.12,7,1,Ewallet,5.0,1,1
+2128,61,Female,chattogram,2024,Basic,3.0,41.05,8,2,Cash on Delivery,1.0,1,1
+298,34,Male,Dhaka,2021,Basic,43.0,,4,1,cod,4.0,1,0
+175,63,Male,Rajshai,2023,Standard,12.0,20.11,4,0,DC,5.0,1,0
+2808,22,Male,Dhaka ,2022,Premium,16.0,22.66,6,2,CC,3.0,1,0
+1152,23,Male,chattogram,2024,Standard,41.0,20.31,11,0,COD,4.0,1,0
+2854,57,Female,chattogram,2022,Premium,27.0,39.46,4,2,DC,4.0,0,0
+1194,37,Male,chattogram,2024,Standard,20.0,31.64,7,1,Debit Card,4.0,0,0
+2959,65,Female,Sylhet,2022,Basic,1.0,41.36,6,2,creditcard,5.0,0,1
+2553,46,Male,Chittagong,2024,Standard,1.0,42.7,7,0,credit card,5.0,0,1
+719,40,Female,Sylhet,2022,Basic,24.0,35.93,12,2,cash on delivery,4.0,1,0
+421,28,Female,sylhet,2024,Premium,7.0,11.51,5,2,ewallet,1.0,1,1
+2760,43,Other,Dhka,2023,Premium,33.0,26.02,6,1,Credit Card,3.0,1,0
+1033,53,Female,Dhka,2022,Basic,20.0,12.95,3,2,creditcard,2.0,0,1
+1736,29,Female,Chittagong,2023,Standard,4.0,58.72,5,4,credit card,1.0,0,0
+894,20,Female,khulna,2021,Basic,2.0,54.65,4,3,DC,5.0,1,0
+2650,54,Female,Chattogram,2021,Basic,2.0,44.28,3,1,CC,1.0,1,1
+435,54,Male,Dhaka ,2022,Premium,4.0,31.65,12,1,Debit Card,4.0,0,0
+2592,25,Female,sylhet,2024,Premium,11.0,52.2,7,3,E-Wallet,,1,0
+1533,28,Female,SYLHET,2023,Basic,11.0,38.5,8,0,Debit Card,4.0,0,1
+544,18,Female,Chittagong,2023,Basic,20.0,26.31,5,3,creditcard,3.0,0,0
+384,35,Male,Chittagong,2021,Basic,1.0,58.5,4,0,DC,4.0,1,0
+2943,30,Male,Rajshai,2023,Premium,3.0,58.23,6,2,ewallet,5.0,0,0
+291,49,Male,rajshahi,2023,Basic,13.0,5.59,5,0,ewallet,5.0,0,0
+2932,22,Male,Khlna,2024,Basic,1.0,30.71,4,0,E-Wallet,3.0,0,0
+1297,34,Female,Dhaka ,2021,Basic,48.0,6.58,5,0,Credit Card,1.0,0,0
+2876,65,Female,rajshahi,2024,Basic,2.0,45.84,9,0,CC,2.0,0,1
+2542,47,Male,Khlna,2023,Standard,1.0,22.61,7,1,ewallet,5.0,0,1
+2436,55,Female,rajshahi,2024,Basic,1.0,30.71,3,0,Cash on Delivery,2.0,0,0
+1407,65,Female,Rajshai,2021,Standard,4.0,30.65,4,1,credit card,2.0,1,1
+1931,18,Male,Khlna,2022,Basic,48.0,34.0,7,3,credit card,2.0,0,0
+1535,48,Male,Rajshai,2021,Premium,2.0,42.78,5,1,ewallet,4.0,0,1
+1809,56,Female,ctg,2023,Premium,1.0,52.74,7,1,Ewallet,3.0,0,1
+2525,28,Female,Dhaka ,2021,Basic,6.0,8.81,7,0,creditcard,3.0,1,1
+1172,32,Male,Rajshai,2024,Premium,24.0,38.21,6,1,cod,4.0,1,0
+1549,44,Male,Khlna,2023,Standard,41.0,36.34,6,1,creditcard,2.0,0,0
+2938,32,Male,Rajshahi,2023,Standard,7.0,25.08,5,0,debit card,,0,0
+1783,43,Female,Rajshahi,2023,Premium,17.0,56.26,5,1,e-wallet,4.0,1,0
+1428,21,Male,silhet,2023,Premium,3.0,58.61,3,1,Credit Card,2.0,1,1
+374,61,Male,Khlna,2024,Basic,4.0,33.18,9,4,Debit Card,1.0,0,1
+1122,33,Male,DHAKA,2023,Standard,7.0,25.74,7,2,e-wallet,3.0,1,1
+2407,68,Male,SYLHET,2022,Premium,28.0,24.61,6,2,cash on delivery,3.0,1,0
+2581,45,Female,Dhaka,2022,Standard,14.0,37.9,6,0,Credit Card,1.0,0,0
+1767,53,Male,khulna,2024,Premium,48.0,21.29,8,0,cod,3.0,1,0
+1477,39,Male,Rajshahi,2024,Premium,3.0,57.46,5,2,CC,2.0,1,1
+2432,21,Male,Dhaka ,2024,Premium,10.0,42.81,5,0,e-wallet,3.0,0,0
+1230,44,Male,dhaka,2021,Standard,12.0,47.79,7,2,Debit Card,1.0,0,1
+543,39,Male,ctg,2024,Standard,10.0,33.85,5,0,credit card,1.0,0,1
+31,18,Male,Dhaka,2022,Standard,31.0,27.33,4,0,cash on delivery,1.0,0,0
+2022,19,Female,chattogram,2022,Standard,13.0,34.38,6,1,debit card,5.0,0,0
+2927,37,Male,Dhaka ,2023,Basic,44.0,37.72,8,1,Ewallet,1.0,0,0
+1854,59,Female,Chattogram,2022,Basic,1.0,46.89,10,3,creditcard,1.0,0,1
+2132,31,Male,Khlna,2024,Premium,48.0,38.44,7,0,credit card,4.0,0,0
+2381,50,Male,Chittagong,2023,Premium,12.0,38.29,7,1,CC,3.0,1,0
+1281,45,Female,dhaka,2023,Basic,9.0,35.59,10,1,creditcard,4.0,1,1
+2260,67,Male,Dhaka ,2023,Standard,9.0,,7,2,cash on delivery,1.0,0,1
+1918,31,Male,,2021,Basic,3.0,72.42,5,1,debit card,1.0,1,1
+1728,19,Male,,2023,Premium,35.0,25.95,11,0,Debit Card,2.0,1,1
+108,41,Male,Chattogram,2023,Basic,1.0,45.96,7,1,debit card,,0,0
+380,40,Male,Rajshahi,2024,Basic,11.0,44.61,6,1,E-Wallet,4.0,0,1
+982,46,Female,Dhaka,2023,Standard,12.0,35.44,5,3,DC,,1,1
+2386,38,Female,Sylhet,2022,Standard,44.0,12.82,8,3,,3.0,1,0
+2050,49,Female,,2022,Basic,15.0,47.93,8,6,ewallet,3.0,1,1
+385,51,Male,DHAKA,2022,Standard,1.0,56.64,4,1,CC,4.0,0,0
+1683,28,Male,dhaka,2022,Standard,22.0,45.13,5,1,credit card,5.0,1,0
+1813,62,Female,Dhaka ,2024,Basic,19.0,38.04,6,2,Debit Card,1.0,0,0
+2452,48,Female,Dhaka,2022,Standard,1.0,20.27,7,4,debit card,3.0,0,1
+2531,49,Male,Khulna,2022,Standard,3.0,17.2,5,1,Debit Card,4.0,1,1
+883,50,Male,silhet,2024,Premium,1.0,51.95,8,0,COD,2.0,1,0
+611,38,Female,Khulna,2021,Standard,16.0,64.66,8,0,creditcard,1.0,0,0
+2192,44,Male,DHAKA,2024,Standard,3.0,28.68,3,0,Ewallet,3.0,0,0
+2496,45,Male,Khulna,2022,Standard,8.0,26.74,4,0,cash on delivery,5.0,0,1
+1071,66,Male,Dhaka ,2022,Basic,17.0,16.91,2,0,e-wallet,3.0,0,0
+2715,18,Male,SYLHET,2024,Standard,7.0,49.79,3,3,E-Wallet,4.0,0,1
+461,34,Female,dhaka,2022,Basic,20.0,31.97,5,0,Credit Card,5.0,0,0
+659,50,Female,Dhaka ,2022,Standard,20.0,35.86,5,2,COD,2.0,0,0
+2602,58,Male,khulna,2024,Standard,7.0,49.3,6,0,e-wallet,2.0,0,1
+2773,46,Male,Rajshahi,2024,Basic,1.0,71.15,6,1,Cash on Delivery,3.0,1,1
+299,67,Female,chattogram,2021,Premium,25.0,5.78,4,0,debit card,2.0,1,1
+2536,63,Female,Khlna,2023,Standard,10.0,36.18,3,0,debit card,5.0,0,0
+910,34,Male,Khulna,2024,Standard,7.0,52.83,5,0,Ewallet,3.0,1,0
+2201,30,Male,DHAKA,2022,Standard,2.0,33.81,10,2,creditcard,5.0,1,0
+2774,68,Male,Dhka,2023,Standard,2.0,39.51,6,1,credit card,4.0,1,0
+1233,56,Male,Rajshai,2023,Basic,28.0,46.66,7,1,creditcard,4.0,0,0
+631,40,Female,Sylhet,2023,Standard,23.0,6.83,4,1,,4.0,0,1
+1576,28,Female,Khlna,2023,Standard,12.0,34.51,8,4,ewallet,3.0,0,0
+712,30,Female,Rajshahi,2022,Premium,17.0,43.51,9,0,DC,2.0,1,0
+2320,37,Male,dhaka,2024,Premium,1.0,30.71,5,1,e-wallet,,0,1
+2588,40,Male,DHAKA,2022,Standard,21.0,22.73,5,2,DC,3.0,1,0
+1470,61,Female,Rajshai,2023,Basic,24.0,30.78,5,1,DC,2.0,0,0
+25,24,Male,Dhaka ,2021,Basic,16.0,38.44,5,0,cash on delivery,4.0,1,0
+2009,29,Male,Chattogram,2021,Standard,5.0,18.87,7,2,e-wallet,1.0,0,1
+1732,23,Male,Dhka,2021,Standard,4.0,49.77,2,0,cash on delivery,4.0,1,0
+1437,25,Male,chattogram,2023,Basic,27.0,,5,4,COD,4.0,1,0
+2914,64,Female,Chittagong,2024,Basic,14.0,32.1,8,0,Credit Card,5.0,0,0
+1460,64,Male,rajshahi,2024,Standard,16.0,42.8,8,1,CC,5.0,0,1
+801,19,Female,rajshahi,2022,Basic,1.0,48.13,4,0,credit card,1.0,0,0
+2181,51,Male,Dhaka ,2021,Standard,13.0,38.28,7,0,cash on delivery,5.0,0,0
+1518,62,Male,Sylhet,2023,Basic,5.0,41.68,5,0,debit card,4.0,1,1
+734,34,Male,SYLHET,2022,Standard,14.0,44.3,3,3,CC,2.0,0,1
+2738,18,Female,chattogram,2022,Standard,33.0,78.69,7,1,debit card,1.0,0,0
+2389,30,Male,Dhaka,2023,Basic,37.0,,3,0,debit card,1.0,1,0
+2607,55,Male,Dhaka,2021,Standard,18.0,40.89,4,2,Debit Card,5.0,1,0
+309,52,Female,Dhka,2024,Basic,3.0,17.79,3,1,CC,5.0,0,1
+2649,30,Female,DHAKA,2024,Premium,10.0,,3,0,debit card,1.0,1,0
+733,66,Male,Dhka,2022,Standard,28.0,51.44,5,0,Credit Card,3.0,0,0
+2855,69,Female,Khulna,2023,Premium,14.0,24.6,8,2,debit card,,0,0
+503,53,Female,SYLHET,2024,Standard,6.0,54.53,7,0,creditcard,5.0,0,0
+2923,26,Female,rajshahi,2021,Basic,8.0,28.8,6,3,e-wallet,3.0,1,1
+564,50,Male,Dhaka,2021,Standard,10.0,,5,0,COD,4.0,0,0
+368,29,Female,Khlna,2022,Standard,1.0,23.78,4,1,ewallet,5.0,0,1
+970,53,Male,rajshahi,2024,Premium,1.0,56.81,7,3,Ewallet,5.0,0,0
+1877,34,Male,Dhaka,2023,Basic,3.0,54.79,6,2,Credit Card,5.0,1,0
+759,62,Other,Chittagong,2024,Standard,24.0,9.15,10,1,Credit Card,1.0,1,0
+2754,37,Female,Chittagong,2023,Standard,26.0,17.43,6,2,ewallet,5.0,1,0
+879,61,Female,Dhaka,2021,Basic,1.0,17.78,5,0,debit card,3.0,0,1
+811,28,Male,Dhaka ,2024,Basic,9.0,27.84,6,2,DC,4.0,0,1
+376,25,Male,Dhka,2024,Standard,6.0,47.93,11,1,CC,1.0,0,0
+2912,41,Male,sylhet,2021,Basic,5.0,47.65,4,2,e-wallet,5.0,1,0
+308,40,Male,Dhka,2021,Standard,4.0,43.0,8,1,ewallet,2.0,0,1
+1561,33,Male,dhaka,2022,Standard,48.0,14.77,3,0,Cash on Delivery,2.0,1,0
+614,64,Female,khulna,2021,Basic,8.0,26.75,8,0,ewallet,4.0,1,1
+2743,42,Male,dhaka,2022,Premium,15.0,11.98,3,0,Credit Card,3.0,0,0
+2290,52,Male,chattogram,2023,Basic,21.0,47.25,8,1,E-Wallet,3.0,1,0
+446,40,Male,Rajshai,2024,Basic,1.0,20.79,11,0,DC,1.0,0,0
+2129,63,Other,sylhet,2023,Basic,38.0,41.51,4,2,Ewallet,,0,0
+1819,48,Male,Dhka,2023,Basic,1.0,26.46,8,1,ewallet,2.0,1,0
+2447,56,Male,Khlna,2022,Basic,14.0,41.72,2,0,credit card,5.0,1,0
+653,62,Male,Rajshahi,2023,Standard,45.0,48.21,5,1,Credit Card,2.0,1,0
+1816,57,Female,dhaka,2022,Premium,2.0,24.89,6,1,Credit Card,3.0,0,0
+2182,45,Male,Khulna,2022,Standard,10.0,35.35,8,0,Debit Card,5.0,1,0
+2315,40,Female,Dhka,2023,Standard,1.0,29.21,3,2,COD,4.0,1,0
+2197,23,Female,Rajshai,2023,Standard,7.0,57.96,5,0,CC,2.0,0,1
+1957,28,Male,Dhaka,2021,Standard,11.0,18.69,2,1,debit card,3.0,0,1
+1066,67,Male,DHAKA,2023,Basic,4.0,,6,6,cash on delivery,3.0,1,1
+2069,30,Female,Chittagong,2022,Basic,8.0,40.12,5,0,cash on delivery,1.0,0,0
+899,68,Female,ctg,2021,Basic,6.0,38.89,10,0,debit card,5.0,1,0
+791,59,Other,Dhaka,2022,Standard,3.0,44.38,9,0,DC,2.0,1,1
+1349,51,Female,Sylhet,2023,Standard,18.0,51.55,11,1,DC,3.0,0,1
+434,59,Female,Dhaka,2022,Basic,5.0,29.28,3,0,DC,2.0,1,0
+880,43,Male,Chittagong,2022,Basic,22.0,29.29,5,3,Ewallet,1.0,0,1
+129,54,Female,DHAKA,2021,Basic,9.0,36.81,6,1,creditcard,3.0,1,0
+1418,33,Female,chattogram,2023,Standard,27.0,37.73,2,1,CC,5.0,1,0
+86,29,Female,SYLHET,2022,Basic,4.0,18.4,5,1,DC,2.0,1,1
+2380,67,Other,Khulna,2023,Premium,6.0,26.05,11,3,cash on delivery,2.0,0,0
+2415,33,Female,dhaka,2022,Basic,11.0,46.15,4,0,debit card,2.0,0,0
+2095,68,Female,rajshahi,2022,Basic,1.0,26.5,7,2,Cash on Delivery,3.0,1,0
+2351,63,Female,Rajshahi,2022,Standard,6.0,13.62,7,1,cash on delivery,1.0,1,0
+2702,64,Male,,2023,Standard,8.0,21.28,12,2,Credit Card,3.0,1,1
+2294,53,Female,Dhaka,2022,Basic,4.0,25.03,9,0,ewallet,4.0,0,1
+1920,34,Female,khulna,2022,Standard,7.0,24.92,6,1,Credit Card,4.0,1,1
+730,65,Male,dhaka,2022,Basic,8.0,43.12,5,0,cod,,0,0
+2680,30,Male,DHAKA,2024,Standard,20.0,42.2,5,1,cod,5.0,0,0
+1540,56,Male,Dhaka ,2021,Premium,10.0,45.8,5,0,Debit Card,3.0,0,0
+924,42,Female,Chittagong,2024,Basic,9.0,43.77,2,2,credit card,4.0,1,1
+257,50,Female,DHAKA,2023,Basic,20.0,55.15,5,2,e-wallet,3.0,0,1
+1564,54,Male,khulna,2022,Basic,6.0,13.12,6,1,Ewallet,3.0,0,0
+2674,28,Female,Khlna,2022,Standard,19.0,28.72,8,2,cash on delivery,4.0,0,0
+1275,45,Female,khulna,2023,Standard,10.0,31.06,7,0,debit card,1.0,0,0
+164,29,Female,Dhka,2023,Basic,19.0,20.59,3,0,DC,3.0,0,0
+2942,22,Male,khulna,2024,Standard,15.0,5.0,4,0,debit card,2.0,1,0
+717,65,Other,DHAKA,2021,Basic,5.0,8.73,9,0,e-wallet,3.0,1,0
+2350,26,Male,ctg,2021,Basic,13.0,55.99,4,0,debit card,5.0,0,0
+2410,27,Male,Khulna,2024,Basic,15.0,46.22,9,2,E-Wallet,3.0,0,0
+1262,30,Female,Sylhet,2023,Basic,25.0,22.52,5,1,cash on delivery,3.0,0,0
+2732,49,Female,DHAKA,2024,Basic,2.0,42.18,5,1,E-Wallet,,0,1
+1529,58,Female,Chattogram,2024,Basic,5.0,18.39,6,1,Ewallet,3.0,0,1
+2851,24,Female,Dhaka,2023,Basic,7.0,41.68,4,2,DC,5.0,0,0
+1883,37,Male,Rajshahi,2022,Basic,6.0,32.39,4,0,DC,5.0,1,1
+339,34,Male,Dhka,2023,Premium,5.0,36.81,6,1,credit card,,0,1
+1915,68,Female,dhaka,2024,Standard,31.0,34.5,5,0,Credit Card,3.0,0,0
+2700,49,Male,Chittagong,2023,Premium,31.0,41.45,7,0,ewallet,2.0,0,0
+1178,56,Female,Sylhet,2023,Standard,13.0,43.81,11,1,COD,1.0,1,1
+1361,33,Male,silhet,2023,Standard,2.0,12.36,8,1,credit card,3.0,1,1
+249,66,Female,Dhka,2024,Basic,10.0,24.39,1,1,CC,1.0,0,1
+246,27,Other,khulna,2021,Premium,19.0,26.08,5,2,debit card,1.0,0,1
+752,44,Male,Khlna,2024,Premium,1.0,19.39,6,2,E-Wallet,3.0,1,0
+2517,66,Male,Chattogram,2024,Standard,37.0,33.33,9,0,DC,,1,0
+1381,25,Male,rajshahi,2024,Basic,11.0,80.66,4,2,Credit Card,2.0,0,0
+750,61,Male,DHAKA,2022,Premium,3.0,50.47,9,2,E-Wallet,1.0,0,0
+2098,20,Male,sylhet,2023,Standard,29.0,9.82,5,2,debit card,2.0,1,0
+1989,53,Male,Dhaka ,2023,Standard,1.0,23.4,2,0,e-wallet,5.0,1,0
+487,67,Female,Dhka,2022,Standard,13.0,32.66,4,1,CC,2.0,1,1
+2313,28,Female,Sylhet,2021,Basic,10.0,54.08,6,3,creditcard,4.0,1,1
+2578,32,Female,ctg,2024,Basic,1.0,60.44,7,4,cod,4.0,0,1
+46,18,Female,Dhaka ,2024,Basic,1.0,,7,0,DC,5.0,0,1
+1244,53,Female,Dhka,2024,Premium,33.0,38.59,5,0,credit card,2.0,1,0
+429,33,Male,Chattogram,2024,Standard,5.0,5.0,11,2,credit card,1.0,1,1
+1944,54,Female,khulna,2024,Premium,16.0,5.0,2,0,Debit Card,4.0,1,1
+489,60,Male,Dhaka,2024,Standard,7.0,16.61,6,0,Credit Card,5.0,0,0
+1538,67,Female,Khulna,2022,Standard,10.0,26.05,9,0,debit card,2.0,1,1
+2168,64,Female,Dhaka ,2024,Basic,8.0,39.02,8,1,Cash on Delivery,4.0,1,0
+180,56,Female,Dhaka ,2023,Standard,15.0,54.69,7,1,credit card,4.0,0,0
+854,28,Male,Chittagong,2024,Basic,7.0,54.45,3,0,DC,1.0,1,1
+1065,62,Female,Sylhet,2023,Basic,9.0,47.57,6,3,ewallet,5.0,0,1
+153,58,Other,DHAKA,2022,Standard,14.0,29.4,6,4,DC,,1,0
+963,49,Female,Rajshai,2021,Standard,22.0,8.24,9,2,Ewallet,1.0,0,0
+1852,22,Female,dhaka,2021,Premium,22.0,64.37,4,1,COD,4.0,0,1
+1471,39,Female,Chattogram,2024,Standard,9.0,47.26,6,1,e-wallet,2.0,0,0
+1344,32,Female,Dhaka ,2024,Basic,4.0,20.52,5,1,COD,2.0,0,1
+2713,40,Male,silhet,2024,Basic,1.0,40.52,4,2,E-Wallet,2.0,1,1
+1909,28,Male,Dhka,2023,Standard,2.0,30.06,3,0,E-Wallet,3.0,0,1
+1971,35,Female,Dhka,2021,Standard,9.0,26.63,6,0,CC,3.0,0,0
+2142,31,Female,silhet,2022,Premium,12.0,38.51,6,1,credit card,1.0,1,1
+1089,66,Female,DHAKA,2021,Basic,10.0,41.56,2,3,DC,4.0,0,0
+2245,36,Male,Sylhet,2023,Standard,17.0,41.76,5,2,Credit Card,1.0,1,0
+2028,25,Female,chattogram,2022,Premium,5.0,,4,0,creditcard,5.0,1,0
+2901,52,Male,Dhka,2023,Standard,2.0,57.23,4,1,Credit Card,3.0,0,1
+273,66,Female,Dhaka,2022,Basic,1.0,43.15,5,1,e-wallet,4.0,0,0
+1965,63,Female,Dhaka,2024,Basic,20.0,44.81,10,1,cod,3.0,0,1
+1096,35,Male,Dhaka,2022,Premium,11.0,46.15,3,1,DC,5.0,0,1
+2099,18,Male,Khulna,2024,Standard,7.0,33.08,5,1,DC,4.0,1,1
+2448,29,Female,SYLHET,2022,Basic,18.0,30.56,6,1,Credit Card,3.0,1,0
+504,46,Male,Chattogram,2024,Basic,6.0,23.35,9,0,E-Wallet,4.0,1,1
+2449,61,Male,Khlna,2022,Standard,10.0,56.73,5,0,E-Wallet,4.0,1,0
+1714,22,Male,Dhaka ,2024,Premium,13.0,57.94,6,2,cash on delivery,3.0,0,0
+1705,65,Male,Dhka,2022,Standard,7.0,20.88,6,0,Ewallet,4.0,1,0
+1267,36,Female,ctg,2023,Premium,7.0,43.03,8,3,ewallet,2.0,1,0
+672,58,Female,DHAKA,2021,Basic,30.0,43.07,9,1,E-Wallet,,0,1
+2323,58,Male,dhaka,2022,Basic,5.0,40.25,2,1,DC,1.0,0,1
+1391,42,Female,ctg,2023,Premium,6.0,30.26,10,2,ewallet,2.0,0,1
+718,39,Male,Chittagong,2021,Basic,4.0,36.28,5,1,CC,5.0,0,1
+1579,68,Female,rajshahi,2024,Basic,1.0,40.48,2,2,debit card,5.0,0,1
+1515,38,Male,Dhaka ,2022,Premium,16.0,26.42,8,0,Ewallet,2.0,0,0
+2936,26,Female,ctg,2022,Basic,6.0,22.14,9,3,cod,5.0,1,0
+1762,19,Male,Sylhet,2023,Basic,5.0,47.88,5,1,Ewallet,5.0,1,1
+1499,23,Female,silhet,2024,Basic,1.0,24.34,9,3,Ewallet,5.0,1,1
+179,59,Male,Dhaka ,2024,Basic,8.0,13.09,9,1,Cash on Delivery,5.0,1,0
+77,47,Male,ctg,2023,Standard,14.0,42.41,9,1,DC,3.0,1,0
+1242,41,Male,Dhaka,2023,Basic,12.0,51.34,3,1,DC,2.0,0,1
+465,68,Female,Dhaka ,2022,Basic,18.0,17.96,6,1,creditcard,3.0,0,1
+1656,61,Female,dhaka,2024,Standard,11.0,32.89,4,0,COD,1.0,1,1
+2981,39,Male,DHAKA,2023,Basic,15.0,55.66,6,1,credit card,1.0,1,1
+2191,48,Female,rajshahi,2024,Standard,18.0,16.91,5,1,E-Wallet,1.0,1,0
+2399,22,Male,khulna,2022,Standard,8.0,45.5,7,3,Ewallet,,0,0
+2347,45,Female,dhaka,2021,Standard,7.0,8.36,8,1,E-Wallet,3.0,1,0
+2178,55,Female,silhet,2023,Basic,3.0,,9,1,COD,5.0,0,0
+2104,33,Male,Rajshahi,2022,Basic,13.0,16.45,8,0,cod,3.0,0,0
+441,23,Female,Sylhet,2024,Standard,48.0,47.42,5,2,CC,4.0,1,0
+1719,27,Male,chattogram,2022,Premium,22.0,37.85,10,0,debit card,2.0,0,1
+2334,39,Female,chattogram,2022,Premium,6.0,39.0,6,0,COD,1.0,0,1
+256,60,Male,Rajshai,2021,Premium,35.0,24.55,5,1,debit card,4.0,0,1
+1941,36,Male,khulna,2022,Basic,2.0,33.13,12,0,CC,1.0,0,1
+2906,40,Female,silhet,2021,Basic,1.0,37.73,7,2,COD,2.0,0,1
+547,61,Other,Khlna,2022,Standard,4.0,47.55,4,1,debit card,1.0,0,1
+2400,21,Female,Dhaka,2023,Basic,11.0,23.33,4,0,e-wallet,5.0,0,0
+2770,28,Female,Dhka,2024,Basic,48.0,68.1,4,3,credit card,1.0,1,0
+1570,24,Female,Dhaka ,2021,Standard,2.0,35.17,6,1,credit card,3.0,1,1
+2840,69,Female,Dhaka,2022,Standard,12.0,43.19,8,2,debit card,4.0,0,0
+1649,38,Male,Sylhet,2024,Premium,9.0,43.68,7,2,ewallet,5.0,1,1
+1008,19,Female,,2022,Basic,3.0,23.47,8,0,COD,2.0,0,1
+2999,23,Female,ctg,2023,Basic,7.0,33.17,5,0,credit card,2.0,0,1
+2755,19,Female,Dhaka ,2023,Standard,3.0,34.3,7,1,e-wallet,3.0,0,0
+1773,28,Female,chattogram,2021,Basic,7.0,45.02,3,0,creditcard,5.0,0,1
+401,21,Male,Dhaka ,2022,Standard,8.0,45.2,6,1,creditcard,3.0,0,1
+2630,28,Male,Khlna,2024,Basic,29.0,22.95,5,1,,3.0,0,0
+2274,65,Male,silhet,2023,Basic,38.0,41.73,10,1,Credit Card,2.0,0,1
+2665,21,Female,SYLHET,2024,Basic,13.0,37.45,4,0,credit card,5.0,0,0
+1176,25,Male,DHAKA,2022,Standard,4.0,5.75,10,1,CC,4.0,0,1
+399,67,Male,dhaka,2022,Basic,38.0,16.46,4,1,Debit Card,2.0,1,0
+2843,46,Male,ctg,2023,Standard,8.0,45.2,8,1,Ewallet,4.0,1,0
+1006,66,Female,DHAKA,2024,Standard,5.0,25.28,7,2,Debit Card,3.0,1,1
+2892,56,Male,Dhaka,2024,Standard,26.0,5.89,4,2,Ewallet,4.0,1,0
+930,46,Male,DHAKA,2024,Premium,3.0,8.53,7,1,Credit Card,5.0,0,1
+1589,34,Male,Dhka,2024,Standard,18.0,28.69,9,0,CC,5.0,1,0
+2362,25,Male,Chattogram,2021,Standard,6.0,26.14,3,1,credit card,2.0,1,0
+1274,28,Male,DHAKA,2024,Premium,46.0,23.42,6,2,CC,1.0,0,0
+2235,34,Male,rajshahi,2024,Standard,1.0,23.82,7,1,cod,3.0,0,0
+397,42,Male,Rajshai,2023,Basic,4.0,42.28,3,0,debit card,3.0,0,1
+2870,48,Female,chattogram,2024,Basic,4.0,31.85,6,0,Debit Card,2.0,0,1
+1177,40,Female,dhaka,2024,Basic,2.0,28.58,11,1,Ewallet,4.0,0,1
+2644,24,Female,Khulna,2022,Basic,9.0,45.07,9,1,debit card,1.0,1,0
+2439,30,Male,,2023,Standard,28.0,27.07,10,2,debit card,4.0,1,0
+1840,69,Female,rajshahi,2022,Basic,11.0,26.08,13,4,COD,5.0,1,1
+2008,18,Male,Dhaka ,2023,Standard,2.0,29.75,5,2,COD,5.0,0,0
+2450,26,Female,Chittagong,2024,Basic,48.0,41.41,7,2,E-Wallet,4.0,1,0
+1554,51,Female,sylhet,2024,Basic,36.0,5.04,8,2,Ewallet,4.0,1,0
+1621,55,Male,Chittagong,2024,Premium,2.0,43.82,3,0,CC,2.0,1,1
+2880,54,Male,Dhka,2023,Standard,1.0,31.07,9,0,CC,4.0,0,0
+2919,57,Female,Chattogram,2023,Standard,18.0,14.8,10,0,E-Wallet,3.0,0,0
+559,55,Male,Sylhet,2022,Premium,5.0,51.13,9,4,creditcard,2.0,1,0
+952,25,Male,rajshahi,2023,Standard,6.0,47.29,2,4,DC,3.0,0,0
+1215,61,Male,Dhaka ,2024,Premium,40.0,17.73,4,0,Debit Card,1.0,0,0
+277,37,Male,Dhaka,2024,Standard,15.0,18.04,2,0,Credit Card,1.0,0,0
+1052,49,Male,dhaka,2021,Premium,2.0,30.96,9,2,credit card,4.0,1,1
+1130,59,Female,DHAKA,2022,Basic,8.0,9.53,5,1,Debit Card,1.0,1,1
+182,61,Male,ctg,2024,Basic,44.0,49.75,5,1,DC,5.0,0,0
+2846,20,Male,Dhaka ,2021,Standard,14.0,33.08,8,1,credit card,2.0,0,0
+1269,63,Female,ctg,2022,Standard,39.0,25.76,7,2,CC,4.0,0,0
+1450,48,Male,silhet,2023,Basic,4.0,52.01,11,0,CC,4.0,0,1
+926,38,Female,DHAKA,2022,Standard,6.0,49.71,7,2,ewallet,2.0,0,1
+2645,18,Male,sylhet,2022,Basic,2.0,43.09,3,0,cod,2.0,1,0
+204,56,Female,Rajshai,2024,Basic,48.0,41.02,9,0,Debit Card,1.0,1,0
+413,61,Female,DHAKA,2023,Basic,3.0,41.72,5,0,Debit Card,2.0,0,1
+1035,52,Other,ctg,2023,Basic,11.0,45.17,3,2,credit card,5.0,0,1
+1641,67,Male,Khlna,2021,Basic,1.0,43.49,8,2,DC,5.0,0,0
+2900,40,Male,Khlna,2023,Premium,3.0,30.33,7,0,,3.0,0,1
+2838,31,Male,Dhaka,2024,Basic,3.0,47.52,8,0,DC,1.0,1,1
+687,51,Male,silhet,2021,Premium,25.0,15.29,3,1,DC,1.0,0,0
+2691,42,Female,Sylhet,2023,Basic,18.0,28.89,8,2,CC,3.0,0,0
+2866,43,Female,Khulna,2024,Premium,12.0,5.0,9,0,Ewallet,5.0,0,0
+818,49,Female,Rajshai,2024,Basic,1.0,30.89,7,0,E-Wallet,1.0,1,0
+5,37,Female,Dhka,2024,Standard,11.0,49.38,3,0,ewallet,2.0,1,1
+936,28,Male,SYLHET,2023,Standard,12.0,36.1,6,1,Ewallet,5.0,0,0
+2226,42,Female,Dhaka,2023,Standard,3.0,68.66,6,0,Credit Card,3.0,0,0
+114,30,Male,Rajshahi,2023,Premium,6.0,33.87,4,1,e-wallet,1.0,0,1
+843,38,Other,dhaka,2022,Basic,32.0,16.91,7,1,DC,3.0,0,1
+1224,39,Male,rajshahi,2021,Basic,22.0,46.1,6,2,CC,5.0,0,0
+831,65,Female,DHAKA,2024,Standard,23.0,29.28,5,1,e-wallet,4.0,0,0
+1525,45,Female,sylhet,2022,Premium,9.0,33.01,1,1,Debit Card,2.0,0,1
+900,65,Female,Khlna,2024,Basic,10.0,12.69,3,0,ewallet,2.0,1,0
+2617,37,Male,,2023,Standard,7.0,15.37,7,0,debit card,5.0,0,1
+1664,54,Male,Sylhet,2023,Standard,9.0,38.66,6,1,CC,3.0,0,0
+2020,26,Female,Sylhet,2024,Standard,48.0,51.39,6,2,creditcard,1.0,0,1
+2081,28,Male,Dhaka,2021,Basic,5.0,22.75,5,1,CC,1.0,0,1
+1748,54,Female,Chittagong,2022,Basic,11.0,44.18,1,3,DC,4.0,1,1
+1184,24,Male,Dhaka ,2024,Standard,30.0,35.87,2,0,COD,3.0,0,1
+2601,57,Male,silhet,2024,Basic,6.0,67.82,8,0,Credit Card,1.0,1,1
+1053,59,Male,khulna,2024,Basic,2.0,58.17,15,2,credit card,3.0,1,1
+986,35,Male,ctg,2023,Basic,4.0,51.38,14,2,credit card,1.0,0,1
+208,31,Female,silhet,2022,Basic,10.0,49.94,7,2,CC,3.0,1,0
+1032,36,Female,rajshahi,2024,Basic,17.0,29.54,5,0,Ewallet,2.0,0,0
+727,29,Female,Dhka,2021,Premium,3.0,26.9,3,2,creditcard,2.0,0,1
+2511,53,Female,khulna,2023,Basic,36.0,50.33,3,1,debit card,5.0,0,0
+444,55,Male,SYLHET,2022,Premium,10.0,40.01,7,0,cash on delivery,1.0,1,0
+2101,27,Male,dhaka,2024,Basic,18.0,26.84,4,0,E-Wallet,4.0,1,0
+128,23,Male,Khulna,2023,Premium,6.0,21.12,2,0,E-Wallet,5.0,0,0
+1192,60,Female,SYLHET,2024,Standard,26.0,16.98,6,0,credit card,1.0,1,0
+1292,38,Other,DHAKA,2023,Basic,18.0,28.42,4,1,CC,,0,0
+1195,29,Female,khulna,2021,Standard,2.0,26.2,6,1,COD,1.0,0,0
+1890,29,Female,DHAKA,2023,Basic,18.0,58.77,4,3,Credit Card,1.0,1,1
+1,65,Female,silhet,2022,Standard,19.0,25.38,8,1,e-wallet,5.0,0,0
+1165,63,Female,Rajshahi,2023,Basic,6.0,21.38,4,0,CC,2.0,0,1
+535,41,Male,Dhaka ,2022,Premium,1.0,,5,0,e-wallet,5.0,1,1
+1173,20,Male,Khulna,2021,Standard,12.0,57.13,8,3,CC,3.0,0,1
+909,48,Female,Dhka,2024,Standard,10.0,38.1,3,1,creditcard,3.0,0,1
+1479,21,Male,chattogram,2023,Premium,4.0,40.18,4,0,DC,4.0,0,0
+2287,41,Other,,2023,Standard,4.0,28.1,5,0,e-wallet,2.0,0,1
+658,50,Male,Dhaka,2024,Premium,2.0,50.96,6,1,Debit Card,1.0,1,1
+1313,56,Female,rajshahi,2024,Standard,37.0,19.47,6,3,Debit Card,1.0,1,0
+1356,38,Female,Dhka,2024,Standard,22.0,68.97,7,1,CC,3.0,0,0
+2064,34,Male,Khlna,2022,Basic,1.0,41.8,2,2,debit card,2.0,1,1
+946,24,Other,Dhka,2023,Premium,23.0,37.0,5,2,ewallet,1.0,1,1
+1953,58,Female,silhet,2021,Premium,33.0,22.71,9,1,DC,5.0,0,0
+620,43,Male,DHAKA,2021,Basic,9.0,23.72,8,0,credit card,2.0,0,0
+515,29,Male,dhaka,2024,Basic,5.0,43.29,8,1,DC,5.0,0,0
+1692,31,Male,dhaka,2022,Standard,1.0,28.92,4,0,debit card,1.0,0,1
+1501,40,Male,sylhet,2024,Standard,25.0,30.98,7,1,E-Wallet,4.0,1,0
+903,41,Female,ctg,2021,Standard,7.0,17.64,9,2,Debit Card,3.0,1,0
+853,67,Female,chattogram,2024,Standard,12.0,32.16,8,1,cod,3.0,0,0
+2888,58,Female,Dhaka,2022,Standard,34.0,26.32,6,2,cash on delivery,,1,0
+2444,62,Female,dhaka,2021,Standard,2.0,13.03,4,0,Ewallet,1.0,0,0
+2714,57,Female,chattogram,2023,Basic,10.0,29.68,7,2,Credit Card,4.0,1,1
+1591,21,Female,Dhka,2024,Standard,2.0,30.87,7,1,e-wallet,4.0,1,0
+2007,36,Female,Khlna,2022,Premium,7.0,48.67,5,1,cod,4.0,0,1
+1147,54,Male,Dhaka ,2023,Premium,1.0,24.01,8,0,credit card,3.0,0,0
+2244,65,Male,Dhaka ,2021,Basic,3.0,52.6,5,1,E-Wallet,4.0,1,0
+826,29,Male,Khulna,2023,Standard,10.0,23.29,5,1,credit card,2.0,1,1
+1031,32,Male,Khulna,2024,Standard,3.0,21.33,10,1,Debit Card,5.0,1,0
+1600,19,Other,Dhka,2024,Basic,19.0,39.08,6,1,Debit Card,3.0,0,0
+1080,62,Male,Rajshahi,2022,Basic,5.0,17.93,3,1,cash on delivery,1.0,1,1
+185,34,Female,dhaka,2022,Basic,2.0,58.2,4,0,ewallet,1.0,1,1
+947,38,Female,khulna,2023,Basic,13.0,31.12,9,2,credit card,3.0,0,1
+1142,33,Male,dhaka,2022,Basic,7.0,14.91,7,1,DC,4.0,1,0
+2611,48,Female,Sylhet,2024,Basic,8.0,9.36,9,0,Credit Card,2.0,0,0
+977,52,Male,dhaka,2021,Basic,15.0,56.72,11,0,Credit Card,1.0,1,0
+657,31,Male,Dhka,2024,Basic,15.0,32.62,7,0,Credit Card,3.0,0,0
+1488,24,Male,DHAKA,2021,Basic,9.0,29.74,7,0,credit card,5.0,1,1
+2646,68,Male,Khulna,2023,Standard,6.0,46.01,8,1,Credit Card,4.0,1,0
+744,55,Male,Sylhet,2024,Premium,34.0,55.86,2,1,credit card,2.0,0,1
+1285,43,Female,silhet,2024,Basic,17.0,33.38,3,0,debit card,5.0,1,0
+1642,18,Male,Rajshai,2022,Basic,6.0,37.89,5,2,E-Wallet,4.0,0,1
+2465,59,Female,Dhaka,2023,Premium,20.0,73.67,7,3,DC,2.0,0,1
+1847,63,Male,silhet,2021,Standard,21.0,35.0,4,3,Ewallet,3.0,1,0
+436,58,Male,Chittagong,2021,Standard,7.0,36.7,7,4,e-wallet,1.0,0,1
+191,49,Male,Rajshahi,2024,Standard,2.0,41.07,3,0,credit card,3.0,1,1
+2224,61,Male,Khulna,2024,Standard,1.0,24.87,5,1,credit card,5.0,0,1
+2522,59,Female,SYLHET,2022,Basic,10.0,49.51,9,1,Ewallet,2.0,0,0
+1343,31,Female,Sylhet,2023,Premium,7.0,60.83,4,2,E-Wallet,1.0,1,0
+781,25,Female,Rajshahi,2023,Standard,10.0,26.65,8,1,creditcard,5.0,0,0
+1820,44,Female,Dhka,2023,Standard,10.0,,4,3,ewallet,3.0,0,1
+1906,40,Other,Dhaka,2022,Standard,12.0,39.54,7,2,DC,2.0,1,1
+1118,29,Female,rajshahi,2022,Basic,4.0,28.28,4,1,e-wallet,1.0,0,1
+1121,52,Female,Dhaka ,2022,Standard,48.0,34.67,5,1,credit card,5.0,0,0
+595,41,Female,rajshahi,2024,Standard,30.0,38.97,5,3,CC,3.0,0,0
+833,49,Female,Khulna,2023,Basic,5.0,23.66,8,0,,1.0,1,1
+496,33,Male,Dhka,2023,Standard,4.0,26.35,7,1,E-Wallet,3.0,1,0
+708,69,Male,Dhaka,2021,Basic,28.0,41.22,4,1,cash on delivery,2.0,1,1
+2418,31,Female,Khlna,2024,Premium,4.0,17.56,6,1,E-Wallet,2.0,1,0
+2673,59,Female,dhaka,2023,Standard,33.0,31.14,8,0,credit card,1.0,1,0
+462,59,Male,Chattogram,2022,Standard,30.0,35.2,2,0,Cash on Delivery,4.0,0,0
+2158,65,Female,Dhka,2022,Standard,4.0,30.5,6,0,CC,3.0,1,0
+94,30,Male,dhaka,2024,Basic,6.0,42.48,8,0,ewallet,1.0,0,1
+464,52,Female,sylhet,2022,Standard,33.0,30.5,4,2,Debit Card,5.0,1,0
+2330,58,Female,Dhaka ,2022,Premium,8.0,26.33,4,0,ewallet,1.0,1,0
+2728,30,Female,Chittagong,2024,Premium,5.0,50.33,4,2,Credit Card,3.0,1,1
+2053,52,Female,Rajshai,2024,Standard,21.0,45.44,6,1,Debit Card,2.0,0,1
+1405,25,Female,Rajshai,2022,Premium,11.0,31.84,6,3,cash on delivery,3.0,1,0
+53,41,Male,Dhaka ,2024,Basic,2.0,10.42,6,2,credit card,3.0,0,1
+34,32,Female,Chattogram,2022,Basic,14.0,57.13,5,2,ewallet,3.0,1,1
+1502,47,Female,Dhaka ,2022,Standard,4.0,12.17,7,1,Debit Card,4.0,1,1
+460,52,Male,dhaka,2024,Standard,16.0,28.2,6,3,debit card,5.0,0,0
+1081,37,Female,Dhaka ,2023,Standard,29.0,58.86,6,2,DC,,1,0
+2268,46,Male,Rajshai,2024,Standard,13.0,45.42,7,1,Debit Card,5.0,0,0
+1114,56,Male,SYLHET,2024,Basic,8.0,41.51,2,0,e-wallet,4.0,0,0
+2908,42,Female,Khlna,2021,Standard,5.0,72.18,4,0,Ewallet,1.0,0,1
+1067,47,Male,Dhaka ,2022,Basic,1.0,30.11,5,0,E-Wallet,1.0,0,1
+2633,48,Female,Khlna,2021,Standard,1.0,58.7,9,7,CC,4.0,0,0
+1340,50,Other,dhaka,2022,Basic,41.0,36.42,2,0,ewallet,2.0,1,1
+1552,65,Female,khulna,2023,Basic,5.0,39.91,4,1,e-wallet,5.0,1,0
+215,66,Female,sylhet,2022,Standard,1.0,33.72,9,1,debit card,5.0,0,0
+2971,50,Female,Dhka,2023,Standard,7.0,23.83,4,0,credit card,1.0,0,1
+623,48,Male,rajshahi,2022,Premium,1.0,26.73,6,3,Credit Card,4.0,0,1
+357,38,Male,Khlna,2022,Premium,1.0,27.12,9,2,creditcard,4.0,0,0
+2991,19,Female,Chittagong,2023,Basic,3.0,25.36,9,1,cash on delivery,1.0,0,1
+2654,36,Male,Chittagong,2022,Standard,2.0,20.66,4,0,CC,1.0,1,0
+2784,58,Other,Khulna,2024,Basic,8.0,26.08,4,1,cod,4.0,0,1
+1969,23,Female,SYLHET,2024,Premium,32.0,45.25,6,0,creditcard,2.0,0,0
+1901,24,Female,Khlna,2023,Standard,12.0,47.29,8,1,cash on delivery,1.0,0,1
+563,40,Male,khulna,2024,Basic,48.0,38.72,7,1,credit card,5.0,0,0
+217,67,Male,Chittagong,2023,Basic,3.0,40.27,5,1,Debit Card,5.0,1,1
+2019,22,Other,SYLHET,2023,Standard,9.0,39.39,5,5,Ewallet,5.0,0,0
+1337,66,Female,Dhka,2024,Basic,3.0,48.81,8,3,CC,5.0,1,0
+588,31,Male,Dhaka ,2022,Standard,4.0,13.55,9,2,creditcard,1.0,1,0
+844,20,Female,rajshahi,2023,Standard,10.0,14.56,6,4,,1.0,1,1
+770,35,Female,SYLHET,2023,Standard,2.0,41.15,6,1,credit card,2.0,0,0
+816,49,Female,chattogram,2022,Standard,19.0,29.0,11,1,e-wallet,5.0,1,0
+2796,60,Female,dhaka,2024,Standard,11.0,39.6,6,1,credit card,5.0,1,0
+1163,64,Male,Khulna,2023,Basic,2.0,60.62,10,1,e-wallet,3.0,0,1
+2547,56,Female,chattogram,2022,Premium,14.0,62.4,7,2,Credit Card,3.0,1,0
+2996,40,Female,rajshahi,2024,Basic,21.0,21.02,7,0,Credit Card,5.0,0,1
+2937,25,Female,Rajshai,2022,Standard,35.0,44.99,7,4,ewallet,2.0,0,0
+2730,32,Female,Dhaka ,2023,Premium,6.0,32.95,4,1,DC,5.0,0,0
+1498,20,Male,Dhaka,2021,Basic,1.0,33.95,6,0,Debit Card,4.0,1,1
+1193,21,Male,Chattogram,2024,Basic,19.0,41.68,3,2,CC,1.0,1,1
+1513,50,Female,SYLHET,2022,Basic,13.0,70.91,4,0,credit card,2.0,1,1
+1286,32,Female,Rajshai,2023,Basic,11.0,68.0,3,2,CC,3.0,1,0
+1975,47,Female,Sylhet,2022,Standard,19.0,38.7,10,1,Credit Card,5.0,0,0
+2089,41,Other,Khulna,2024,Standard,3.0,19.45,9,0,cod,1.0,0,1
+328,34,Female,Chattogram,2021,Standard,17.0,28.43,3,0,credit card,4.0,1,1
+1651,62,Female,Rajshahi,2023,Basic,10.0,51.28,3,2,Credit Card,1.0,0,1
+2862,58,Male,DHAKA,2021,Standard,48.0,34.37,10,2,ewallet,4.0,1,0
+2070,65,Male,Dhaka,2024,Premium,25.0,34.01,9,2,cash on delivery,3.0,0,0
+224,31,Male,rajshahi,2021,Basic,6.0,25.38,9,0,E-Wallet,1.0,0,1
+1553,56,Male,Chittagong,2024,Basic,19.0,52.12,4,2,COD,4.0,0,0
+2206,65,Female,rajshahi,2023,Standard,20.0,37.56,3,3,COD,4.0,1,0
+117,47,Male,Dhka,2023,Premium,48.0,26.5,10,1,E-Wallet,3.0,1,0
+1455,26,Male,dhaka,2023,Standard,7.0,44.88,4,2,DC,4.0,0,1
+1217,39,Male,dhaka,2023,Standard,48.0,42.39,8,1,CC,1.0,1,0
+2968,25,Male,Rajshahi,2024,Standard,9.0,52.35,5,1,Ewallet,5.0,1,0
+289,22,Male,sylhet,2021,Basic,17.0,14.53,5,0,CC,5.0,1,0
+917,65,Male,DHAKA,2024,Basic,1.0,30.24,11,2,cash on delivery,4.0,1,0
+2254,45,Female,Rajshai,2024,Standard,9.0,57.85,4,1,ewallet,5.0,1,0
+232,62,Female,Chittagong,2023,Basic,5.0,42.94,5,2,Cash on Delivery,3.0,1,1
+796,33,Female,Chattogram,2024,Basic,4.0,37.98,6,1,Ewallet,2.0,0,1
+404,35,Male,Sylhet,2024,Basic,1.0,66.58,6,0,CC,4.0,0,1
+1157,63,Male,Chittagong,2024,Standard,4.0,26.33,12,2,E-Wallet,4.0,0,0
+896,19,Female,sylhet,2024,Standard,28.0,58.42,1,0,CC,3.0,0,0
+2552,19,Male,Sylhet,2023,Basic,14.0,24.99,6,0,Ewallet,5.0,0,1
+1182,32,Male,sylhet,2024,Standard,33.0,38.18,5,0,E-Wallet,1.0,1,0
+889,32,Male,Chittagong,2024,Standard,16.0,41.13,6,1,CC,4.0,1,0
+2082,50,Female,khulna,2022,Premium,3.0,44.53,13,0,COD,1.0,1,1
+920,57,Female,Khlna,2023,Premium,10.0,12.26,6,2,Cash on Delivery,4.0,1,1
+1846,68,Male,Khlna,2023,Standard,14.0,34.77,5,0,DC,3.0,1,0
+581,35,Female,rajshahi,2023,Basic,8.0,37.84,4,0,debit card,3.0,0,0
+1900,24,Male,Dhaka ,2021,Premium,10.0,52.78,3,1,Debit Card,1.0,1,1
+243,66,Male,Khulna,2024,Basic,19.0,5.0,4,0,CC,2.0,0,0
+1246,36,Male,sylhet,2023,Basic,10.0,36.66,6,1,COD,3.0,1,1
+80,20,Male,Dhaka,2021,Premium,33.0,49.76,6,0,ewallet,2.0,0,0
+359,53,Male,Chattogram,2023,Standard,26.0,22.6,5,0,E-Wallet,3.0,0,0
+1145,43,Female,Dhaka,2023,Premium,3.0,,8,1,Credit Card,5.0,1,0
+1786,55,Female,Khulna,2023,Standard,4.0,,7,2,debit card,3.0,0,0
+1404,24,Female,Sylhet,2021,Basic,21.0,28.23,6,0,e-wallet,4.0,0,0
+1310,57,Male,ctg,2021,Standard,12.0,18.15,4,1,CC,4.0,1,1
+1572,23,Male,Sylhet,2022,Basic,3.0,34.66,5,1,Ewallet,2.0,1,1
+1360,63,Female,Khulna,2023,Basic,4.0,27.68,3,3,,2.0,1,1
+2939,43,Male,rajshahi,2023,Standard,6.0,21.06,9,0,Cash on Delivery,3.0,1,0
+723,41,Female,sylhet,2023,Standard,46.0,53.06,4,1,cash on delivery,3.0,0,0
+350,55,Female,Khulna,2024,Standard,5.0,42.95,5,3,cod,2.0,0,0
+2814,38,Female,Dhka,2022,Basic,12.0,16.64,5,0,CC,1.0,1,1
+2779,48,Female,Dhaka ,2024,Premium,1.0,43.86,7,2,Ewallet,3.0,1,0
+955,45,Male,Dhaka,2022,Basic,20.0,11.23,6,1,CC,4.0,0,0
+1757,31,Other,DHAKA,2022,Standard,3.0,28.27,6,1,debit card,2.0,0,1
+2832,25,Male,dhaka,2023,Standard,5.0,40.35,1,1,credit card,4.0,0,0
+301,50,Male,Chattogram,2021,Standard,3.0,27.64,7,0,cash on delivery,3.0,0,0
+2148,56,Male,khulna,2022,Standard,9.0,44.58,6,3,Debit Card,1.0,0,0
+932,66,Female,Khulna,2022,Standard,1.0,25.63,9,3,creditcard,2.0,0,1
+437,30,Other,DHAKA,2021,Basic,17.0,47.59,6,2,Debit Card,1.0,0,0
+220,39,Female,dhaka,2022,Premium,1.0,30.27,4,1,Credit Card,1.0,0,0
+1094,44,Male,dhaka,2023,Standard,12.0,22.21,5,2,ewallet,5.0,0,0
+1966,69,Female,Chattogram,2022,Premium,42.0,37.38,6,0,e-wallet,2.0,0,0
+716,20,Male,Khulna,2024,Basic,8.0,16.42,12,1,creditcard,5.0,0,0
+1936,52,Male,dhaka,2024,Basic,4.0,50.99,3,0,CC,3.0,1,0
+2309,58,Male,rajshahi,2023,Standard,1.0,5.0,5,0,Debit Card,4.0,0,1
+673,48,Male,Khulna,2022,Basic,1.0,14.98,6,1,Cash on Delivery,4.0,0,1
+2655,25,Male,DHAKA,2022,Basic,3.0,43.4,5,1,e-wallet,5.0,0,0
+856,59,Female,chattogram,2022,Basic,32.0,35.11,6,0,debit card,1.0,0,1
+155,65,Other,Dhka,2023,Premium,20.0,12.15,5,1,Debit Card,1.0,1,1
+2292,26,Female,dhaka,2023,Premium,2.0,29.45,6,0,ewallet,4.0,1,0
+2231,49,Male,,2021,Premium,5.0,46.6,11,2,Credit Card,1.0,1,0
+1420,25,Female,Rajshai,2024,Standard,5.0,19.19,6,0,debit card,2.0,1,1
+1305,47,Female,ctg,2023,Standard,7.0,9.33,4,2,COD,4.0,0,0
+2516,63,Female,DHAKA,2024,Standard,9.0,26.91,3,3,CC,5.0,0,1
+2707,35,Male,Dhaka ,2022,Basic,24.0,27.7,8,0,ewallet,4.0,1,1
+241,57,Male,silhet,2021,Basic,6.0,50.53,8,2,credit card,4.0,1,0
+1914,49,Male,Rajshahi,2024,Basic,19.0,12.36,5,1,credit card,1.0,1,0
+893,66,Female,Khlna,2023,Basic,48.0,48.24,5,0,Cash on Delivery,4.0,1,0
+93,27,Male,ctg,2022,Basic,4.0,28.2,5,0,creditcard,5.0,0,0
+2980,49,Male,Dhaka,2021,Standard,10.0,45.72,4,1,E-Wallet,4.0,0,0
+2361,49,Male,,2023,Standard,10.0,48.28,4,0,Credit Card,2.0,0,0
+566,52,Male,rajshahi,2023,Standard,2.0,51.48,7,1,Ewallet,2.0,1,1
+2394,34,Male,Rajshai,2021,Basic,15.0,23.79,6,0,debit card,1.0,0,1
+123,45,Male,Khlna,2021,Basic,21.0,50.24,5,0,CC,3.0,1,0
+491,48,Male,Dhaka ,2022,Premium,17.0,40.12,5,0,CC,4.0,1,0
+1511,23,Male,Chittagong,2024,Standard,48.0,26.2,9,2,DC,4.0,1,0
+572,57,Male,DHAKA,2021,Basic,13.0,28.73,5,1,,4.0,0,1
+582,20,Female,ctg,2024,Basic,41.0,30.55,3,2,cash on delivery,5.0,0,0
+387,33,Female,rajshahi,2024,Basic,5.0,10.33,3,1,ewallet,3.0,1,1
+2558,41,Male,Dhaka ,2022,Standard,42.0,43.35,8,1,DC,1.0,1,0
+512,41,Male,ctg,2023,Basic,1.0,57.49,9,2,debit card,1.0,1,1
+2928,36,Male,Khulna,2023,Standard,9.0,51.64,7,0,credit card,3.0,1,1
+475,57,Male,dhaka,2024,Basic,2.0,30.31,8,0,Debit Card,1.0,1,0
+430,63,Male,chattogram,2024,Basic,7.0,70.91,3,1,debit card,3.0,0,0
+1571,29,Male,Dhaka ,2023,Standard,12.0,67.06,3,1,ewallet,1.0,1,0
+1433,34,Other,dhaka,2023,Basic,39.0,28.9,2,0,credit card,3.0,0,0
+506,53,Male,dhaka,2024,Premium,7.0,49.12,8,0,Credit Card,2.0,0,0
+331,22,Female,Khlna,2022,Standard,4.0,22.43,7,1,Credit Card,2.0,0,1
+2656,30,Female,Sylhet,2024,Standard,1.0,36.14,1,0,Credit Card,1.0,0,0
+1268,34,Female,ctg,2024,Basic,11.0,32.84,9,2,debit card,2.0,1,0
+2775,62,Male,Dhka,2023,Basic,3.0,41.29,7,0,CC,5.0,1,1
+1645,52,Female,rajshahi,2023,Basic,7.0,39.69,5,1,ewallet,3.0,0,0
+1555,64,Male,Dhka,2024,Basic,5.0,11.94,3,0,CC,1.0,0,1
+753,47,Other,Rajshahi,2023,Basic,4.0,54.47,11,2,Ewallet,4.0,0,0
+520,20,Female,Dhka,2024,Basic,4.0,60.99,3,0,cash on delivery,2.0,0,1
+1276,35,Male,silhet,2024,Premium,2.0,50.78,2,0,Credit Card,1.0,1,0
+668,56,Male,dhaka,2022,Premium,48.0,13.81,9,1,creditcard,2.0,0,0
+323,23,Male,ctg,2024,Standard,12.0,63.28,7,2,creditcard,1.0,0,1
+799,45,Male,Khulna,2024,Standard,6.0,44.09,6,1,CC,1.0,1,0
+1204,20,Male,rajshahi,2023,Standard,7.0,17.31,9,1,credit card,1.0,0,0
+2329,58,Female,Rajshahi,2024,Basic,15.0,,4,0,e-wallet,4.0,0,0
+2474,54,Male,ctg,2023,Premium,17.0,21.61,3,2,Ewallet,3.0,1,0
+1640,53,Female,DHAKA,2022,Basic,10.0,21.31,12,1,debit card,1.0,0,1
+2662,39,Male,Dhaka ,2024,Standard,1.0,16.87,7,1,Debit Card,1.0,1,1
+882,42,Male,Chattogram,2022,Standard,11.0,28.76,3,2,cash on delivery,5.0,1,1
+173,30,Female,silhet,2023,Basic,25.0,34.21,6,0,creditcard,3.0,1,0
+1541,54,Female,khulna,2023,Basic,16.0,8.84,5,2,creditcard,1.0,0,0
+1108,40,Female,dhaka,2021,Premium,2.0,39.06,5,1,CC,1.0,1,0
+2417,52,Male,Dhaka ,2023,Premium,24.0,44.79,7,3,DC,5.0,0,0
+2545,61,Male,rajshahi,2022,Basic,28.0,25.05,5,2,CC,3.0,0,0
+2639,50,Female,rajshahi,2021,Basic,2.0,33.9,7,0,Debit Card,1.0,0,0
+2822,29,Male,sylhet,2023,Basic,14.0,43.78,4,2,Credit Card,3.0,0,1
+186,23,Male,SYLHET,2024,Standard,20.0,5.0,4,2,E-Wallet,4.0,0,0
+1781,18,Other,DHAKA,2021,Standard,6.0,42.31,5,0,Debit Card,5.0,0,1
+1796,48,Female,Dhka,2024,Standard,1.0,32.01,6,1,credit card,2.0,1,0
+1557,21,Female,Dhaka,2023,Standard,31.0,36.62,5,2,creditcard,3.0,0,0
+2432,21,Male,Dhaka ,2024,Premium,10.0,42.81,5,0,e-wallet,3.0,0,0
+2813,24,Female,sylhet,2022,Standard,9.0,21.0,7,0,credit card,5.0,1,1
+102,22,Female,Khulna,2024,Basic,13.0,24.18,9,1,CC,3.0,0,1
+1317,58,Other,Dhka,2024,Standard,3.0,45.05,8,0,creditcard,1.0,1,1
+798,22,Female,chattogram,2022,Basic,29.0,39.18,5,2,cash on delivery,3.0,1,0
+1048,42,Female,DHAKA,2023,Standard,16.0,24.15,5,0,debit card,1.0,0,0
+2354,63,Male,Rajshahi,2024,Standard,1.0,,7,1,cash on delivery,4.0,0,1
+774,57,Male,Rajshai,2024,Standard,1.0,51.76,8,1,ewallet,1.0,1,1
+473,66,Male,khulna,2024,Standard,2.0,35.3,6,0,CC,5.0,0,0
+2766,59,Female,Khlna,2023,Standard,3.0,,5,2,credit card,4.0,0,0
+1057,53,Female,Dhka,2024,Standard,48.0,42.22,4,0,DC,1.0,0,0
+2217,69,Female,rajshahi,2023,Standard,2.0,25.67,5,0,cod,4.0,1,1
+11,26,Male,Khulna,2024,Basic,4.0,21.84,6,2,credit card,1.0,1,1
+1670,27,Male,sylhet,2023,Basic,30.0,41.91,6,2,debit card,3.0,1,0
+2288,55,Male,Dhka,2024,Basic,28.0,49.76,2,1,e-wallet,1.0,0,0
+2212,30,Female,Dhka,2024,Basic,8.0,25.25,8,1,Ewallet,1.0,0,0
+684,38,Female,Sylhet,2023,Standard,5.0,41.91,8,1,creditcard,5.0,0,0
+2974,50,Male,sylhet,2021,Premium,4.0,30.27,4,2,COD,2.0,1,1
+1976,18,Female,Dhaka,2023,Premium,39.0,60.09,4,0,COD,3.0,0,0
+690,67,Male,sylhet,2024,Basic,17.0,32.27,4,2,Ewallet,3.0,0,0
+2378,40,Male,sylhet,2021,Standard,13.0,38.53,9,2,cod,4.0,1,0
+923,55,Female,Chattogram,2024,Standard,10.0,13.36,11,2,creditcard,5.0,1,0
+2023,69,Female,khulna,2024,Basic,26.0,53.93,10,1,E-Wallet,5.0,1,0
+1003,48,Male,Sylhet,2024,Basic,7.0,46.17,5,1,Ewallet,1.0,1,1
+835,32,Male,Khulna,2024,Basic,7.0,28.33,6,1,creditcard,4.0,1,0
+239,18,Male,Dhaka ,2024,Basic,12.0,34.59,5,1,credit card,4.0,1,1
+439,54,Female,Dhka,2023,Basic,8.0,42.17,5,2,COD,4.0,0,1
+650,57,Female,rajshahi,2024,Standard,13.0,35.15,7,1,Ewallet,,1,0
+2202,59,Male,Chittagong,2023,Premium,17.0,28.07,7,3,DC,4.0,1,1
+443,21,Female,Dhka,2022,Basic,29.0,32.18,7,1,ewallet,1.0,1,0
+2122,32,Male,rajshahi,2024,Standard,22.0,11.92,2,1,CC,1.0,1,1
+225,28,Male,chattogram,2024,Basic,1.0,10.57,3,0,cash on delivery,5.0,0,0
+2528,67,Male,chattogram,2024,Premium,23.0,29.45,9,0,debit card,4.0,0,0
+790,43,Female,khulna,2023,Standard,10.0,16.45,7,2,cash on delivery,1.0,1,1
+1973,46,Male,rajshahi,2023,Premium,8.0,30.82,4,0,Cash on Delivery,4.0,0,0
+1042,32,Male,,2022,Standard,3.0,42.26,3,0,credit card,3.0,0,0
+1153,46,Other,Sylhet,2024,Premium,4.0,5.0,8,0,Ewallet,4.0,1,1
+378,37,Female,Dhka,2024,Basic,5.0,42.46,7,1,creditcard,2.0,0,0
+2931,28,Female,silhet,2024,Standard,23.0,40.31,4,1,Credit Card,2.0,0,0
+2868,28,Male,Rajshai,2022,Basic,3.0,30.8,5,0,cod,2.0,0,1
+454,64,Male,Dhaka ,2023,Basic,21.0,36.34,7,2,creditcard,1.0,1,1
+848,51,Female,DHAKA,2024,Basic,7.0,48.54,4,0,debit card,4.0,1,1
+1827,41,Female,dhaka,2021,Standard,9.0,24.38,6,1,Debit Card,3.0,1,1
+2045,43,Male,dhaka,2022,Standard,4.0,48.14,5,2,CC,5.0,1,1
+1411,29,Other,Sylhet,2021,Basic,48.0,38.39,7,2,Cash on Delivery,1.0,0,0
+769,63,Male,khulna,2021,Premium,8.0,14.97,6,0,creditcard,3.0,1,1
+1743,67,Male,Chattogram,2023,Premium,9.0,45.34,5,1,E-Wallet,5.0,1,1
+1132,48,Male,ctg,2022,Standard,1.0,35.07,4,1,e-wallet,4.0,1,1
+344,27,Male,Chittagong,2022,Premium,2.0,20.4,8,3,creditcard,1.0,1,1
+120,24,Male,Rajshai,2024,Premium,13.0,43.24,5,3,cod,2.0,0,0
+1101,36,Male,SYLHET,2021,Premium,24.0,,4,2,DC,5.0,1,1
+1400,22,Other,Chittagong,2024,Basic,4.0,17.02,4,3,DC,,1,0
+701,40,Female,Dhka,2022,Basic,19.0,52.7,3,1,Ewallet,2.0,0,0
+1626,33,Female,sylhet,2024,Standard,11.0,43.71,2,0,Debit Card,5.0,1,0
+2926,18,Male,Dhaka ,2021,Basic,14.0,32.74,13,2,credit card,1.0,0,0
+2725,62,Male,chattogram,2021,Premium,12.0,45.15,6,1,E-Wallet,4.0,1,1
+2809,67,Female,Rajshai,2024,Standard,2.0,30.41,4,3,Ewallet,3.0,1,0
+2353,36,Other,ctg,2023,Basic,12.0,41.46,6,0,creditcard,3.0,1,1
+851,50,Female,Dhka,2021,Standard,6.0,33.76,10,0,DC,2.0,1,0
+1171,64,Female,Rajshai,2024,Standard,14.0,32.5,4,2,CC,5.0,0,0
+2594,47,Male,Chattogram,2024,Basic,7.0,40.75,7,2,e-wallet,3.0,0,0
+649,23,Female,Khulna,2022,Premium,22.0,12.75,7,2,E-Wallet,2.0,0,0
+935,28,Female,Dhaka,2024,Premium,10.0,61.57,5,1,cash on delivery,1.0,0,0
+64,53,Female,silhet,2022,Basic,8.0,28.03,7,1,e-wallet,1.0,0,1
+45,19,Female,Dhaka ,2024,Standard,17.0,46.49,7,1,Ewallet,2.0,0,0
+1134,43,Female,Sylhet,2024,Standard,14.0,18.49,4,3,creditcard,5.0,0,1
+2967,64,Female,Dhka,2024,Premium,16.0,26.0,8,0,Debit Card,2.0,0,0
+1136,40,Male,Dhaka ,2023,Basic,24.0,,8,0,DC,3.0,1,1
+1309,66,Male,Khlna,2023,Standard,5.0,54.44,4,1,debit card,2.0,0,0
+1258,53,Male,Chattogram,2024,Standard,3.0,26.6,8,4,COD,1.0,1,0
+1370,46,Female,DHAKA,2022,Standard,3.0,24.32,6,2,Debit Card,5.0,1,0
+2510,41,Female,Sylhet,2021,Premium,2.0,48.75,7,0,creditcard,2.0,1,1
+2194,61,Male,silhet,2021,Basic,20.0,34.51,7,1,creditcard,4.0,1,0
+1219,51,Female,Chattogram,2023,Basic,26.0,55.97,9,2,cod,1.0,1,0
+2651,57,Male,Rajshai,2022,Standard,1.0,30.33,12,1,Ewallet,2.0,0,1
+1427,32,Female,Sylhet,2024,Standard,1.0,27.47,7,0,e-wallet,5.0,0,0
+2751,64,Male,Dhaka,2024,Premium,9.0,51.53,5,0,ewallet,3.0,0,1
+1698,66,Male,Khulna,2022,Premium,9.0,32.78,4,2,cash on delivery,2.0,1,1
+1464,25,Male,chattogram,2022,Premium,1.0,57.01,8,2,CC,2.0,0,1
+2134,40,Female,Khulna,2022,Standard,24.0,25.41,11,1,Debit Card,2.0,0,1
+1352,37,Male,Rajshai,2023,Standard,3.0,46.36,3,0,creditcard,1.0,1,0
+1769,28,Male,Dhaka ,2024,Standard,3.0,16.54,8,1,CC,5.0,0,0
+729,21,Male,SYLHET,2021,Basic,5.0,14.91,4,0,E-Wallet,2.0,0,1
+2918,69,Female,dhaka,2022,Standard,15.0,40.58,2,1,CC,2.0,1,1
+1448,22,Female,silhet,2024,Basic,5.0,62.3,9,0,E-Wallet,1.0,1,1
+1125,21,Male,rajshahi,2022,Standard,4.0,45.8,9,1,CC,1.0,0,0
+2582,45,Female,khulna,2021,Basic,6.0,21.73,7,0,E-Wallet,1.0,1,1
+1682,45,Female,Dhaka ,2024,Standard,15.0,16.15,12,2,DC,5.0,0,1
+1974,22,Female,khulna,2022,Standard,25.0,29.42,6,0,E-Wallet,4.0,0,0
+2453,56,Female,Rajshahi,2023,Standard,10.0,23.16,7,1,ewallet,1.0,0,0
+612,26,Female,Chittagong,2023,Premium,6.0,31.23,3,1,CC,2.0,0,1
+630,42,Male,Dhka,2021,Standard,1.0,26.82,3,1,ewallet,2.0,0,0
+1278,40,Male,Dhaka ,2022,Standard,13.0,19.01,3,1,cash on delivery,2.0,1,1
+1111,19,Male,dhaka,2023,Standard,3.0,48.07,5,1,CC,1.0,1,1
+1302,23,Female,rajshahi,2024,Standard,2.0,24.37,3,0,creditcard,1.0,0,0
+758,45,Other,Chittagong,2024,Standard,5.0,23.02,2,3,Debit Card,2.0,0,1
+2692,39,Female,Khulna,2023,Basic,19.0,44.7,5,1,debit card,5.0,0,0
+1151,22,Male,Dhka,2023,Basic,48.0,65.47,3,2,ewallet,1.0,1,0
+505,59,Female,Rajshahi,2022,Standard,6.0,50.01,9,1,Cash on Delivery,3.0,1,0
+2590,52,Female,Dhka,2022,Premium,36.0,60.54,5,1,e-wallet,2.0,1,0
+67,45,Female,Rajshahi,2023,Standard,1.0,7.45,6,1,Debit Card,3.0,0,1
+523,59,Male,Dhaka,2024,Premium,9.0,26.99,6,3,debit card,5.0,0,1
+2976,29,Male,dhaka,2022,Standard,9.0,17.51,8,0,cash on delivery,4.0,1,1
+2758,54,Female,Dhaka ,2022,Standard,10.0,,6,2,e-wallet,1.0,1,0
+2802,56,Male,ctg,2023,Premium,11.0,20.14,6,4,Credit Card,4.0,0,0
+1424,45,Female,Rajshahi,2024,Premium,22.0,29.64,4,1,Ewallet,3.0,1,0
+2933,43,Male,Dhaka,2021,Basic,8.0,38.4,6,0,Credit Card,4.0,1,1
+2589,50,Male,Sylhet,2023,Standard,19.0,26.24,6,0,Credit Card,5.0,1,0
+1284,27,Male,,2024,Basic,2.0,38.37,9,1,Ewallet,1.0,0,1
+1021,50,Female,silhet,2021,Premium,11.0,5.0,8,1,Debit Card,3.0,1,0
+2116,25,Male,khulna,2023,Basic,8.0,15.3,8,2,DC,4.0,1,1
+162,30,Male,Khulna,2024,Basic,7.0,66.79,6,1,E-Wallet,3.0,0,0
+1253,48,Other,Chattogram,2024,Basic,5.0,55.03,9,3,COD,3.0,1,1
+2551,28,Male,Rajshahi,2022,Basic,10.0,36.85,7,1,ewallet,1.0,0,1
+2051,46,Male,Rajshai,2023,Standard,16.0,57.47,4,0,e-wallet,4.0,0,0
+2899,68,Male,DHAKA,2024,Basic,2.0,28.41,4,3,e-wallet,3.0,0,1
+2557,53,Female,silhet,2024,Basic,4.0,41.43,7,1,DC,3.0,0,0
+2947,66,Female,dhaka,2023,Standard,21.0,25.26,9,1,Debit Card,4.0,0,0
+942,49,Female,khulna,2024,Premium,1.0,56.63,9,2,DC,1.0,1,1
+2632,69,Other,Dhaka,2021,Standard,1.0,14.53,7,0,E-Wallet,4.0,0,0
+1235,44,Male,Dhaka ,2021,Standard,8.0,47.12,4,1,debit card,1.0,0,0
+330,64,Male,khulna,2023,Basic,11.0,31.99,5,3,Cash on Delivery,4.0,0,1
+125,35,Male,Sylhet,2023,Basic,6.0,22.25,6,0,Ewallet,2.0,0,0
+1254,33,Female,Khlna,2023,Basic,15.0,40.99,6,0,debit card,5.0,0,0
+725,28,Female,Dhaka,2024,Standard,2.0,5.0,3,1,Cash on Delivery,2.0,0,0
+2424,23,Male,Dhka,2023,Premium,48.0,40.21,9,0,credit card,3.0,0,0
+2205,56,Other,Sylhet,2022,Standard,14.0,5.0,4,2,Credit Card,5.0,0,0
+2228,32,Male,rajshahi,2024,Premium,18.0,28.92,9,0,ewallet,5.0,1,0
+2669,31,Male,DHAKA,2024,Standard,36.0,41.11,5,0,Debit Card,1.0,0,0
+2845,60,Male,Chittagong,2022,Basic,2.0,5.0,7,3,DC,2.0,1,1
+2685,22,Male,Khulna,2022,Premium,35.0,38.31,6,2,CC,5.0,0,0
+2360,65,Other,DHAKA,2024,Basic,13.0,52.91,6,1,Ewallet,1.0,0,1
+589,46,Male,Rajshai,2024,Standard,1.0,35.68,7,3,e-wallet,2.0,0,1
+2303,27,Male,Chattogram,2022,Premium,32.0,10.23,4,2,Debit Card,2.0,0,0
+1040,44,Male,Rajshai,2024,Basic,3.0,34.8,7,2,DC,2.0,0,1
+775,20,Female,dhaka,2024,Basic,6.0,46.52,10,1,DC,3.0,0,0
+1401,24,Female,silhet,2024,Standard,6.0,31.13,2,0,DC,5.0,0,0
+627,63,Male,rajshahi,2021,Premium,48.0,53.51,5,1,DC,4.0,1,0
+342,58,Male,Dhaka ,2023,Premium,5.0,9.5,3,0,Debit Card,2.0,1,1
+1425,65,Female,DHAKA,2022,Basic,3.0,57.15,4,0,E-Wallet,3.0,0,1
+2757,22,Female,Rajshahi,2024,Standard,32.0,65.01,5,0,credit card,4.0,0,0
+2223,21,Male,silhet,2024,Basic,8.0,53.03,2,3,CC,2.0,1,0
+2816,23,Female,rajshahi,2023,Premium,3.0,36.64,6,1,creditcard,5.0,1,0
+2364,64,Male,sylhet,2021,Basic,5.0,51.26,4,0,DC,2.0,1,1
+2312,27,Female,khulna,2021,Standard,12.0,32.57,3,1,CC,4.0,1,0
+2209,28,Female,Rajshahi,2021,Standard,7.0,21.92,8,0,e-wallet,2.0,0,1
+1388,47,Male,rajshahi,2023,Basic,27.0,34.57,4,2,credit card,3.0,0,1
+453,55,Female,Dhka,2021,Premium,22.0,55.1,7,0,Cash on Delivery,3.0,0,1
+911,23,Male,,2022,Standard,16.0,37.46,9,3,DC,2.0,1,1
+2941,54,Female,Khulna,2022,Basic,42.0,26.16,6,1,cash on delivery,1.0,0,1
+762,18,Male,chattogram,2022,Standard,5.0,22.49,4,0,cod,3.0,1,1
+1842,50,Male,dhaka,2023,Standard,8.0,65.09,1,1,creditcard,1.0,1,1
+1162,22,Female,Dhaka ,2024,Premium,3.0,17.62,4,2,Cash on Delivery,3.0,0,1
+2653,51,Female,Dhaka,2022,Premium,7.0,46.43,4,0,ewallet,3.0,1,0
+2074,56,Female,Dhaka,2021,Standard,1.0,19.64,6,1,debit card,1.0,0,1
+2147,63,Male,chattogram,2024,Basic,3.0,27.72,5,1,debit card,4.0,0,1
+1522,28,Female,sylhet,2023,Basic,10.0,45.87,2,1,Debit Card,1.0,1,1
+2162,57,Male,Dhaka ,2024,Premium,7.0,47.2,7,1,CC,3.0,1,0
+1913,39,Female,Dhka,2021,Basic,4.0,47.52,7,2,debit card,4.0,0,0
+2052,37,Male,Dhaka,2022,Standard,14.0,23.27,11,1,CC,4.0,1,0
+1300,21,Male,chattogram,2024,Basic,4.0,32.75,5,0,E-Wallet,1.0,0,1
+2983,34,Male,Chattogram,2023,Standard,8.0,39.36,7,0,Debit Card,2.0,0,0
+2425,30,Female,Rajshai,2023,Basic,19.0,59.65,7,3,CC,2.0,1,0
+549,23,Male,Chittagong,2021,Premium,36.0,68.55,8,1,Credit Card,3.0,1,0
+1126,43,Female,khulna,2024,Basic,4.0,46.35,8,2,Cash on Delivery,5.0,1,0
+516,29,Male,Sylhet,2022,Basic,23.0,25.58,2,0,credit card,4.0,1,0
+99,33,Male,Rajshahi,2022,Standard,9.0,,4,1,E-Wallet,1.0,1,1
+1826,41,Female,Khlna,2021,Standard,5.0,16.83,11,1,debit card,2.0,1,1
+922,51,Female,DHAKA,2024,Premium,9.0,23.33,5,4,debit card,2.0,0,1
+365,51,Female,Chattogram,2022,Standard,7.0,52.11,5,0,Credit Card,4.0,1,0
+513,46,Male,ctg,2024,Standard,5.0,38.36,6,0,cash on delivery,1.0,1,0
+1106,67,Male,dhaka,2024,Basic,4.0,18.56,8,4,DC,3.0,1,1
+2278,66,Female,khulna,2021,Basic,21.0,44.45,7,1,credit card,2.0,1,0
+109,31,Male,Khlna,2023,Standard,5.0,7.2,10,1,creditcard,2.0,0,1
+2310,28,Female,Chittagong,2023,Basic,24.0,23.94,5,2,Ewallet,2.0,1,0
+1859,46,Female,sylhet,2021,Standard,16.0,25.98,4,2,DC,5.0,1,0
+1446,20,Male,DHAKA,2023,Standard,25.0,16.84,5,1,CC,3.0,1,0
+1050,26,Male,silhet,2024,Standard,5.0,22.03,4,0,debit card,1.0,0,1
+1521,47,Female,Khlna,2023,Premium,10.0,,8,3,Debit Card,3.0,1,0
+1243,29,Male,Chittagong,2022,Basic,19.0,40.65,8,1,credit card,1.0,0,0
+1893,43,Female,chattogram,2022,Basic,1.0,38.25,7,0,ewallet,2.0,0,1
+2833,23,Male,chattogram,2022,Standard,1.0,34.01,6,2,creditcard,1.0,0,1
+1312,66,Male,Sylhet,2022,Standard,11.0,10.31,10,1,Debit Card,2.0,0,1
+1634,50,Male,Rajshahi,2022,Premium,7.0,22.58,10,2,Credit Card,5.0,1,1
+567,28,Male,Sylhet,2023,Premium,15.0,54.89,4,2,debit card,2.0,0,0
+21,25,Female,Dhaka ,2024,Basic,40.0,29.45,4,2,CC,4.0,0,1
+2580,32,Male,silhet,2023,Basic,3.0,40.02,4,0,CC,2.0,0,1
+372,26,Male,Dhaka ,2021,Standard,37.0,60.19,7,0,Debit Card,3.0,1,0
+1873,61,Male,Dhaka,2024,Basic,19.0,26.26,8,1,E-Wallet,3.0,1,1
+1385,55,Male,sylhet,2024,Standard,42.0,42.19,9,0,credit card,2.0,0,0
+303,51,Female,khulna,2024,Premium,4.0,24.63,5,1,ewallet,5.0,1,1
+819,54,Female,Chattogram,2024,Standard,45.0,34.05,3,2,ewallet,3.0,0,0
+2383,49,Female,chattogram,2023,Basic,3.0,58.1,5,1,ewallet,,0,0
+195,45,Female,ctg,2024,Premium,13.0,21.31,1,0,ewallet,3.0,0,1
+1396,30,Female,Dhka,2024,Basic,1.0,5.0,4,1,ewallet,,1,1
+2428,58,Female,Dhaka,2021,Standard,30.0,28.13,7,3,CC,1.0,1,0
+2113,67,Female,chattogram,2023,Basic,2.0,68.48,10,0,Debit Card,1.0,1,0
+2509,38,Male,Khlna,2022,Basic,3.0,45.57,11,2,E-Wallet,2.0,1,1
+1293,48,Female,sylhet,2024,Premium,18.0,26.55,7,2,credit card,2.0,0,0
+1585,40,Female,DHAKA,2023,Standard,6.0,32.1,6,2,E-Wallet,5.0,0,1
+2699,27,Female,Sylhet,2021,Basic,3.0,44.83,3,0,DC,5.0,0,1
+1673,61,Male,Chittagong,2023,Basic,48.0,58.98,3,1,DC,2.0,1,0
+841,67,Female,silhet,2022,Standard,13.0,7.36,6,2,E-Wallet,2.0,1,1
+1745,50,Female,Chattogram,2021,Basic,22.0,31.05,4,2,Debit Card,3.0,0,1
+371,54,Female,Dhaka ,2024,Premium,39.0,49.72,8,0,Cash on Delivery,3.0,1,0
+629,56,Female,Chittagong,2022,Standard,1.0,36.09,3,1,DC,2.0,0,0
+2344,62,Male,sylhet,2024,Basic,27.0,70.83,6,2,creditcard,1.0,0,0
+943,67,Other,Dhaka,2021,Standard,16.0,45.89,4,1,ewallet,4.0,0,0
+2834,55,Female,khulna,2023,Premium,9.0,48.95,11,1,Credit Card,4.0,0,0
+1175,26,Other,dhaka,2023,Basic,10.0,59.92,4,0,debit card,1.0,0,0
+2689,31,Male,Rajshai,2023,Premium,18.0,50.95,6,1,e-wallet,1.0,0,0
+1806,27,Male,silhet,2024,Premium,11.0,44.09,7,0,credit card,2.0,0,1
+1835,67,Female,Khulna,2023,Basic,14.0,37.04,5,1,debit card,5.0,1,1
+2668,18,Male,Dhaka,2022,Basic,9.0,56.02,9,2,Debit Card,4.0,1,1
+2865,37,Female,DHAKA,2021,Basic,5.0,53.56,7,0,creditcard,3.0,0,1
+1346,48,Male,rajshahi,2024,Basic,10.0,32.74,6,1,DC,1.0,1,1
+2412,45,Male,Chattogram,2024,Basic,5.0,50.34,7,1,Debit Card,1.0,0,1
+312,62,Male,DHAKA,2024,Standard,6.0,28.48,3,2,credit card,4.0,1,1
+2249,33,Male,dhaka,2023,Standard,23.0,22.81,1,1,CC,1.0,0,0
+1504,38,Male,Khulna,2023,Basic,37.0,14.63,4,0,creditcard,1.0,0,0
+604,57,Male,,2024,Standard,15.0,35.02,5,0,debit card,3.0,1,0
+2469,30,Female,Khulna,2022,Premium,10.0,68.08,7,2,creditcard,2.0,0,1
+726,26,Male,DHAKA,2022,Basic,22.0,43.55,6,0,Ewallet,5.0,1,0
+2951,38,Male,silhet,2024,Basic,2.0,53.3,7,1,creditcard,2.0,1,0
+2306,60,Male,Khulna,2021,Standard,3.0,46.2,11,1,E-Wallet,4.0,1,1
+1708,27,Male,Dhaka,2024,Standard,2.0,5.0,4,2,ewallet,3.0,1,1
+1590,30,Male,Khlna,2022,Premium,3.0,5.0,7,2,creditcard,4.0,0,1
+1298,50,Female,Khlna,2024,Basic,13.0,45.52,14,1,DC,5.0,1,1
+1715,29,Female,Dhaka ,2024,Standard,8.0,12.75,1,1,CC,4.0,0,1
+74,48,Female,Dhaka ,2022,Standard,8.0,34.89,6,1,Debit Card,3.0,0,1
+541,66,Female,Dhaka ,2022,Basic,3.0,,6,0,debit card,2.0,1,1
+1985,69,Female,khulna,2024,Standard,35.0,32.94,9,0,cod,4.0,1,0
+2819,65,Male,Dhaka ,2022,Premium,13.0,38.51,6,0,CC,2.0,0,1
+785,68,Male,Rajshai,2024,Standard,3.0,35.5,6,2,ewallet,1.0,0,0
+199,60,Male,Dhaka,2024,Basic,1.0,37.89,3,0,Credit Card,1.0,0,1
+209,39,Male,Rajshai,2023,Basic,15.0,28.12,4,4,creditcard,4.0,0,1
+70,45,Female,ctg,2021,Basic,26.0,29.41,5,2,Credit Card,1.0,0,0
+1756,44,Female,dhaka,2021,Standard,2.0,42.64,6,2,Credit Card,3.0,1,1
+756,39,Other,khulna,2023,Premium,6.0,20.24,10,0,Ewallet,3.0,0,1
+479,22,Male,khulna,2024,Basic,35.0,21.27,11,0,Ewallet,3.0,0,0
+2337,22,Female,ctg,2023,Basic,10.0,5.0,5,2,Ewallet,3.0,1,1
+497,38,Male,Chittagong,2022,Standard,28.0,43.55,12,1,credit card,1.0,0,0
+2591,50,Female,Khulna,2023,Basic,1.0,28.09,4,0,Cash on Delivery,3.0,1,1
+2305,29,Female,rajshahi,2024,Standard,8.0,18.68,5,1,,4.0,1,1
+1355,23,Female,Sylhet,2022,Standard,1.0,36.48,6,1,Ewallet,5.0,1,1
+990,49,Female,DHAKA,2022,Premium,7.0,27.78,5,2,CC,4.0,1,0
+1201,26,Male,khulna,2024,Basic,1.0,39.04,9,2,Credit Card,5.0,0,0
+1012,64,Female,Sylhet,2022,Standard,12.0,21.5,8,2,Cash on Delivery,,1,0
+269,25,Male,khulna,2024,Basic,1.0,19.85,8,2,CC,2.0,0,1
+2252,69,Male,Dhka,2024,Standard,35.0,5.99,5,1,CC,1.0,0,0
+1934,51,Female,Dhaka ,2023,Basic,48.0,22.02,10,6,creditcard,1.0,0,0
+1327,43,Female,khulna,2024,Standard,13.0,42.49,2,2,CC,1.0,1,1
+116,33,Male,Rajshai,2022,Standard,2.0,67.47,8,0,creditcard,5.0,0,0
+1334,37,Male,Dhka,2023,Standard,11.0,32.6,3,2,Credit Card,4.0,0,0
+172,69,Male,Dhka,2024,Standard,25.0,41.28,12,0,Debit Card,,1,0
+3,43,Female,Dhaka ,2024,Standard,8.0,48.37,5,1,creditcard,4.0,0,0
+1456,20,Male,Dhka,2023,Basic,5.0,49.22,5,3,creditcard,2.0,0,1
+1983,58,Female,khulna,2022,Premium,9.0,28.03,4,2,debit card,4.0,0,0
+1062,60,Other,Dhaka ,2024,Standard,38.0,25.84,5,2,ewallet,3.0,0,0
+2018,49,Female,dhaka,2024,Standard,25.0,24.31,6,1,credit card,1.0,0,1
+118,26,Male,Khlna,2024,Basic,2.0,26.34,3,1,COD,4.0,1,1
+669,48,Female,Dhka,2022,Basic,28.0,11.98,7,0,Debit Card,3.0,0,1
+868,34,Male,khulna,2022,Standard,22.0,52.89,6,0,CC,1.0,0,0
+2593,61,Female,Sylhet,2023,Standard,38.0,44.52,5,2,DC,2.0,1,0
+440,40,Male,DHAKA,2022,Standard,1.0,56.22,7,2,debit card,3.0,1,1
+641,43,Other,Dhaka,2022,Basic,1.0,63.93,7,3,ewallet,3.0,0,1
+233,69,Male,Dhaka,2024,Basic,22.0,35.78,5,1,credit card,4.0,1,0
+278,59,Female,khulna,2021,Premium,11.0,23.74,7,1,Ewallet,3.0,0,0
+2902,24,Female,rajshahi,2021,Premium,47.0,28.99,5,2,credit card,,1,0
+59,41,Female,Dhka,2023,Basic,4.0,47.15,6,1,Credit Card,4.0,1,1
+438,52,Male,Sylhet,2023,Basic,42.0,43.25,4,2,CC,5.0,0,0
+558,61,Male,Dhaka,2024,Premium,9.0,51.44,5,1,Cash on Delivery,,0,0
+1357,37,Female,Dhaka ,2024,Standard,11.0,60.88,8,2,Credit Card,1.0,0,1
+1039,64,Female,Khulna,2022,Premium,7.0,27.82,6,2,Debit Card,2.0,0,0
+1503,42,Female,Khulna,2024,Standard,28.0,59.52,7,0,Credit Card,2.0,0,0
+975,20,Female,Dhaka ,2023,Premium,35.0,36.28,6,0,Cash on Delivery,5.0,0,0
+1058,33,Male,sylhet,2022,Standard,7.0,47.5,2,2,Cash on Delivery,4.0,0,1
+695,35,Female,Dhka,2024,Basic,48.0,37.12,5,0,DC,3.0,0,0
+525,26,Male,Khulna,2023,Standard,21.0,42.15,7,0,credit card,1.0,0,0
+1103,21,Female,rajshahi,2024,Basic,28.0,21.57,4,3,CC,,0,0
+2242,66,Female,Rajshahi,2024,Basic,31.0,49.06,5,4,creditcard,3.0,1,1
+995,25,Male,Rajshai,2021,Standard,8.0,15.24,7,3,e-wallet,2.0,1,1
+2972,39,Male,Dhka,2023,Basic,1.0,28.8,5,1,credit card,3.0,0,1
+2956,62,Female,silhet,2021,Premium,4.0,24.25,9,0,Credit Card,4.0,0,0
+551,19,Other,Dhaka,2021,Premium,4.0,16.21,10,2,Debit Card,5.0,1,0
+72,37,Female,Dhka,2021,Standard,3.0,56.03,6,3,COD,1.0,0,1
+683,62,Male,DHAKA,2024,Premium,9.0,47.79,5,0,debit card,5.0,1,0
+428,46,Male,Chittagong,2021,Basic,7.0,33.24,6,0,Debit Card,2.0,0,1
+524,60,Male,Khulna,2024,Standard,5.0,10.71,6,2,debit card,4.0,0,0
+1459,67,Female,Dhka,2021,Standard,1.0,18.12,5,2,e-wallet,5.0,1,0
+2771,65,Male,Dhaka ,2022,Basic,24.0,46.57,4,1,Debit Card,4.0,0,0
+1784,27,Male,ctg,2023,Basic,1.0,37.05,10,1,DC,4.0,0,1
+509,63,Female,Khlna,2024,Standard,19.0,49.4,9,1,creditcard,2.0,1,0
+1604,48,Female,Khlna,2023,Standard,9.0,39.32,7,1,Ewallet,5.0,0,0
+2564,42,Male,SYLHET,2023,Standard,3.0,24.75,3,0,Credit Card,4.0,0,1
+1812,25,Male,dhaka,2024,Basic,7.0,32.56,8,1,CC,1.0,1,1
+2964,22,Male,Khulna,2023,Basic,6.0,47.62,10,0,Debit Card,1.0,0,1
+2825,43,Female,Dhka,2021,Basic,32.0,32.3,6,4,CC,,1,0
+2806,39,Male,Dhaka,2024,Basic,26.0,57.87,5,0,debit card,5.0,1,0
+1354,46,Male,Dhaka ,2024,Standard,30.0,69.01,5,0,ewallet,2.0,0,0
+2043,39,Female,Chittagong,2024,Basic,11.0,40.79,11,0,e-wallet,3.0,0,1
+2319,42,Female,DHAKA,2023,Basic,15.0,24.72,6,1,CC,4.0,0,0
+2065,24,Male,SYLHET,2023,Standard,4.0,46.31,3,3,Ewallet,4.0,1,0
+748,39,Male,khulna,2023,Basic,12.0,40.52,2,0,debit card,4.0,1,1
+1221,28,Female,Dhka,2024,Basic,12.0,5.0,10,1,CC,4.0,1,1
+881,18,Female,Dhka,2023,Basic,38.0,16.05,4,1,credit card,4.0,0,0
+319,40,Male,Sylhet,2024,Standard,1.0,53.91,7,1,DC,4.0,0,0
+2195,41,Male,Dhka,2021,Basic,6.0,40.74,5,1,creditcard,3.0,1,1
+2501,24,Female,sylhet,2023,Standard,30.0,36.57,11,1,ewallet,2.0,0,0
+1351,18,Other,DHAKA,2021,Premium,16.0,27.59,8,1,creditcard,3.0,1,1
+2392,61,Female,DHAKA,2023,Basic,3.0,42.88,5,1,Ewallet,3.0,0,0
+265,64,Female,SYLHET,2021,Basic,1.0,45.91,10,0,DC,2.0,0,1
+1746,69,Female,Sylhet,2024,Standard,28.0,36.54,7,1,debit card,1.0,0,1
+2404,42,Female,Dhaka,2023,Premium,14.0,54.01,7,1,credit card,3.0,1,1
+2442,22,Male,ctg,2023,Basic,25.0,25.86,11,4,debit card,1.0,0,0
+1615,44,Male,Chattogram,2024,Basic,12.0,54.41,10,1,DC,4.0,1,0
+2013,65,Male,Khlna,2022,Premium,8.0,24.34,8,1,Debit Card,4.0,0,1
+1379,39,Female,Chattogram,2024,Basic,21.0,42.39,11,1,Credit Card,3.0,1,1
+682,39,Female,Dhaka ,2024,Standard,1.0,,8,1,CC,2.0,1,0
+1063,66,Male,Rajshahi,2023,Basic,3.0,36.64,7,1,DC,4.0,0,1
+2060,36,Male,Dhaka ,2023,Basic,19.0,11.87,3,3,DC,5.0,0,1
+875,37,Female,silhet,2024,Basic,7.0,21.4,3,0,credit card,4.0,1,0
+1700,47,Female,Dhka,2024,Standard,17.0,43.56,9,1,DC,1.0,1,0
+2308,50,Female,rajshahi,2022,Premium,18.0,57.34,5,1,Ewallet,4.0,0,0
+1237,39,Male,khulna,2024,Standard,13.0,55.64,8,0,debit card,3.0,0,0
+1155,33,Female,Chittagong,2023,Standard,2.0,30.68,10,1,credit card,3.0,1,0
+590,59,Male,Khulna,2022,Standard,1.0,11.77,6,2,ewallet,1.0,1,1
+106,61,Female,Dhaka,2022,Basic,24.0,49.57,4,2,ewallet,5.0,0,0
+44,66,Male,Dhka,2021,Standard,6.0,53.34,6,2,Debit Card,5.0,1,0
+1256,29,Female,rajshahi,2023,Standard,3.0,13.39,9,0,Ewallet,2.0,0,1
+1935,44,Male,dhaka,2023,Basic,2.0,52.45,10,1,E-Wallet,1.0,1,1
+354,27,Female,Sylhet,2022,Standard,24.0,33.39,7,1,DC,3.0,0,1
+262,61,Male,ctg,2024,Basic,16.0,43.49,9,5,Credit Card,1.0,0,0
+2537,42,Male,chattogram,2024,Basic,7.0,26.24,6,0,CC,2.0,1,1
+1367,20,Male,ctg,2021,Standard,6.0,21.41,5,0,CC,2.0,1,1
+1760,29,Male,Khlna,2024,Basic,15.0,35.89,4,3,E-Wallet,2.0,1,0
+778,30,Male,rajshahi,2023,Standard,3.0,36.86,2,1,CC,3.0,0,0
+1472,65,Male,Chittagong,2022,Basic,2.0,37.46,8,1,debit card,3.0,0,1
+292,67,Male,Chittagong,2022,Standard,13.0,34.66,8,2,creditcard,3.0,0,0
+2087,28,Female,dhaka,2023,Standard,11.0,57.21,5,0,cod,2.0,1,0
+1299,43,Male,Chattogram,2022,Basic,39.0,26.62,8,0,creditcard,1.0,1,0
+393,57,Male,Rajshai,2023,Standard,3.0,31.92,4,0,debit card,4.0,1,1
+1123,58,Female,Chattogram,2024,Basic,23.0,31.9,8,1,E-Wallet,4.0,0,1
+2741,23,Female,DHAKA,2023,Standard,4.0,50.15,6,2,CC,2.0,0,1
+2497,34,Male,Dhaka,2023,Standard,1.0,37.09,10,2,COD,4.0,0,0
+532,64,Male,Dhka,2024,Basic,11.0,49.52,3,3,Debit Card,3.0,1,1
+671,45,Male,Rajshai,2023,Standard,14.0,14.47,4,1,Ewallet,3.0,0,1
+1943,61,Male,Khulna,2023,Standard,5.0,16.49,7,1,debit card,4.0,0,0
+1397,40,Male,Khlna,2023,Standard,2.0,41.77,6,0,creditcard,5.0,0,1
+2300,43,Female,dhaka,2022,Basic,9.0,18.96,7,0,E-Wallet,1.0,0,1
+122,62,Male,Rajshai,2024,Premium,13.0,17.21,6,3,cash on delivery,2.0,0,1
+1646,28,Female,silhet,2024,Basic,15.0,25.0,2,2,creditcard,1.0,0,0
+2658,65,Female,Chittagong,2022,Standard,15.0,27.18,11,0,Debit Card,4.0,1,0
+226,45,Female,Chattogram,2024,Basic,47.0,69.8,5,0,creditcard,2.0,0,0
+1141,28,Male,SYLHET,2022,Basic,9.0,42.09,7,4,e-wallet,3.0,0,0
+216,43,Female,DHAKA,2023,Premium,2.0,36.1,6,1,Ewallet,1.0,1,0
+2484,39,Female,Dhka,2024,Basic,3.0,40.18,6,3,DC,1.0,1,1
+593,36,Female,chattogram,2021,Standard,2.0,26.9,5,2,credit card,3.0,1,1
+2993,67,Female,Khlna,2022,Standard,48.0,31.68,4,0,debit card,2.0,1,0
+2842,65,Female,DHAKA,2021,Standard,29.0,17.63,4,0,DC,4.0,0,0
+2688,55,Male,Chittagong,2023,Premium,13.0,19.09,6,1,debit card,3.0,0,1
+2456,35,Female,Dhka,2023,Premium,7.0,76.33,4,2,credit card,1.0,0,0
+2000,64,Female,dhaka,2024,Standard,3.0,35.2,11,0,credit card,4.0,1,1
+972,38,Male,Dhaka ,2022,Premium,15.0,50.4,5,2,Credit Card,4.0,0,0
+82,68,Female,Khulna,2021,Standard,5.0,47.67,8,1,CC,3.0,0,0
+2433,54,Male,Khulna,2021,Premium,5.0,19.79,8,1,creditcard,1.0,0,1
+1701,47,Male,chattogram,2022,Standard,9.0,24.9,11,1,credit card,3.0,1,0
+1211,57,Male,Dhaka,2022,Premium,19.0,31.43,6,1,credit card,2.0,1,0
+2698,28,Female,ctg,2022,Standard,10.0,31.64,3,3,Credit Card,,1,0
+332,64,Male,Dhaka,2021,Premium,2.0,45.9,7,1,,1.0,1,0
+702,58,Male,Rajshahi,2021,Basic,37.0,49.63,5,2,cod,5.0,0,0
+2820,41,Male,khulna,2024,Standard,12.0,37.13,5,1,Credit Card,3.0,1,1
+1727,34,Female,Dhka,2021,Premium,25.0,44.68,4,1,debit card,3.0,1,1
+304,26,Male,Dhaka ,2022,Basic,22.0,27.54,5,0,Credit Card,3.0,0,0
+1095,63,Male,rajshahi,2023,Standard,2.0,29.35,6,0,CC,3.0,0,0
+425,40,Other,chattogram,2021,Premium,12.0,48.3,11,0,E-Wallet,5.0,0,0
+546,25,Female,Chattogram,2023,Standard,16.0,18.96,9,4,DC,2.0,0,1
+2199,33,Female,Rajshahi,2022,Standard,11.0,52.48,6,3,DC,5.0,1,1
+1881,66,Male,Dhaka ,2022,Basic,7.0,20.26,3,2,ewallet,1.0,1,1
+2115,18,Female,Rajshahi,2024,Basic,2.0,18.31,8,0,Debit Card,4.0,1,0
+709,25,Female,Dhaka ,2023,Basic,11.0,50.29,8,2,DC,2.0,1,1
+2879,18,Male,Dhka,2024,Standard,9.0,43.39,6,1,debit card,1.0,0,1
+2114,36,Male,Dhaka,2022,Basic,10.0,29.09,9,0,DC,1.0,0,0
+230,54,Male,Sylhet,2022,Premium,13.0,32.27,9,3,Cash on Delivery,3.0,0,1
+258,58,Male,rajshahi,2024,Basic,1.0,33.22,6,0,credit card,4.0,0,0
+1482,59,Male,Rajshai,2024,Basic,4.0,19.94,10,1,Cash on Delivery,1.0,1,1
+1036,67,Female,DHAKA,2024,Standard,4.0,45.56,5,0,Ewallet,2.0,1,0
+2084,36,Female,dhaka,2024,Standard,13.0,23.16,7,1,Ewallet,1.0,0,0
+455,41,Female,Dhaka ,2022,Basic,1.0,39.69,6,1,e-wallet,3.0,0,0
+1251,60,Male,Chattogram,2024,Basic,16.0,40.19,6,2,ewallet,3.0,0,1
+1602,59,Male,DHAKA,2023,Standard,9.0,25.38,5,1,e-wallet,1.0,0,0
+944,33,Male,Sylhet,2023,Basic,28.0,25.04,7,0,e-wallet,1.0,1,1
+584,64,Male,sylhet,2023,Standard,9.0,46.94,8,0,credit card,4.0,1,0
+1093,22,Female,Dhaka ,2023,Basic,23.0,29.45,6,1,COD,1.0,0,1
+529,34,Female,Chittagong,2022,Standard,21.0,31.03,6,3,Debit Card,1.0,1,0
+1044,47,Female,Dhka,2024,Standard,6.0,48.75,4,2,credit card,4.0,0,1
+2227,55,Male,chattogram,2023,Standard,1.0,,8,2,COD,1.0,0,0
+1744,35,Female,Khulna,2023,Standard,33.0,41.65,6,3,creditcard,4.0,0,0
+1742,32,Female,silhet,2022,Standard,2.0,16.2,4,1,credit card,4.0,0,0
+792,38,Female,chattogram,2023,Basic,12.0,42.17,10,3,E-Wallet,4.0,0,1
+2772,32,Male,chattogram,2023,Premium,10.0,21.86,7,0,Cash on Delivery,1.0,1,1
+134,18,Male,Khlna,2023,Basic,8.0,33.21,9,0,Credit Card,5.0,0,1
+802,38,Male,rajshahi,2024,Basic,14.0,14.05,4,1,Credit Card,5.0,1,0
+2281,52,Male,silhet,2022,Premium,9.0,16.86,11,1,CC,2.0,1,0
+1159,20,Female,Rajshahi,2024,Standard,1.0,32.74,9,2,ewallet,5.0,0,1
+2948,53,Female,dhaka,2023,Standard,4.0,45.33,12,1,E-Wallet,5.0,1,1
+2215,68,Male,dhaka,2022,Standard,14.0,42.91,6,2,cash on delivery,4.0,0,0
+2857,33,Male,Dhaka ,2024,Basic,4.0,52.07,11,0,Debit Card,1.0,0,1
+1584,28,Female,Dhaka ,2022,Premium,1.0,7.59,6,1,e-wallet,5.0,0,1
+518,46,Male,Chattogram,2022,Standard,7.0,53.86,6,1,COD,4.0,1,0
+1695,64,Female,Rajshai,2023,Standard,13.0,31.05,6,0,Credit Card,5.0,1,1
+1802,31,Male,ctg,2022,Standard,14.0,24.34,2,3,debit card,,0,1
+1849,46,Female,Dhka,2022,Premium,20.0,51.32,6,0,cash on delivery,1.0,0,0
+2849,24,Female,Chattogram,2021,Premium,37.0,24.24,9,0,DC,1.0,0,0
+1688,57,Female,Khlna,2022,Standard,2.0,26.6,5,2,Debit Card,1.0,0,0
+1174,65,Female,ctg,2023,Premium,2.0,45.62,8,1,E-Wallet,1.0,1,0
+316,36,Female,khulna,2022,Premium,5.0,36.74,5,1,ewallet,4.0,0,1
+605,54,Male,dhaka,2022,Standard,19.0,38.67,11,3,DC,3.0,0,0
+2667,49,Female,sylhet,2024,Standard,23.0,35.26,6,0,Ewallet,4.0,1,0
+1793,55,Female,Dhaka,2021,Basic,28.0,44.32,9,1,debit card,5.0,1,1
+1537,18,Female,dhaka,2024,Basic,24.0,52.09,7,1,credit card,4.0,1,0
+2349,69,Other,sylhet,2022,Standard,6.0,41.43,5,0,ewallet,3.0,0,1
+2393,45,Female,Chattogram,2022,Standard,41.0,33.77,8,1,Ewallet,2.0,0,0
+2048,63,Female,chattogram,2021,Premium,3.0,28.88,7,0,credit card,3.0,0,0
+409,66,Female,Khulna,2024,Basic,16.0,42.69,16,0,credit card,5.0,0,0
+2569,25,Female,Khlna,2024,Standard,4.0,36.45,8,3,Ewallet,4.0,1,1
+1855,18,Female,rajshahi,2024,Basic,19.0,26.33,4,1,ewallet,4.0,0,1
+158,41,Male,Khulna,2022,Standard,12.0,52.15,8,0,E-Wallet,4.0,1,0
+2077,63,Male,chattogram,2023,Standard,18.0,28.12,8,1,Credit Card,4.0,0,0
+1345,19,Male,DHAKA,2023,Standard,18.0,5.0,5,1,DC,4.0,1,1
+495,38,Female,Khulna,2024,Basic,17.0,17.72,4,1,CC,4.0,1,0
+28,23,Female,Rajshai,2022,Standard,4.0,39.34,5,3,COD,1.0,1,1
+1753,39,Female,Dhaka ,2024,Standard,3.0,34.28,9,0,Credit Card,5.0,0,1
+431,56,Female,Dhaka ,2024,Basic,1.0,41.2,7,2,Debit Card,1.0,1,1
+1643,33,Male,Rajshahi,2021,Basic,3.0,41.51,9,2,E-Wallet,4.0,1,0
+104,26,Female,Chittagong,2023,Standard,30.0,49.98,6,3,cash on delivery,5.0,0,0
+2169,59,Female,Dhaka ,2023,Basic,19.0,40.28,1,2,CC,1.0,0,1
+1263,32,Female,khulna,2024,Premium,13.0,46.0,9,0,CC,4.0,0,0
+197,63,Female,Sylhet,2021,Basic,1.0,16.41,8,2,ewallet,5.0,0,1
+1047,63,Male,Chattogram,2024,Basic,15.0,27.41,4,3,Credit Card,3.0,1,1
+786,59,Female,Chattogram,2024,Standard,8.0,33.79,7,2,COD,2.0,1,0
+1368,56,Female,Rajshai,2022,Basic,3.0,36.1,8,1,DC,2.0,0,0
+2818,34,Female,Rajshai,2024,Standard,8.0,28.95,7,1,creditcard,1.0,1,1
+242,62,Male,chattogram,2021,Basic,1.0,24.04,6,1,ewallet,2.0,0,1
+188,31,Other,Rajshahi,2023,Premium,12.0,34.85,5,0,DC,2.0,0,1
+1475,45,Female,DHAKA,2024,Standard,20.0,26.29,8,1,DC,5.0,1,0
+1051,43,Male,Dhaka ,2024,Basic,13.0,28.29,7,1,credit card,2.0,1,1
+743,47,Female,Chattogram,2022,Standard,48.0,37.29,7,0,CC,1.0,0,0
+967,18,Other,Dhaka,2023,Basic,5.0,45.56,10,0,Debit Card,1.0,0,1
+295,62,Female,Rajshai,2023,Standard,16.0,35.86,7,0,COD,5.0,0,0
+1964,21,Male,Dhka,2022,Basic,8.0,45.86,5,0,ewallet,1.0,1,0
+2982,35,Male,sylhet,2024,Premium,24.0,54.65,7,1,credit card,1.0,0,0
+1795,39,Male,Dhka,2022,Basic,11.0,54.23,7,3,credit card,3.0,0,1
+761,45,Female,ctg,2023,Basic,3.0,32.17,5,0,Ewallet,5.0,0,0
+2109,69,Male,Rajshahi,2023,Standard,7.0,30.57,9,0,Ewallet,4.0,1,0
+1225,45,Female,Dhaka ,2024,Standard,1.0,29.99,5,3,e-wallet,5.0,1,0
+978,66,Male,Rajshai,2024,Basic,18.0,47.84,4,2,CC,4.0,0,0
+2258,27,Female,Khlna,2024,Premium,4.0,43.99,10,2,cash on delivery,1.0,1,0
+2910,47,Male,rajshahi,2021,Standard,7.0,65.88,5,1,credit card,3.0,1,1
+1109,47,Male,Dhaka ,2021,Standard,3.0,41.43,9,1,CC,2.0,0,1
+2124,31,Female,DHAKA,2023,Premium,30.0,32.47,6,1,Debit Card,5.0,0,0
+1725,57,Male,DHAKA,2022,Basic,20.0,44.26,5,0,creditcard,3.0,1,0
+300,44,Female,Khulna,2023,Basic,7.0,,8,0,debit card,2.0,0,0
+1926,48,Male,Dhaka,2023,Basic,16.0,39.22,11,1,credit card,4.0,0,0
+517,40,Male,Rajshahi,2022,Standard,12.0,29.41,8,1,cod,3.0,1,0
+647,48,Male,Khlna,2024,Basic,1.0,31.92,6,1,Credit Card,4.0,0,0
+222,36,Female,Khlna,2023,Basic,3.0,29.51,5,0,ewallet,5.0,0,1
+366,39,Other,Khulna,2022,Premium,2.0,20.88,6,2,Debit Card,1.0,1,0
+1886,60,Male,ctg,2021,Premium,11.0,17.79,8,1,Credit Card,3.0,0,1
+469,22,Male,ctg,2023,Standard,23.0,51.26,7,0,credit card,1.0,0,0
+1429,45,Male,dhaka,2023,Standard,6.0,39.5,6,3,debit card,1.0,0,0
+159,39,Male,Dhka,2024,Standard,2.0,30.55,7,0,debit card,1.0,0,1
+54,28,Female,Chattogram,2022,Premium,3.0,28.65,10,2,e-wallet,4.0,0,0
+1922,27,Other,Dhka,2024,Basic,3.0,39.54,4,2,Cash on Delivery,2.0,1,1
+1946,49,Male,Dhaka ,2022,Basic,20.0,31.31,5,1,COD,3.0,1,1
+2189,69,Male,Chittagong,2022,Standard,3.0,30.89,3,0,cod,4.0,1,0
+1408,55,Other,Dhaka ,2023,Premium,14.0,53.35,4,1,CC,4.0,1,0
+2672,18,Female,rajshahi,2022,Basic,8.0,31.6,7,1,credit card,5.0,0,0
+764,43,Male,Dhaka ,2023,Basic,14.0,58.55,7,0,Credit Card,3.0,1,0
+3000,56,Male,Dhaka ,2021,Premium,11.0,35.91,5,2,CC,3.0,0,1
+463,37,Other,chattogram,2022,Standard,4.0,25.38,3,2,e-wallet,2.0,0,1
+2250,49,Male,Dhaka ,2024,Basic,35.0,44.77,3,1,e-wallet,3.0,0,1
+213,32,Female,Khlna,2023,Basic,25.0,45.13,8,2,Credit Card,1.0,1,1
+1613,44,Female,Rajshai,2021,Basic,43.0,47.27,6,1,creditcard,3.0,1,0
+1490,41,Male,Chittagong,2021,Premium,30.0,37.19,12,0,Debit Card,1.0,0,0
+1972,61,Female,SYLHET,2023,Basic,1.0,5.42,9,0,creditcard,3.0,1,1
+2416,33,Female,khulna,2022,Basic,3.0,27.2,5,0,ewallet,1.0,0,0
+1659,19,Female,Dhka,2022,Standard,3.0,51.34,10,1,Credit Card,1.0,1,1
+2111,62,Male,Dhaka ,2021,Standard,4.0,48.24,8,1,Cash on Delivery,2.0,1,0
+2626,19,Female,Dhka,2021,Basic,16.0,50.37,7,1,credit card,2.0,1,0
+779,42,Male,ctg,2024,Premium,10.0,33.18,2,1,creditcard,4.0,1,1
+389,36,Male,rajshahi,2024,Basic,1.0,43.3,6,2,debit card,3.0,0,0
+2499,35,Male,Dhaka ,2022,Basic,2.0,34.78,3,2,ewallet,3.0,0,1
+1481,47,Female,Khlna,2024,Basic,12.0,48.37,6,1,credit card,1.0,1,1
+1947,18,Female,khulna,2024,Standard,22.0,29.39,6,0,Ewallet,3.0,0,0
+2479,67,Female,sylhet,2024,Standard,14.0,33.22,2,2,credit card,5.0,0,0
+400,52,Other,ctg,2024,Standard,11.0,34.87,9,1,E-Wallet,5.0,1,0
+500,18,Male,Dhaka ,2021,Basic,8.0,26.13,4,2,e-wallet,3.0,1,1
+603,42,Male,Khlna,2021,Standard,17.0,49.59,6,3,e-wallet,2.0,0,0
+1675,65,Male,Khulna,2022,Standard,9.0,34.5,7,1,,3.0,0,1
+326,49,Female,Chittagong,2024,Premium,1.0,16.71,10,0,e-wallet,3.0,0,0
+2917,50,Male,Rajshahi,2024,Standard,6.0,28.65,3,1,COD,5.0,0,0
+90,47,Male,Chittagong,2022,Basic,3.0,10.96,8,1,cod,2.0,0,1
+1026,40,Male,Chittagong,2022,Basic,40.0,13.45,5,1,Debit Card,2.0,0,1
+1110,25,Male,Dhaka ,2023,Standard,1.0,56.26,5,2,DC,4.0,0,1
+1447,51,Female,khulna,2024,Standard,17.0,34.51,4,0,ewallet,1.0,1,1
+166,51,Female,Dhaka,2024,Basic,7.0,53.63,7,1,DC,5.0,0,0
+1240,20,Male,Rajshai,2022,Premium,6.0,52.51,8,1,creditcard,4.0,0,1
+244,18,Male,Dhaka,2023,Premium,29.0,25.54,7,2,E-Wallet,1.0,1,1
+1739,42,Female,sylhet,2023,Basic,13.0,15.05,8,0,debit card,2.0,0,0
+2873,36,Female,dhaka,2023,Premium,8.0,28.17,5,1,credit card,1.0,0,1
+1069,26,Female,Sylhet,2024,Standard,1.0,58.04,3,1,ewallet,2.0,1,1
+598,33,Male,dhaka,2024,Premium,30.0,19.47,5,0,debit card,5.0,1,0
+2262,24,Female,Dhaka,2022,Basic,30.0,29.16,3,1,COD,4.0,0,0
+985,38,Male,SYLHET,2024,Standard,30.0,5.0,5,1,cod,1.0,1,1
+406,19,Male,Rajshahi,2022,Standard,25.0,12.37,7,1,cash on delivery,4.0,1,0
+2135,52,Female,Sylhet,2022,Basic,24.0,41.59,5,1,cod,4.0,0,0
+320,36,Male,Dhaka ,2024,Standard,13.0,33.69,8,0,Ewallet,2.0,1,0
+2529,28,Male,sylhet,2022,Standard,3.0,15.02,9,1,creditcard,4.0,1,0
+2652,22,Male,Dhaka ,2021,Basic,1.0,52.07,4,2,Debit Card,3.0,0,1
+1112,31,Other,Dhaka ,2024,Standard,27.0,41.95,5,1,Ewallet,4.0,0,1
+1930,67,Male,Chittagong,2022,Standard,44.0,27.07,9,0,Credit Card,4.0,0,0
+490,40,Female,DHAKA,2021,Standard,5.0,59.49,10,1,CC,4.0,1,0
+2934,56,Female,SYLHET,2024,Basic,17.0,16.86,11,3,CC,1.0,1,0
+388,28,Female,Khlna,2023,Standard,5.0,48.95,6,0,Cash on Delivery,1.0,0,1
+1829,65,Female,Dhaka ,2024,Standard,11.0,64.74,0,0,credit card,1.0,1,1
+2841,60,Female,Rajshai,2024,Standard,43.0,35.47,6,0,Ewallet,2.0,0,0
+1231,59,Male,Dhaka ,2024,Standard,3.0,48.81,9,2,cash on delivery,5.0,1,0
+1637,21,Female,,2022,Basic,19.0,22.07,8,0,E-Wallet,3.0,0,1
+1879,18,Male,Dhka,2023,Standard,2.0,43.37,6,0,DC,2.0,1,1
+2234,64,Male,rajshahi,2023,Basic,27.0,58.96,3,0,e-wallet,5.0,1,0
+2586,55,Male,Khulna,2021,Premium,23.0,44.01,4,0,debit card,5.0,1,0
+807,26,Female,dhaka,2022,Standard,4.0,28.99,5,1,E-Wallet,1.0,1,1
+991,41,Female,Dhaka,2022,Basic,21.0,62.06,8,0,DC,3.0,1,0
+1611,67,Male,Dhaka,2022,Standard,7.0,42.85,6,0,Ewallet,5.0,1,0
+279,31,Female,Dhaka ,2024,Standard,9.0,34.39,7,1,creditcard,3.0,0,1
+821,27,Female,sylhet,2024,Basic,1.0,42.87,4,0,DC,5.0,1,0
+2859,42,Male,Rajshahi,2021,Standard,13.0,38.61,3,0,,1.0,1,1
+2619,44,Female,chattogram,2024,Premium,20.0,17.47,6,0,cod,2.0,0,0
+1980,35,Other,Dhka,2021,Basic,13.0,40.29,11,1,Debit Card,2.0,1,1
+398,30,Female,Dhka,2022,Basic,7.0,35.13,8,2,E-Wallet,4.0,0,1
+2877,37,Male,Dhaka ,2022,Basic,10.0,60.52,7,3,Cash on Delivery,1.0,1,1
+862,62,Female,dhaka,2024,Premium,15.0,9.21,9,1,ewallet,4.0,1,0
+1272,43,Female,Rajshahi,2022,Basic,7.0,66.02,4,1,debit card,1.0,1,0
+813,67,Male,sylhet,2023,Standard,16.0,31.23,6,2,e-wallet,5.0,0,0
+1627,64,Male,Chittagong,2021,Standard,6.0,36.35,3,1,creditcard,2.0,0,0
+667,21,Female,rajshahi,2024,Standard,14.0,66.99,5,2,E-Wallet,4.0,1,0
+1264,29,Female,rajshahi,2021,Standard,15.0,42.82,7,4,DC,1.0,1,0
+1755,32,Male,Rajshai,2023,Basic,36.0,55.06,6,1,Credit Card,2.0,1,1
+1181,42,Male,sylhet,2023,Basic,10.0,21.33,7,1,Credit Card,4.0,1,0
+635,36,Male,SYLHET,2023,Standard,14.0,48.66,2,0,DC,3.0,1,1
+928,56,Male,sylhet,2024,Standard,17.0,36.61,5,0,cod,4.0,0,0
+2325,30,Male,Khulna,2024,Basic,3.0,37.11,8,1,credit card,1.0,0,1
+646,21,Male,Dhaka,2022,Premium,2.0,10.63,6,2,CC,1.0,0,1
+1506,66,Male,Rajshai,2023,Standard,20.0,36.47,8,3,debit card,2.0,0,1
+2240,40,Male,DHAKA,2023,Basic,4.0,72.77,6,2,E-Wallet,2.0,0,0
+284,60,Male,chattogram,2022,Premium,28.0,15.07,6,2,ewallet,5.0,0,0
+2457,54,Female,chattogram,2022,Premium,14.0,11.25,6,0,Debit Card,3.0,0,0
+711,47,Female,Dhaka ,2023,Premium,8.0,78.52,6,1,cash on delivery,4.0,1,1
+1706,24,Female,khulna,2024,Basic,24.0,27.32,6,4,Debit Card,3.0,0,1
+427,59,Male,chattogram,2021,Standard,1.0,31.6,8,0,Cash on Delivery,3.0,1,0
+1210,50,Female,Rajshahi,2023,Premium,18.0,22.07,4,2,DC,5.0,1,0
+1393,57,Female,chattogram,2023,Standard,21.0,35.14,7,0,DC,4.0,0,0
+2213,28,Male,dhaka,2022,Standard,45.0,41.66,5,0,creditcard,5.0,0,0
+540,49,Male,Rajshai,2024,Standard,12.0,42.47,6,0,Ewallet,4.0,1,0
+1857,20,Female,Dhka,2024,Standard,4.0,9.46,7,0,COD,2.0,0,0
+1468,27,Female,Khlna,2024,Standard,4.0,44.74,8,3,Credit Card,,1,0
+2316,38,Male,silhet,2023,Standard,18.0,27.64,2,1,CC,3.0,0,0
+96,64,Male,Khlna,2024,Standard,8.0,40.58,7,1,cod,1.0,1,1
+1245,64,Female,Khlna,2023,Basic,1.0,21.18,6,1,Credit Card,4.0,0,1
+2040,28,Female,DHAKA,2024,Standard,6.0,43.58,1,0,COD,,0,0
+2041,48,Male,silhet,2022,Premium,34.0,23.96,6,1,COD,2.0,0,0
+1598,40,Female,Sylhet,2023,Premium,16.0,,5,1,DC,4.0,0,0
+1684,49,Female,Chattogram,2024,Standard,26.0,40.56,4,3,Debit Card,1.0,0,0
+531,22,Female,khulna,2024,Basic,8.0,47.96,7,2,COD,2.0,1,1
+1653,44,Female,Sylhet,2024,Premium,10.0,61.01,4,2,DC,5.0,0,1
+2710,30,Male,dhaka,2021,Premium,7.0,28.65,6,0,ewallet,4.0,0,0
+2461,36,Male,SYLHET,2022,Basic,7.0,44.03,5,1,DC,5.0,0,1
+1323,46,Male,dhaka,2023,Premium,5.0,11.95,4,3,creditcard,1.0,0,0
+1917,43,Male,sylhet,2022,Standard,33.0,5.0,4,3,Credit Card,1.0,0,0
+433,59,Male,DHAKA,2021,Standard,11.0,24.25,7,1,credit card,5.0,0,0
+997,68,Female,Rajshahi,2021,Basic,2.0,26.21,12,1,cod,5.0,0,1
+971,66,Male,Rajshahi,2021,Basic,12.0,37.01,9,0,Ewallet,5.0,0,1
+740,57,Female,Rajshahi,2023,Standard,5.0,44.53,5,1,debit card,5.0,1,0
+2735,19,Male,Dhka,2023,Standard,1.0,48.81,4,0,credit card,1.0,1,1
+874,46,Female,rajshahi,2022,Standard,1.0,40.46,7,1,COD,3.0,0,0
+1979,56,Female,silhet,2023,Premium,2.0,42.07,5,0,DC,2.0,0,1
+1905,66,Male,DHAKA,2023,Basic,24.0,5.21,2,2,e-wallet,5.0,0,1
+2036,60,Male,Chittagong,2022,Standard,8.0,35.9,3,1,cash on delivery,1.0,0,0
+1070,61,Female,Rajshahi,2022,Standard,26.0,26.48,8,5,creditcard,1.0,1,1
+1733,64,Male,,2021,Premium,28.0,46.43,4,1,CC,2.0,1,1
+2647,28,Female,ctg,2024,Basic,36.0,9.34,7,2,debit card,1.0,1,1
+1797,61,Female,rajshahi,2022,Standard,3.0,18.55,5,0,Credit Card,3.0,0,0
+1494,49,Male,Chattogram,2023,Basic,15.0,31.82,7,1,CC,5.0,1,1
+1713,23,Female,Rajshahi,2023,Basic,19.0,30.23,11,2,debit card,5.0,0,0
+561,22,Female,Chittagong,2023,Basic,3.0,,8,0,CC,5.0,1,0
+395,26,Male,ctg,2024,Basic,7.0,,8,2,E-Wallet,3.0,0,0
+675,64,Female,khulna,2023,Basic,10.0,19.99,4,0,creditcard,2.0,0,0
+2793,43,Male,DHAKA,2022,Basic,22.0,28.39,7,0,debit card,4.0,0,1
+142,64,Male,Dhaka,2023,Basic,5.0,37.82,7,0,e-wallet,5.0,0,0
+313,38,Female,rajshahi,2023,Standard,17.0,77.65,9,0,CC,2.0,0,0
+2978,33,Male,dhaka,2022,Premium,16.0,50.49,8,0,Debit Card,3.0,1,0
+655,54,Male,,2023,Basic,10.0,31.71,6,0,cash on delivery,1.0,0,1
+1998,43,Female,Dhka,2024,Basic,9.0,48.67,3,0,Debit Card,1.0,0,1
+2478,49,Male,rajshahi,2022,Premium,3.0,52.54,7,0,cash on delivery,1.0,0,1
+2861,24,Female,Dhaka ,2023,Standard,1.0,56.48,5,2,Ewallet,1.0,1,1
+1277,25,Female,Chattogram,2023,Basic,26.0,42.6,5,1,creditcard,4.0,0,1
+2211,19,Male,Khlna,2024,Basic,16.0,16.05,7,1,ewallet,3.0,0,1
+871,36,Female,Chattogram,2023,Basic,7.0,27.6,5,1,CC,5.0,1,0
+296,61,Female,rajshahi,2022,Basic,8.0,7.5,2,2,Cash on Delivery,5.0,0,1
+1710,31,Male,Dhka,2022,Premium,5.0,41.94,6,1,e-wallet,4.0,1,0
+2924,27,Female,DHAKA,2021,Standard,31.0,,3,2,Credit Card,4.0,0,0
+545,46,Female,chattogram,2024,Basic,5.0,42.17,6,1,Ewallet,5.0,0,0
+2272,61,Other,chattogram,2023,Basic,1.0,24.3,4,1,Cash on Delivery,5.0,0,0
+1845,57,Male,Dhaka ,2024,Premium,40.0,63.92,3,0,DC,5.0,0,0
+2828,64,Female,Khulna,2023,Basic,7.0,31.93,5,0,DC,4.0,1,1
+2073,26,Male,Khlna,2024,Basic,22.0,45.0,4,1,ewallet,5.0,1,1
+1929,39,Male,Khlna,2024,Standard,19.0,30.01,6,1,Ewallet,4.0,0,0
+824,20,Female,Khulna,2024,Standard,1.0,22.37,5,1,CC,1.0,0,0
+2066,44,Male,Khulna,2021,Basic,8.0,41.22,7,0,Credit Card,5.0,1,0
+2322,67,Female,silhet,2022,Basic,3.0,27.6,6,1,creditcard,2.0,1,1
+1799,45,Male,chattogram,2022,Premium,6.0,29.62,7,0,credit card,4.0,0,0
+552,39,Male,Dhaka,2022,Standard,3.0,47.2,7,0,creditcard,3.0,0,1
+1495,60,Male,dhaka,2023,Basic,2.0,34.08,5,0,credit card,3.0,1,1
+71,22,Female,,2021,Standard,48.0,33.33,4,1,e-wallet,3.0,1,0
+1694,44,Male,chattogram,2022,Basic,2.0,39.57,6,1,CC,1.0,0,1
+1023,56,Female,Dhaka,2023,Basic,3.0,12.0,3,1,cash on delivery,2.0,1,1
+1542,39,Female,Khulna,2022,Basic,14.0,51.41,1,0,debit card,3.0,0,1
+603,42,Male,Khlna,2021,Standard,17.0,49.59,6,3,e-wallet,2.0,0,0
+2905,21,Male,DHAKA,2023,Premium,48.0,56.07,10,0,Cash on Delivery,4.0,0,0
+285,50,Female,silhet,2023,Standard,7.0,57.74,2,1,E-Wallet,2.0,0,0
+956,55,Male,rajshahi,2023,Standard,10.0,,5,2,Debit Card,2.0,1,0
+987,57,Female,chattogram,2024,Premium,3.0,39.97,5,0,Credit Card,5.0,0,0
+2298,28,Male,sylhet,2024,Standard,48.0,59.32,9,1,DC,4.0,0,0
+2286,43,Male,dhaka,2021,Basic,8.0,19.5,9,0,CC,1.0,1,1
+1301,39,Male,Chittagong,2021,Basic,16.0,42.19,4,0,Ewallet,3.0,1,0
+1423,44,Male,Rajshahi,2021,Standard,39.0,30.6,8,1,Credit Card,4.0,1,0
+901,48,Female,Sylhet,2023,Standard,17.0,41.73,6,0,ewallet,1.0,0,0
+334,31,Male,rajshahi,2023,Basic,48.0,38.17,6,1,cod,1.0,0,0
+442,33,Other,Khlna,2024,Basic,18.0,42.1,5,2,debit card,2.0,0,0
+2137,23,Other,dhaka,2023,Basic,8.0,46.11,3,1,E-Wallet,2.0,0,0
+2729,25,Female,Dhka,2021,Basic,10.0,31.91,10,0,ewallet,3.0,0,0
+521,47,Female,Rajshai,2024,Premium,20.0,37.2,6,2,cod,1.0,0,0
+1105,21,Male,Dhaka,2022,Premium,6.0,26.18,4,0,DC,4.0,0,1
+2605,68,Female,Dhaka,2021,Basic,7.0,42.18,5,1,E-Wallet,3.0,1,1
+1825,34,Male,rajshahi,2021,Basic,1.0,50.89,7,3,credit card,5.0,0,0
+66,21,Female,silhet,2024,Standard,20.0,14.16,10,0,CC,2.0,1,0
+1055,42,Female,chattogram,2023,Standard,19.0,20.24,1,0,CC,5.0,1,0
+652,60,Male,DHAKA,2024,Premium,13.0,38.55,6,1,Ewallet,3.0,0,1
+1878,62,Female,Dhaka ,2022,Premium,23.0,50.67,7,1,Ewallet,3.0,0,0
+2164,52,Female,Khulna,2023,Standard,43.0,34.57,4,1,credit card,2.0,0,0
+745,31,Female,Dhaka ,2022,Premium,13.0,48.33,5,2,E-Wallet,2.0,0,1
+1526,41,Male,sylhet,2024,Basic,37.0,5.0,7,1,,2.0,1,0
+2764,68,Female,Khlna,2023,Standard,1.0,14.35,7,0,CC,2.0,1,0
+2929,33,Male,Chittagong,2022,Basic,36.0,43.28,6,2,CC,5.0,0,0
+47,34,Female,Dhka,2024,Premium,11.0,65.28,6,0,Cash on Delivery,1.0,0,0
+2331,40,Male,rajshahi,2022,Standard,22.0,30.93,9,2,Credit Card,5.0,0,0
+62,39,Male,Rajshai,2024,Basic,8.0,42.3,5,0,Cash on Delivery,5.0,0,1
+1034,28,Female,silhet,2024,Basic,13.0,45.72,5,1,debit card,1.0,1,0
+1955,63,Male,dhaka,2024,Standard,46.0,40.07,7,0,cash on delivery,1.0,1,0
+2185,27,Female,Dhka,2024,Standard,1.0,20.69,8,0,Ewallet,1.0,1,0
+2893,54,Male,Dhaka,2023,Standard,3.0,43.35,6,1,Cash on Delivery,4.0,0,1
+2867,52,Female,SYLHET,2022,Basic,3.0,34.99,2,0,ewallet,3.0,1,0
+1140,49,Male,Khulna,2023,Standard,3.0,41.08,3,0,credit card,4.0,0,0
+203,66,Female,,2022,Premium,7.0,10.83,8,3,debit card,2.0,0,1
+2230,69,Female,dhaka,2023,Premium,1.0,35.91,4,1,debit card,5.0,1,0
+809,29,Female,SYLHET,2022,Standard,16.0,42.66,5,0,credit card,3.0,1,0
+2561,66,Male,dhaka,2024,Basic,6.0,23.25,4,2,CC,2.0,1,1
+1776,36,Female,Rajshahi,2024,Basic,10.0,37.41,5,0,Debit Card,2.0,0,1
+2107,64,Male,Rajshahi,2024,Premium,1.0,69.48,6,2,debit card,5.0,1,1
+1970,67,Male,rajshahi,2023,Basic,32.0,41.19,5,2,E-Wallet,2.0,0,0
+876,28,Female,Khlna,2022,Basic,24.0,48.03,6,2,Ewallet,5.0,0,0
+1587,34,Female,silhet,2021,Basic,3.0,48.5,4,2,Cash on Delivery,4.0,1,0
+29,42,Other,Rajshahi,2024,Premium,12.0,,5,2,Debit Card,2.0,0,0
+773,41,Female,Dhaka,2021,Basic,40.0,39.31,8,2,debit card,3.0,0,0
+994,35,Male,Dhaka ,2023,Basic,19.0,43.93,9,0,credit card,2.0,0,1
+127,65,Female,sylhet,2024,Standard,19.0,,6,1,Cash on Delivery,4.0,1,0
+1991,49,Other,Chattogram,2022,Basic,48.0,29.34,7,1,cash on delivery,4.0,0,0
+1885,25,Male,Chittagong,2023,Standard,48.0,45.3,4,1,e-wallet,3.0,0,0
+1711,19,Male,khulna,2024,Standard,13.0,41.8,12,1,e-wallet,2.0,0,1
+417,65,Male,ctg,2023,Premium,1.0,43.55,8,1,Credit Card,5.0,1,1
+200,50,Male,SYLHET,2022,Premium,4.0,40.22,5,1,cod,3.0,1,0
+2377,36,Female,Rajshahi,2023,Basic,1.0,20.23,9,0,Debit Card,3.0,0,0
+1218,66,Female,dhaka,2023,Basic,1.0,58.95,5,3,creditcard,5.0,0,0
+1550,23,Male,ctg,2023,Basic,9.0,47.47,4,0,ewallet,1.0,0,1
+1186,68,Male,DHAKA,2022,Basic,2.0,29.3,5,0,debit card,5.0,0,1
+2297,67,Male,Dhka,2024,Standard,48.0,32.7,6,1,Cash on Delivery,3.0,0,1
+2821,48,Other,Chattogram,2021,Basic,5.0,43.38,3,2,Ewallet,3.0,1,0
+240,36,Male,DHAKA,2024,Basic,12.0,66.07,4,2,Debit Card,1.0,1,1
+1952,23,Female,DHAKA,2023,Basic,32.0,31.05,8,0,e-wallet,4.0,1,0
+858,69,Female,SYLHET,2023,Premium,24.0,34.68,5,1,ewallet,4.0,1,0
+1188,22,Female,dhaka,2024,Premium,13.0,41.7,10,0,CC,2.0,0,0
+1465,41,Female,Chittagong,2021,Standard,14.0,35.45,7,0,DC,1.0,0,1
+1228,41,Male,Rajshahi,2023,Basic,14.0,30.31,3,1,Credit Card,4.0,0,1
+260,23,Male,Khulna,2024,Premium,17.0,38.42,4,3,ewallet,4.0,0,0
+1948,55,Female,Sylhet,2022,Standard,23.0,33.35,9,1,credit card,1.0,1,1
+2406,30,Female,,2024,Basic,13.0,59.97,4,1,Debit Card,4.0,0,1
+1844,65,Female,sylhet,2024,Premium,7.0,27.01,3,1,Debit Card,2.0,1,1
+2055,41,Female,Rajshahi,2023,Premium,1.0,25.48,7,1,debit card,4.0,1,1
+1987,22,Female,Rajshai,2023,Basic,2.0,43.64,9,1,debit card,1.0,1,0
+2973,35,Male,Dhaka ,2023,Basic,32.0,39.31,7,0,credit card,4.0,1,0
+1632,59,Female,chattogram,2022,Premium,4.0,39.93,5,3,credit card,5.0,0,1
+1607,53,Male,dhaka,2021,Standard,11.0,24.47,6,0,Debit Card,1.0,0,1
+391,35,Female,Khlna,2024,Standard,48.0,34.68,11,0,Ewallet,5.0,1,0
+548,44,Male,dhaka,2022,Basic,24.0,,5,2,creditcard,1.0,0,0
+508,56,Female,Khulna,2023,Basic,14.0,38.04,4,1,DC,4.0,0,0
+2858,54,Male,dhaka,2024,Standard,7.0,41.84,8,2,e-wallet,3.0,1,0
+238,33,Female,Dhaka ,2022,Standard,22.0,31.8,5,0,CC,5.0,0,0
+526,56,Female,DHAKA,2022,Premium,13.0,26.95,6,2,e-wallet,3.0,0,1
+467,22,Female,Sylhet,2023,Premium,48.0,39.35,3,0,CC,3.0,1,0
+2863,35,Female,dhaka,2024,Basic,43.0,29.51,2,0,credit card,3.0,0,0
+2029,61,Female,khulna,2022,Premium,46.0,38.26,6,2,CC,1.0,1,0
+2597,68,Female,Dhaka,2021,Premium,48.0,24.44,7,0,credit card,4.0,1,0
+95,21,Male,Sylhet,2024,Basic,9.0,44.99,3,1,debit card,2.0,0,1
+648,31,Male,ctg,2022,Standard,4.0,18.16,11,1,debit card,1.0,0,0
+2409,24,Male,Rajshahi,2024,Standard,21.0,30.13,10,0,cash on delivery,2.0,0,1
+925,44,Female,sylhet,2024,Basic,8.0,29.74,6,0,credit card,5.0,0,1
+1616,47,Female,SYLHET,2024,Premium,41.0,28.52,6,1,credit card,2.0,1,0
+2661,40,Female,Rajshahi,2021,Standard,2.0,24.19,13,1,DC,4.0,0,1
+202,49,Male,Chittagong,2021,Standard,1.0,17.73,1,3,ewallet,1.0,1,0
+2575,26,Female,sylhet,2021,Premium,3.0,29.12,9,2,DC,3.0,1,0
+79,49,Male,dhaka,2021,Standard,4.0,42.42,4,1,Credit Card,5.0,0,0
+2214,28,Male,Khlna,2023,Basic,1.0,37.33,5,3,CC,1.0,1,1
+1606,22,Male,Chittagong,2023,Premium,14.0,20.75,7,2,ewallet,2.0,1,0
+2548,30,Male,Chattogram,2024,Standard,5.0,32.98,4,1,E-Wallet,1.0,0,0
+2555,66,Female,Chattogram,2024,Premium,9.0,35.72,8,3,cod,1.0,1,0
+1387,67,Female,Sylhet,2022,Standard,9.0,44.01,6,0,credit card,5.0,0,0
+2800,59,Female,,2024,Premium,48.0,56.64,5,0,cash on delivery,4.0,0,0
+231,43,Male,Khulna,2022,Basic,4.0,5.0,2,1,ewallet,,0,1
+1851,28,Male,Rajshai,2022,Basic,1.0,15.48,5,1,DC,1.0,0,1
+2097,35,Female,dhaka,2023,Basic,9.0,34.11,4,4,Ewallet,5.0,0,1
+494,52,Female,silhet,2022,Basic,3.0,38.33,4,3,e-wallet,2.0,1,1
+2638,38,Male,Sylhet,2024,Basic,9.0,23.33,6,1,credit card,1.0,1,1
+1863,43,Female,Rajshahi,2024,Basic,3.0,52.59,7,2,DC,4.0,1,0
+2204,38,Male,Dhaka ,2022,Standard,30.0,50.71,3,1,E-Wallet,5.0,0,0
+1467,20,Female,sylhet,2021,Basic,2.0,43.9,11,0,cod,3.0,1,1
+1068,49,Female,rajshahi,2022,Premium,11.0,30.7,6,1,credit card,2.0,1,1
+1088,52,Male,Chittagong,2023,Basic,23.0,45.51,7,0,E-Wallet,5.0,0,0
+2318,35,Female,Rajshai,2024,Basic,5.0,36.1,7,0,cash on delivery,5.0,0,0
+885,66,Male,rajshahi,2023,Premium,14.0,36.09,7,2,creditcard,4.0,1,0
+459,44,Male,sylhet,2023,Standard,7.0,27.21,6,0,Credit Card,3.0,0,0
+2422,48,Male,Khulna,2021,Basic,6.0,27.74,6,0,CC,3.0,0,1
+2161,29,Male,dhaka,2022,Basic,35.0,50.96,9,0,E-Wallet,2.0,0,1
+2627,62,Male,Chittagong,2022,Basic,1.0,49.83,7,2,creditcard,2.0,1,1
+18,56,Female,rajshahi,2024,Standard,5.0,34.39,7,0,COD,1.0,1,1
+2745,40,Male,DHAKA,2024,Standard,1.0,52.5,9,1,ewallet,5.0,1,1
+2156,50,Female,dhaka,2024,Standard,7.0,68.61,3,1,Ewallet,3.0,0,0
+2,22,Male,Chattogram,2022,Basic,6.0,48.41,9,1,creditcard,3.0,1,1
+2785,31,Male,chattogram,2024,Basic,25.0,14.4,5,0,E-Wallet,4.0,0,0
+1895,40,Male,khulna,2023,Basic,10.0,36.54,4,0,Debit Card,2.0,1,1
+1577,47,Male,Rajshahi,2021,Basic,35.0,33.52,7,0,Debit Card,4.0,1,0
+2829,25,Male,dhaka,2024,Basic,2.0,8.78,5,4,E-Wallet,3.0,1,1
+2405,21,Male,Rajshai,2024,Premium,1.0,47.36,6,0,E-Wallet,4.0,0,0
+2062,24,Male,Dhka,2021,Standard,4.0,45.41,4,0,Credit Card,4.0,0,0
+784,25,Female,Rajshai,2022,Basic,1.0,16.05,8,0,Debit Card,3.0,0,0
+592,57,Male,rajshahi,2021,Basic,2.0,45.51,8,2,cod,1.0,1,1
+1730,52,Female,rajshahi,2024,Standard,48.0,48.3,3,0,Cash on Delivery,4.0,1,0
+2057,41,Female,Chittagong,2024,Basic,12.0,36.75,10,0,DC,4.0,1,1
+2039,54,Male,Rajshahi,2023,Basic,6.0,,7,2,Debit Card,2.0,0,1
+1259,34,Male,Sylhet,2023,Standard,45.0,5.0,9,0,cod,1.0,0,1
+2549,36,Female,DHAKA,2024,Standard,1.0,27.28,4,1,DC,1.0,0,0
+1624,33,Male,SYLHET,2022,Standard,13.0,39.96,6,1,Debit Card,2.0,1,1
+1341,24,Female,Dhka,2024,Basic,35.0,68.39,7,1,Ewallet,3.0,0,0
+804,64,Male,Dhaka ,2021,Standard,10.0,43.06,8,1,credit card,3.0,0,1
+1981,20,Female,Dhaka ,2024,Standard,17.0,41.6,5,0,Credit Card,1.0,1,1
+1543,51,Male,dhaka,2024,Basic,20.0,45.76,6,0,Debit Card,4.0,1,1
+1279,56,Male,Dhaka ,2022,Standard,4.0,8.5,1,4,e-wallet,2.0,1,1
+2733,57,Female,Khulna,2024,Standard,48.0,19.49,8,0,creditcard,2.0,1,0
+307,33,Female,rajshahi,2022,Basic,4.0,24.62,5,3,E-Wallet,1.0,0,1
+1834,35,Female,Dhaka ,2024,Standard,5.0,38.13,2,0,DC,3.0,0,1
+2385,41,Male,dhaka,2021,Basic,8.0,39.47,5,1,DC,4.0,0,0
+2387,43,Female,dhaka,2023,Premium,29.0,40.51,0,3,Debit Card,5.0,1,0
+1273,52,Male,dhaka,2023,Standard,2.0,35.3,6,1,creditcard,4.0,1,1
+1669,21,Male,Rajshahi,2023,Premium,28.0,52.99,6,1,DC,1.0,0,0
+1314,47,Male,Dhka,2022,Premium,2.0,25.46,3,0,ewallet,1.0,0,0
+576,41,Male,DHAKA,2022,Standard,1.0,5.0,4,2,credit card,2.0,1,0
+1086,67,Male,khulna,2022,Premium,32.0,46.63,1,1,cash on delivery,1.0,0,0
+1737,21,Male,Rajshahi,2023,Basic,4.0,18.82,4,0,DC,5.0,1,0
+471,25,Male,ctg,2023,Standard,1.0,37.85,4,0,COD,3.0,1,0
+2011,57,Male,Dhka,2022,Premium,12.0,35.66,5,1,DC,3.0,0,0
+1409,51,Female,rajshahi,2023,Premium,5.0,49.39,8,1,cod,2.0,0,0
+2882,60,Male,silhet,2022,Basic,5.0,35.64,10,0,Credit Card,1.0,1,1
+2339,26,Male,Sylhet,2024,Standard,24.0,42.08,5,1,Debit Card,1.0,0,0
+2805,20,Male,Dhka,2022,Basic,48.0,24.41,7,3,debit card,3.0,1,1
+931,36,Female,Chittagong,2023,Premium,40.0,41.58,4,2,e-wallet,2.0,0,0
+2794,20,Female,ctg,2021,Basic,25.0,23.83,12,0,credit card,2.0,0,1
+1671,44,Female,DHAKA,2023,Standard,10.0,18.29,5,5,credit card,2.0,0,1
+2094,25,Male,rajshahi,2023,Basic,4.0,48.32,5,2,CC,5.0,1,0
+2836,50,Male,chattogram,2024,Basic,1.0,31.97,6,1,DC,3.0,0,1
+2372,28,Male,Sylhet,2022,Basic,11.0,5.0,8,1,Credit Card,4.0,0,0
+822,47,Female,Chittagong,2023,Standard,39.0,15.0,4,2,ewallet,5.0,1,0
+2541,37,Female,ctg,2024,Standard,19.0,57.13,4,3,cash on delivery,3.0,1,0
+227,46,Female,dhaka,2023,Premium,21.0,59.74,6,0,cod,3.0,0,0
+1532,26,Male,rajshahi,2024,Standard,43.0,36.84,10,2,E-Wallet,5.0,0,0
+2314,22,Male,Chattogram,2023,Basic,8.0,19.34,7,1,DC,1.0,0,1
+1539,55,Female,Dhka,2022,Standard,48.0,57.09,9,2,credit card,1.0,0,0
+2232,28,Female,silhet,2021,Standard,6.0,29.05,9,1,creditcard,3.0,0,0
+2643,53,Female,Khulna,2021,Basic,11.0,37.66,5,1,DC,5.0,1,1
+2157,66,Female,rajshahi,2023,Basic,2.0,,10,2,CC,4.0,0,1
+1144,49,Male,dhaka,2021,Standard,2.0,29.09,4,1,cash on delivery,2.0,0,1
+148,23,Female,Khlna,2023,Premium,2.0,27.24,7,0,Ewallet,5.0,0,0
+1374,46,Female,Khlna,2022,Standard,29.0,51.73,4,0,Cash on Delivery,1.0,0,1
+1191,57,Female,Khulna,2022,Premium,17.0,31.04,5,0,cash on delivery,,1,1
+998,53,Male,Chattogram,2022,Basic,27.0,39.19,6,1,DC,1.0,1,1
+1187,56,Female,SYLHET,2022,Standard,7.0,36.22,9,4,Credit Card,3.0,1,0
+181,33,Other,Khlna,2022,Basic,1.0,23.36,5,0,Ewallet,5.0,1,0
+2398,56,Male,,2021,Premium,14.0,45.75,5,2,debit card,4.0,1,0
+2112,33,Female,SYLHET,2024,Basic,31.0,37.22,5,0,E-Wallet,4.0,1,0
+720,27,Male,dhaka,2023,Basic,10.0,48.86,5,6,Ewallet,4.0,1,0
+1453,20,Male,chattogram,2021,Premium,2.0,32.2,4,2,CC,4.0,1,1
+1432,30,Female,Chattogram,2023,Basic,6.0,21.86,6,1,DC,4.0,0,1
+333,56,Female,ctg,2023,Basic,21.0,37.79,8,1,Debit Card,,0,0
+1462,28,Male,Dhka,2023,Basic,31.0,32.41,4,0,CC,3.0,0,0
+1365,43,Female,Khlna,2024,Premium,12.0,34.81,3,2,Debit Card,2.0,1,0
+636,61,Male,rajshahi,2022,Premium,5.0,34.52,8,1,creditcard,1.0,1,1
+1907,39,Male,Rajshai,2024,Standard,4.0,29.59,5,1,E-Wallet,2.0,0,1
+346,57,Female,Chattogram,2024,Premium,5.0,43.33,6,0,Ewallet,1.0,0,0
+2296,61,Female,dhaka,2023,Premium,1.0,28.42,6,2,Debit Card,4.0,1,1
+2701,56,Female,khulna,2023,Standard,8.0,10.86,3,0,Ewallet,4.0,1,1
+2326,41,Male,Dhaka,2023,Standard,7.0,52.29,7,1,debit card,4.0,0,1
+2273,40,Male,SYLHET,2022,Premium,6.0,17.93,7,4,creditcard,2.0,0,0
+677,69,Male,Chittagong,2023,Standard,5.0,37.93,6,0,Debit Card,1.0,1,1
+2481,21,Male,Rajshai,2024,Basic,21.0,5.0,4,1,credit card,2.0,0,1
+2506,29,Female,,2024,Standard,16.0,45.09,4,1,COD,2.0,1,0
+2824,61,Male,khulna,2021,Basic,26.0,9.14,5,0,credit card,3.0,0,0
+1904,47,Female,Chittagong,2023,Standard,5.0,66.85,8,1,Credit Card,4.0,1,0
+2470,28,Male,SYLHET,2023,Standard,4.0,52.23,9,1,Credit Card,2.0,0,1
+969,45,Male,DHAKA,2022,Basic,48.0,18.5,3,0,credit card,2.0,1,0
+2565,66,Female,DHAKA,2022,Basic,5.0,36.06,3,0,debit card,1.0,0,0
+1024,49,Female,Khulna,2022,Standard,26.0,45.22,7,1,CC,4.0,0,0
+1903,66,Female,Chittagong,2023,Basic,12.0,36.85,6,1,,5.0,1,1
+2145,57,Female,Sylhet,2024,Premium,6.0,36.51,7,2,Ewallet,1.0,0,0
+2878,66,Male,Dhaka,2023,Basic,7.0,22.18,3,0,Debit Card,1.0,0,0
+1884,55,Other,rajshahi,2021,Basic,7.0,25.14,8,1,E-Wallet,4.0,0,1
+1146,40,Female,DHAKA,2023,Basic,2.0,29.88,8,5,Debit Card,2.0,1,1
+206,27,Male,SYLHET,2023,Standard,48.0,,4,1,e-wallet,2.0,1,1
+1582,67,Female,Dhaka,2021,Basic,10.0,37.68,6,3,E-Wallet,3.0,0,1
+2010,38,Male,dhaka,2023,Standard,14.0,45.73,6,0,e-wallet,5.0,0,0
+1238,27,Female,rajshahi,2021,Premium,1.0,33.33,5,2,creditcard,1.0,0,0
+2634,58,Female,dhaka,2024,Basic,4.0,17.83,4,1,DC,1.0,0,1
+2200,50,Male,Dhaka ,2023,Premium,19.0,30.43,9,1,E-Wallet,4.0,0,0
+9,32,Female,khulna,2021,Standard,16.0,23.24,6,0,creditcard,3.0,0,0
+338,45,Male,rajshahi,2023,Premium,2.0,47.75,6,4,DC,4.0,0,1
+679,45,Female,SYLHET,2023,Basic,16.0,,10,0,Debit Card,2.0,1,0
+1512,59,Female,Rajshai,2022,Basic,13.0,33.91,7,1,credit card,4.0,0,0
+766,21,Female,Chittagong,2022,Standard,26.0,52.02,10,2,Debit Card,4.0,1,0
+1740,67,Female,dhaka,2021,Standard,41.0,25.51,2,2,DC,3.0,0,0
+2885,65,Male,Khlna,2024,Standard,41.0,25.94,5,2,COD,1.0,1,0
+1990,38,Other,Rajshai,2023,Standard,8.0,62.21,4,4,CC,2.0,1,1
+481,67,Male,Chattogram,2024,Basic,8.0,27.6,5,1,E-Wallet,,0,1
+2434,38,Male,Dhka,2024,Standard,4.0,45.95,8,0,debit card,1.0,0,0
+2438,48,Other,SYLHET,2022,Standard,2.0,47.88,4,1,CC,2.0,1,0
+294,32,Female,chattogram,2023,Basic,12.0,18.64,10,0,ewallet,2.0,1,1
+737,31,Male,chattogram,2024,Standard,11.0,31.99,8,1,debit card,3.0,1,1
+1353,60,Male,dhaka,2023,Standard,13.0,,5,3,creditcard,1.0,1,1
+921,29,Male,Chattogram,2023,Basic,28.0,43.78,4,1,Ewallet,2.0,0,0
+2946,62,Male,Rajshahi,2021,Premium,24.0,23.47,6,1,debit card,2.0,0,1
+154,46,Female,khulna,2024,Basic,7.0,35.76,4,1,E-Wallet,1.0,0,1
+1038,28,Female,sylhet,2022,Basic,7.0,31.97,9,0,Debit Card,1.0,1,1
+1770,42,Female,dhaka,2022,Basic,14.0,53.29,7,1,ewallet,5.0,1,0
+2363,41,Female,Rajshai,2024,Premium,1.0,49.52,12,0,credit card,5.0,0,1
+1402,55,Female,Dhaka,2023,Basic,17.0,35.5,4,0,creditcard,3.0,1,1
+1647,41,Female,Dhka,2022,Basic,16.0,32.62,5,1,cod,2.0,0,1
+2359,18,Female,SYLHET,2021,Standard,3.0,24.53,2,0,ewallet,4.0,1,0
+1514,22,Female,DHAKA,2021,Standard,11.0,38.5,1,0,credit card,3.0,0,1
+1567,56,Female,rajshahi,2023,Premium,21.0,33.36,6,1,ewallet,4.0,0,0
+565,40,Male,Dhaka,2024,Premium,15.0,24.22,5,1,Debit Card,5.0,1,0
+2365,44,Male,DHAKA,2023,Premium,1.0,47.87,5,0,Cash on Delivery,1.0,0,1
+1875,42,Male,Khlna,2023,Standard,42.0,40.88,7,2,E-Wallet,2.0,1,0
+1369,18,Female,DHAKA,2023,Premium,13.0,51.35,4,1,COD,2.0,0,0
+1407,65,Female,Rajshai,2021,Standard,4.0,30.65,4,1,credit card,2.0,1,1
+2207,19,Male,Dhaka ,2024,Standard,17.0,45.25,8,0,cash on delivery,5.0,0,0
+2004,18,Female,Dhaka ,2021,Basic,2.0,14.32,6,1,creditcard,3.0,1,1
+2872,40,Male,rajshahi,2022,Standard,33.0,58.29,4,2,Debit Card,5.0,0,0
+2724,49,Male,rajshahi,2023,Premium,1.0,41.57,12,2,Credit Card,5.0,0,0
+340,64,Female,Chittagong,2023,Standard,4.0,35.52,4,1,CC,1.0,1,1
+14,60,Female,silhet,2021,Premium,23.0,45.04,7,2,e-wallet,3.0,0,0
+2059,20,Male,Dhaka ,2022,Standard,14.0,57.97,4,0,Cash on Delivery,3.0,1,0
+1565,25,Male,dhaka,2021,Standard,17.0,19.3,6,0,cash on delivery,2.0,1,0
+1888,45,Female,Dhka,2024,Standard,20.0,26.43,8,1,DC,2.0,0,1
+1897,21,Male,Dhaka ,2021,Standard,1.0,31.5,6,1,E-Wallet,4.0,1,1
+349,20,Male,dhaka,2021,Basic,8.0,67.24,4,2,cod,5.0,1,0
+2776,62,Female,Rajshahi,2023,Premium,2.0,48.64,8,0,E-Wallet,3.0,1,0
+1436,55,Male,Sylhet,2023,Premium,18.0,43.19,8,2,CC,,1,0
+33,27,Female,Chittagong,2022,Premium,2.0,22.68,5,0,Cash on Delivery,4.0,1,0
+2903,19,Female,Dhaka ,2024,Standard,1.0,51.95,10,1,COD,1.0,0,1
+24,29,Male,Khlna,2021,Standard,13.0,56.34,7,0,credit card,2.0,0,1
+2056,41,Other,ctg,2023,Basic,5.0,14.48,4,1,CC,2.0,1,1
+367,20,Male,DHAKA,2024,Basic,18.0,41.29,8,1,CC,4.0,1,1
+1721,45,Female,Dhaka ,2023,Standard,9.0,63.14,7,0,Credit Card,1.0,1,0
+1752,38,Male,SYLHET,2024,Basic,12.0,45.05,4,0,creditcard,4.0,0,1
+1054,60,Female,rajshahi,2022,Basic,1.0,40.92,8,1,DC,5.0,0,1
+1102,51,Female,rajshahi,2022,Standard,1.0,5.0,9,2,ewallet,2.0,1,1
+1838,63,Female,Rajshai,2022,Basic,10.0,42.81,10,3,DC,2.0,1,0
+560,43,Other,DHAKA,2022,Standard,23.0,41.06,9,1,debit card,4.0,1,0
+1139,42,Male,Rajshai,2024,Basic,4.0,31.09,8,1,cash on delivery,3.0,1,1
+73,51,Male,Chittagong,2024,Basic,22.0,47.32,5,0,ewallet,1.0,0,0
+2560,62,Female,Khulna,2023,Standard,17.0,40.56,6,1,debit card,4.0,0,1
+2727,21,Female,Chattogram,2021,Basic,35.0,61.01,8,0,Debit Card,5.0,1,0
+2090,24,Female,dhaka,2023,Standard,26.0,32.33,5,1,credit card,3.0,1,0
+363,18,Female,DHAKA,2023,Standard,3.0,42.77,2,0,Debit Card,5.0,1,0
+1960,48,Male,Dhaka ,2024,Standard,3.0,40.92,10,0,Debit Card,5.0,1,0
+2431,68,Female,Khulna,2024,Standard,48.0,71.96,4,1,E-Wallet,1.0,1,0
+136,52,Female,rajshahi,2022,Basic,29.0,20.33,7,1,creditcard,1.0,1,1
+660,29,Female,khulna,2023,Basic,3.0,34.46,6,1,CC,2.0,1,1
+1672,41,Female,rajshahi,2023,Premium,2.0,16.39,8,2,creditcard,5.0,1,1
+2374,20,Male,ctg,2023,Standard,1.0,39.72,11,0,debit card,5.0,1,0
+189,50,Female,Sylhet,2024,Premium,8.0,32.67,6,1,Ewallet,3.0,0,0
+2440,22,Male,rajshahi,2021,Basic,1.0,48.15,6,1,creditcard,3.0,0,1
+2476,46,Female,Rajshai,2022,Basic,22.0,29.13,9,1,Credit Card,2.0,0,1
+1131,61,Male,Chittagong,2021,Standard,7.0,26.63,8,1,E-Wallet,5.0,1,0
+2423,35,Female,Sylhet,2023,Basic,2.0,58.38,8,2,Debit Card,3.0,1,1
+450,37,Female,Dhaka,2021,Standard,3.0,39.79,5,0,cod,5.0,1,0
+806,31,Female,Rajshai,2021,Basic,5.0,14.55,3,0,Debit Card,3.0,0,1
+1076,23,Female,silhet,2021,Standard,33.0,32.6,9,1,Credit Card,2.0,0,0
+1124,44,Male,Chattogram,2021,Premium,7.0,54.49,6,0,E-Wallet,3.0,1,0
+2266,19,Male,dhaka,2022,Basic,2.0,29.29,7,2,debit card,1.0,1,1
+2987,28,Female,sylhet,2024,Basic,18.0,47.46,8,1,creditcard,1.0,0,0
+2152,25,Male,SYLHET,2023,Standard,8.0,31.97,5,1,CC,1.0,0,0
+2015,20,Other,Dhka,2023,Basic,3.0,30.8,7,0,DC,3.0,0,1
+2663,63,Male,Dhka,2022,Basic,2.0,44.19,5,0,Ewallet,1.0,0,0
+2533,22,Male,Dhaka,2022,Basic,1.0,51.34,7,0,Debit Card,1.0,0,0
+2606,18,Male,Dhka,2021,Basic,1.0,9.35,8,2,debit card,4.0,0,1
+419,38,Male,Rajshahi,2024,Basic,13.0,55.26,5,0,creditcard,3.0,0,1
+840,23,Female,khulna,2023,Basic,14.0,22.22,6,0,DC,2.0,1,0
+2348,36,Female,chattogram,2024,Premium,3.0,37.28,4,1,Ewallet,2.0,1,0
+1814,20,Male,Khlna,2024,Basic,18.0,31.98,6,1,Ewallet,3.0,1,1
+2676,43,Male,Rajshahi,2023,Standard,5.0,49.96,5,0,debit card,1.0,0,0
+968,48,Female,ctg,2021,Standard,7.0,45.2,6,1,COD,1.0,1,1
+1321,45,Male,DHAKA,2023,Basic,10.0,43.01,6,0,ewallet,4.0,1,0
+184,46,Male,Chattogram,2024,Basic,2.0,20.3,7,2,CC,5.0,0,1
+386,26,Male,dhaka,2022,Standard,10.0,27.37,5,1,,5.0,1,0
+2579,27,Male,SYLHET,2021,Basic,25.0,42.99,5,1,credit card,1.0,1,1
+916,50,Male,sylhet,2021,Standard,7.0,29.71,3,2,Debit Card,5.0,1,0
+533,21,Male,Dhaka,2024,Premium,29.0,22.96,7,1,creditcard,3.0,1,0
+676,59,Female,ctg,2022,Standard,7.0,29.79,7,5,Ewallet,2.0,1,1
+348,24,Female,Rajshahi,2022,Basic,10.0,23.25,2,2,Debit Card,1.0,0,1
+2222,59,Male,chattogram,2021,Premium,4.0,16.04,6,0,DC,3.0,1,1
+1156,34,Male,Sylhet,2023,Standard,42.0,12.4,6,1,Debit Card,2.0,0,0
+1492,61,Female,Khulna,2023,Basic,5.0,43.96,5,3,debit card,5.0,0,1
+484,47,Female,Khulna,2023,Standard,10.0,46.8,8,2,Ewallet,2.0,0,0
+1927,35,Female,SYLHET,2021,Basic,6.0,27.16,3,2,credit card,1.0,0,1
+1249,33,Female,silhet,2023,Basic,10.0,9.9,4,2,Credit Card,2.0,0,0
+721,48,Female,dhaka,2022,Standard,24.0,44.13,4,0,Credit Card,5.0,0,0
+410,27,Male,Dhaka,2021,Standard,48.0,21.45,5,0,COD,1.0,0,0
+1517,66,Female,Khlna,2023,Basic,20.0,47.63,5,1,Debit Card,4.0,1,0
+259,54,Male,Dhka,2023,Standard,26.0,37.48,2,0,DC,3.0,1,0
+534,66,Female,Rajshai,2023,Basic,2.0,31.53,7,1,cash on delivery,3.0,1,1
+2864,63,Female,Rajshai,2022,Standard,13.0,40.47,3,2,ewallet,1.0,0,1
+2535,64,Female,DHAKA,2023,Standard,32.0,35.36,6,1,Credit Card,3.0,1,0
+1774,22,Female,dhaka,2022,Basic,2.0,49.63,5,0,Debit Card,2.0,1,1
+253,34,Female,ctg,2023,Basic,1.0,50.45,7,0,E-Wallet,4.0,0,0
+2512,33,Male,Dhaka ,2023,Standard,9.0,42.47,5,2,E-Wallet,4.0,1,0
+888,57,Female,Khlna,2023,Standard,1.0,17.51,9,2,debit card,3.0,0,1
+839,66,Female,dhaka,2023,Premium,4.0,28.86,5,0,credit card,2.0,0,1
+2787,52,Female,,2024,Basic,10.0,56.64,8,1,debit card,2.0,0,1
+2763,29,Female,Dhka,2024,Basic,48.0,31.78,5,3,Credit Card,5.0,1,0
+861,36,Female,dhaka,2023,Standard,1.0,5.0,8,1,Debit Card,5.0,1,0
+1545,23,Male,Rajshahi,2023,Standard,11.0,45.37,3,2,ewallet,3.0,0,0
+2614,37,Female,chattogram,2022,Basic,5.0,31.56,10,1,creditcard,4.0,1,0
+1376,46,Female,Dhka,2023,Basic,15.0,30.81,3,1,cash on delivery,3.0,0,1
+418,26,Male,Khulna,2021,Standard,10.0,33.88,16,3,Ewallet,5.0,0,0
+2804,41,Female,Dhaka,2021,Standard,38.0,53.95,8,0,CC,5.0,0,0
+1296,58,Male,Rajshai,2024,Basic,23.0,44.63,4,0,,3.0,0,0
+574,34,Female,Khlna,2023,Standard,4.0,47.29,5,1,debit card,1.0,0,1
+1043,25,Female,ctg,2022,Basic,23.0,36.25,5,0,Debit Card,4.0,1,0
+276,31,Male,Dhaka ,2021,Standard,19.0,43.75,5,3,Ewallet,4.0,0,0
+626,64,Female,SYLHET,2022,Premium,19.0,10.78,6,1,Debit Card,1.0,0,1
+1750,42,Female,Dhaka,2024,Basic,15.0,36.75,3,0,DC,4.0,0,0
+2769,50,Female,SYLHET,2022,Basic,24.0,27.15,7,2,credit card,3.0,0,0
+715,55,Male,Dhaka ,2023,Premium,6.0,37.06,6,2,cash on delivery,5.0,1,0
+2042,69,Female,sylhet,2021,Standard,4.0,14.22,6,1,E-Wallet,1.0,1,0
+1497,34,Female,Chittagong,2023,Basic,31.0,70.2,9,2,CC,2.0,1,1
+999,66,Male,Dhaka,2024,Basic,36.0,48.09,6,1,cash on delivery,3.0,0,0
+602,19,Male,Dhaka ,2024,Standard,14.0,29.52,2,1,CC,3.0,1,1
+2799,41,Female,khulna,2023,Premium,10.0,28.86,7,0,debit card,3.0,0,0
+583,32,Female,Khulna,2023,Standard,3.0,44.29,4,4,COD,1.0,0,1
+696,52,Male,,2023,Premium,13.0,26.88,6,2,Debit Card,2.0,0,0
+139,58,Male,DHAKA,2024,Basic,4.0,29.94,3,1,Ewallet,3.0,0,1
+1120,26,Male,Chattogram,2024,Basic,1.0,33.47,3,0,credit card,4.0,0,1
+2058,59,Male,Rajshahi,2021,Standard,7.0,47.37,7,1,E-Wallet,1.0,0,0
+212,49,Female,Khulna,2021,Basic,2.0,39.72,4,0,debit card,2.0,0,1
+362,38,Male,Rajshahi,2023,Standard,7.0,54.75,1,2,cash on delivery,5.0,0,1
+2358,35,Male,Dhka,2023,Basic,6.0,36.82,4,0,Credit Card,1.0,0,1
+302,61,Female,Rajshahi,2022,Premium,1.0,,6,0,e-wallet,5.0,1,0
+1940,36,Male,dhaka,2023,Basic,28.0,16.02,7,0,e-wallet,4.0,1,1
+355,53,Male,Rajshai,2023,Basic,23.0,24.92,5,2,DC,2.0,1,0
+697,26,Other,chattogram,2024,Basic,48.0,62.32,6,1,cod,2.0,0,0
+846,22,Female,Chittagong,2022,Premium,42.0,30.87,2,2,CC,5.0,1,0
+1614,27,Female,Khlna,2024,Premium,11.0,8.98,6,2,credit card,2.0,0,1
+1833,68,Male,chattogram,2023,Premium,4.0,12.73,6,1,Cash on Delivery,3.0,0,1
+1837,59,Female,rajshahi,2024,Standard,13.0,42.23,3,0,DC,5.0,0,0
+370,29,Female,Khulna,2024,Standard,2.0,45.05,3,2,CC,1.0,0,1
+1921,65,Male,SYLHET,2023,Premium,9.0,53.4,5,0,cash on delivery,5.0,1,0
+2684,35,Female,ctg,2024,Premium,5.0,41.37,8,0,Credit Card,2.0,0,0
+2267,66,Male,khulna,2024,Standard,14.0,45.64,7,1,Credit Card,3.0,0,0
+1078,60,Male,Rajshahi,2023,Basic,35.0,26.03,3,1,creditcard,,1,0
+2460,27,Male,Chattogram,2024,Standard,4.0,18.78,10,2,Ewallet,,1,1
+49,47,Female,Dhaka ,2024,Premium,28.0,37.91,11,3,Debit Card,2.0,0,0
+2485,59,Male,DHAKA,2022,Premium,1.0,5.0,5,0,creditcard,3.0,0,0
+949,26,Male,Rajshahi,2024,Basic,34.0,36.68,7,2,Credit Card,4.0,0,0
+2759,49,Male,rajshahi,2023,Basic,25.0,38.13,5,4,Credit Card,5.0,1,1
+1015,53,Female,Dhaka ,2022,Premium,2.0,44.76,3,1,Debit Card,1.0,1,0
+2990,24,Male,DHAKA,2023,Premium,6.0,25.62,3,0,Ewallet,3.0,0,1
+2203,27,Male,Dhaka ,2022,Basic,25.0,59.46,3,2,cash on delivery,5.0,0,0
+820,51,Male,Khulna,2022,Premium,22.0,26.62,8,1,Credit Card,5.0,0,0
+2681,31,Male,dhaka,2024,Standard,3.0,21.4,8,0,ewallet,2.0,1,0
+1179,31,Female,Chittagong,2023,Standard,9.0,41.87,3,1,Debit Card,2.0,1,1
+8,46,Male,dhaka,2022,Basic,1.0,29.13,7,1,DC,3.0,0,1
+2503,26,Male,Chattogram,2024,Premium,13.0,74.62,8,1,E-Wallet,5.0,1,0
+2570,37,Male,Chittagong,2023,Standard,10.0,21.17,5,2,CC,1.0,1,0
+2911,68,Male,DHAKA,2022,Basic,21.0,50.0,9,1,Credit Card,4.0,0,1
+1493,63,Female,,2021,Standard,5.0,14.68,4,0,Ewallet,4.0,0,1
+2187,43,Female,Dhaka,2023,Standard,18.0,14.26,7,2,credit card,3.0,0,0
+2067,42,Male,rajshahi,2021,Standard,1.0,34.26,2,1,ewallet,2.0,0,1
+2812,68,Female,Dhaka,2024,Standard,12.0,37.38,4,1,ewallet,3.0,0,1
+324,23,Female,chattogram,2023,Basic,25.0,44.49,6,0,,1.0,1,0
+83,36,Male,Dhaka,2021,Premium,11.0,35.29,9,3,creditcard,5.0,1,0
+2801,66,Male,sylhet,2024,Standard,6.0,44.69,1,0,debit card,2.0,0,0
+2466,32,Female,Rajshahi,2023,Basic,21.0,21.54,4,1,credit card,4.0,1,1
+356,33,Male,DHAKA,2024,Basic,13.0,14.03,4,0,Cash on Delivery,3.0,1,0
+830,23,Female,Chittagong,2021,Basic,11.0,11.07,2,1,credit card,1.0,0,1
+693,35,Male,DHAKA,2023,Premium,16.0,43.33,6,1,E-Wallet,2.0,0,0
+514,69,Male,Dhka,2021,Standard,28.0,60.42,5,0,COD,5.0,0,0
+2567,22,Male,chattogram,2024,Standard,48.0,49.87,6,0,creditcard,1.0,1,0
+624,60,Male,Khlna,2023,Premium,1.0,16.68,9,0,Credit Card,5.0,0,1
+1358,58,Male,Khulna,2022,Basic,11.0,26.97,6,2,E-Wallet,4.0,1,1
+867,39,Male,Rajshahi,2024,Standard,1.0,39.29,6,0,CC,5.0,0,0
+472,60,Female,Rajshai,2023,Basic,4.0,48.36,5,1,debit card,4.0,1,0
+625,30,Male,SYLHET,2022,Standard,2.0,40.74,2,1,Ewallet,5.0,0,0
+1064,45,Male,Rajshai,2023,Premium,6.0,46.21,5,1,E-Wallet,1.0,0,0
+1445,27,Female,Chattogram,2024,Standard,3.0,59.4,6,0,Debit Card,5.0,0,1
+662,19,Male,Dhaka ,2024,Basic,11.0,25.67,3,1,credit card,1.0,0,1
+2749,39,Female,silhet,2023,Standard,11.0,27.99,2,1,CC,1.0,0,0
+2599,42,Male,Dhaka ,2023,Premium,10.0,36.44,9,3,Credit Card,1.0,1,1
+2930,28,Female,,2023,Standard,10.0,62.78,2,1,debit card,1.0,1,0
+250,61,Male,Sylhet,2022,Basic,23.0,22.26,3,0,cash on delivery,5.0,0,1
+1005,63,Male,sylhet,2023,Basic,2.0,34.88,9,0,debit card,5.0,0,1
+1759,18,Male,Chittagong,2024,Basic,4.0,39.76,11,1,CC,2.0,0,0
+2718,19,Female,Chittagong,2023,Standard,2.0,56.2,4,0,CC,3.0,1,1
+2677,59,Female,DHAKA,2022,Premium,9.0,56.75,8,0,cash on delivery,4.0,0,0
+2167,27,Female,Sylhet,2023,Standard,4.0,49.19,10,1,credit card,5.0,1,0
+1766,68,Female,chattogram,2024,Premium,14.0,19.22,8,0,ewallet,3.0,0,0
+1575,47,Female,rajshahi,2024,Standard,5.0,31.7,7,1,e-wallet,5.0,1,0
+510,42,Other,dhaka,2021,Basic,12.0,50.63,6,0,CC,1.0,1,1
+2783,25,Male,Rajshahi,2021,Basic,7.0,69.16,9,0,CC,3.0,0,0
+1880,24,Male,dhaka,2024,Premium,7.0,43.4,9,0,cash on delivery,1.0,0,1
+2524,56,Male,Chittagong,2022,Basic,4.0,33.4,6,2,CC,1.0,0,1
+2916,25,Male,Chittagong,2022,Basic,5.0,43.49,7,2,e-wallet,5.0,1,1
+237,67,Female,Dhaka ,2024,Standard,5.0,51.88,9,0,DC,,0,0
+2175,56,Female,Khlna,2022,Standard,4.0,51.9,11,0,ewallet,3.0,0,0
+2471,46,Male,rajshahi,2023,Standard,11.0,35.97,8,1,Credit Card,3.0,1,1
+2395,29,Female,Chattogram,2021,Standard,8.0,53.85,5,3,ewallet,5.0,1,0
+2441,45,Female,Chattogram,2024,Standard,5.0,37.27,3,0,creditcard,4.0,1,0
+2269,62,Female,Dhaka ,2023,Standard,3.0,31.47,0,0,debit card,5.0,0,0
+1315,51,Male,Rajshai,2024,Standard,20.0,33.38,5,2,DC,2.0,0,1
+767,23,Male,sylhet,2022,Standard,2.0,36.95,6,0,Credit Card,5.0,0,1
+914,19,Female,dhaka,2024,Basic,48.0,40.93,2,0,credit card,5.0,1,1
+115,30,Female,dhaka,2024,Basic,20.0,55.51,2,0,Ewallet,5.0,0,1
+373,63,Other,ctg,2023,Basic,11.0,64.91,3,1,DC,3.0,0,1
+1308,64,Male,Dhka,2023,Standard,4.0,38.53,8,2,debit card,1.0,0,1
+2915,19,Female,Dhaka,2023,Standard,10.0,31.64,6,1,Cash on Delivery,1.0,1,0
+248,52,Female,Sylhet,2023,Basic,6.0,23.6,5,4,e-wallet,1.0,1,1
+1992,42,Female,Dhaka,2024,Premium,16.0,43.56,9,1,ewallet,3.0,0,0
+2324,59,Female,Dhaka,2021,Standard,8.0,18.05,5,1,CC,2.0,0,1
+310,30,Male,ctg,2021,Basic,3.0,36.27,4,2,debit card,5.0,1,1
+2076,23,Female,Chattogram,2022,Standard,3.0,30.85,6,1,debit card,3.0,0,1
+2208,61,Other,rajshahi,2022,Basic,13.0,32.35,10,1,Debit Card,2.0,0,0
+1438,66,Male,dhaka,2022,Basic,4.0,34.18,6,2,CC,5.0,1,0
+1866,57,Male,Rajshai,2023,Basic,14.0,11.27,3,2,cash on delivery,1.0,0,1
+741,22,Other,ctg,2022,Standard,1.0,34.98,6,2,debit card,3.0,0,1
+2491,24,Female,Khlna,2023,Basic,19.0,52.04,2,1,Ewallet,3.0,0,0
+2739,46,Female,Dhaka ,2023,Basic,3.0,40.67,3,0,creditcard,5.0,0,0
+449,54,Male,Chattogram,2021,Basic,42.0,25.19,8,1,credit card,1.0,1,0
+2624,39,Female,Dhaka,2023,Premium,3.0,31.08,6,1,cod,5.0,1,0
+2989,28,Female,Rajshai,2024,Standard,3.0,32.17,7,1,credit card,3.0,0,0
+787,53,Female,DHAKA,2023,Basic,8.0,7.85,3,0,ewallet,2.0,0,0
+318,68,Female,Dhaka ,2022,Basic,5.0,49.17,3,0,credit card,1.0,0,1
+415,38,Female,,2024,Basic,7.0,53.5,3,1,Ewallet,3.0,0,0
+218,64,Male,Chittagong,2023,Standard,23.0,26.14,12,1,credit card,4.0,1,0
+1267,36,Female,ctg,2023,Premium,7.0,43.03,8,3,ewallet,2.0,1,0
+101,66,Male,Dhaka,2022,Basic,24.0,45.75,7,0,cash on delivery,3.0,0,0
+165,24,Male,,2022,Basic,12.0,13.46,2,0,COD,1.0,1,1
+1938,58,Male,Chattogram,2022,Standard,4.0,17.33,4,1,Credit Card,4.0,1,1
+1595,55,Male,Dhaka ,2024,Basic,8.0,12.57,7,0,debit card,2.0,1,1
+7,57,Female,ctg,2023,Premium,1.0,33.26,4,3,Credit Card,5.0,0,1
+2437,49,Other,dhaka,2023,Standard,1.0,36.67,6,2,Credit Card,5.0,0,0
+1605,46,Male,Dhka,2022,Basic,39.0,34.87,5,0,CC,4.0,0,0
+1919,27,Male,DHAKA,2021,Basic,5.0,34.39,11,1,COD,5.0,1,0
+2995,42,Male,ctg,2021,Standard,26.0,35.65,7,2,Debit Card,4.0,0,0
+2746,66,Other,Dhaka,2021,Basic,14.0,22.57,6,0,Debit Card,3.0,0,1
+306,51,Female,rajshahi,2023,Basic,16.0,24.08,10,2,credit card,5.0,0,0
+2850,51,Male,rajshahi,2024,Basic,9.0,38.73,12,0,credit card,3.0,1,0
+290,56,Female,Chittagong,2022,Basic,24.0,59.45,8,2,Debit Card,4.0,1,0
+2006,68,Female,Dhaka,2022,Premium,43.0,24.89,10,1,credit card,2.0,1,0
+132,47,Female,Khlna,2024,Basic,4.0,31.75,8,0,DC,2.0,0,1
+1703,29,Female,ctg,2023,Premium,13.0,9.03,6,0,E-Wallet,4.0,0,1
+2038,26,Male,silhet,2024,Standard,10.0,20.9,4,0,CC,2.0,0,1
+610,19,Male,dhaka,2023,Basic,1.0,60.34,7,1,COD,1.0,0,1
+2302,63,Male,ctg,2022,Basic,6.0,62.02,6,2,Credit Card,1.0,0,0
+474,20,Female,Chattogram,2022,Basic,6.0,39.71,10,1,Ewallet,1.0,0,0
+50,62,Female,khulna,2024,Standard,20.0,46.3,9,1,E-Wallet,5.0,0,0
+1392,18,Female,DHAKA,2021,Basic,4.0,21.38,6,2,E-Wallet,4.0,1,1
+1928,28,Female,Dhaka ,2022,Standard,22.0,61.9,8,2,CC,4.0,0,0
+2726,66,Male,dhaka,2021,Basic,4.0,20.44,8,0,Cash on Delivery,3.0,0,0
+1660,40,Female,chattogram,2022,Basic,7.0,49.11,13,1,Credit Card,5.0,1,0
+2747,61,Female,Chattogram,2023,Basic,5.0,19.37,3,0,Credit Card,2.0,0,0
+2986,38,Male,Khulna,2024,Standard,44.0,44.61,8,0,credit card,5.0,1,0
+2753,30,Female,Dhka,2024,Basic,8.0,61.12,3,3,DC,4.0,1,1
+1674,19,Male,Dhaka ,2023,Standard,4.0,32.74,9,1,CC,4.0,0,1
+2125,49,Male,Chittagong,2024,Standard,13.0,49.93,10,0,e-wallet,5.0,0,0
+680,43,Female,Chittagong,2024,Standard,4.0,21.4,7,1,DC,3.0,0,0
+1500,65,Male,Dhaka ,2024,Basic,48.0,29.87,3,1,credit card,3.0,0,0
+2241,18,Male,Khulna,2024,Basic,13.0,25.58,7,3,creditcard,2.0,0,1
+1304,26,Female,Sylhet,2024,Standard,39.0,43.31,3,3,cash on delivery,4.0,1,0
+1677,45,Female,Khlna,2022,Standard,13.0,39.19,6,1,e-wallet,3.0,0,1
+1693,25,Other,Khulna,2023,Standard,2.0,31.56,2,1,credit card,5.0,1,0
+644,55,Female,ctg,2022,Basic,48.0,58.39,5,0,creditcard,3.0,1,0
+420,66,Female,Rajshahi,2024,Standard,29.0,38.68,7,3,cod,5.0,0,0
+2495,34,Other,dhaka,2023,Standard,44.0,29.22,4,1,DC,2.0,1,1
+266,60,Male,silhet,2023,Basic,48.0,32.61,3,0,DC,5.0,0,0
+1270,39,Female,DHAKA,2021,Basic,8.0,17.92,12,1,e-wallet,5.0,1,0
+282,25,Male,rajshahi,2023,Premium,1.0,27.37,5,0,credit card,3.0,1,1
+1937,59,Other,sylhet,2022,Standard,8.0,38.93,7,0,creditcard,2.0,1,0
+2110,62,Male,Khulna,2021,Basic,10.0,65.47,7,3,CC,5.0,1,1
+111,57,Female,ctg,2022,Basic,3.0,,9,2,cash on delivery,,0,1
+2413,31,Female,Dhaka,2022,Standard,5.0,26.26,7,0,creditcard,5.0,1,1
+1562,66,Female,Rajshai,2024,Standard,33.0,32.21,6,1,Ewallet,4.0,0,0
+2177,56,Female,khulna,2024,Basic,1.0,9.45,7,0,creditcard,2.0,1,0
+2907,29,Female,Khulna,2023,Basic,1.0,27.78,6,1,credit card,5.0,0,0
+147,35,Male,Dhaka ,2022,Standard,2.0,54.94,6,0,credit card,5.0,1,1
+2173,18,Female,Dhka,2021,Basic,2.0,58.17,9,2,creditcard,2.0,0,0
+2837,28,Male,Khlna,2024,Basic,1.0,42.43,6,0,DC,3.0,0,0
+448,32,Female,ctg,2022,Standard,5.0,30.37,7,0,creditcard,3.0,0,1
+1734,56,Female,silhet,2024,Standard,14.0,57.55,9,0,E-Wallet,3.0,0,0
+1902,30,Female,dhaka,2022,Basic,4.0,41.68,3,0,cash on delivery,5.0,0,0
+927,50,Female,Dhaka,2023,Standard,2.0,45.67,3,2,Cash on Delivery,4.0,0,1
+838,34,Male,Chattogram,2023,Standard,48.0,25.95,5,2,DC,2.0,0,0
+1785,66,Male,Dhka,2024,Standard,48.0,38.41,2,1,e-wallet,3.0,0,0
+557,56,Female,Chittagong,2024,Basic,1.0,52.25,4,1,Ewallet,2.0,1,1
+1016,20,Female,Chittagong,2023,Basic,13.0,39.26,11,2,Cash on Delivery,2.0,1,1
+1311,61,Female,Chattogram,2023,Basic,26.0,43.92,5,2,creditcard,4.0,1,0
+1091,34,Male,Rajshahi,2023,Standard,1.0,54.79,6,1,Debit Card,4.0,0,1
+1568,63,Female,DHAKA,2023,Standard,6.0,25.61,9,1,Debit Card,5.0,1,1
+2139,38,Male,silhet,2024,Standard,26.0,32.24,5,0,Credit Card,1.0,1,0
+17,57,Female,rajshahi,2024,Standard,33.0,35.45,4,3,CC,5.0,0,0
+1968,44,Male,DHAKA,2023,Premium,7.0,28.41,4,0,creditcard,5.0,1,0
+144,47,Male,chattogram,2024,Premium,6.0,45.74,3,2,CC,5.0,1,1
+1942,37,Female,Rajshahi,2023,Basic,1.0,36.42,8,0,Cash on Delivery,1.0,0,1
+1074,54,Male,Rajshahi,2021,Standard,12.0,41.46,5,3,cod,2.0,0,1
+1461,56,Male,Dhka,2024,Basic,20.0,49.67,5,0,E-Wallet,3.0,1,1
+2118,20,Male,Rajshahi,2021,Basic,7.0,48.0,3,2,cod,5.0,1,0
+2486,46,Male,Dhka,2024,Basic,16.0,38.09,4,4,Cash on Delivery,4.0,0,1
+1307,65,Male,dhaka,2022,Standard,48.0,27.38,5,1,DC,3.0,0,0
+1328,24,Male,rajshahi,2024,Premium,34.0,47.11,7,0,CC,1.0,0,0
+315,67,Female,Khulna,2023,Basic,1.0,43.6,5,1,creditcard,2.0,1,1
+311,22,Female,Chattogram,2024,Premium,19.0,25.65,8,0,creditcard,1.0,0,1
+2093,31,Other,Dhaka,2023,Basic,1.0,18.81,4,0,CC,3.0,0,1
+145,56,Male,Dhaka,2024,Standard,9.0,25.32,9,0,Cash on Delivery,2.0,0,0
+2188,48,Female,Dhka,2022,Standard,1.0,52.86,3,0,DC,3.0,1,0
+1198,34,Female,Khlna,2023,Premium,8.0,42.06,7,1,DC,3.0,0,1
+622,64,Male,DHAKA,2021,Premium,14.0,52.99,3,0,credit card,5.0,1,0
+2775,62,Male,Dhka,2023,Basic,3.0,41.29,7,0,CC,5.0,1,1
+2477,51,Female,sylhet,2023,Basic,1.0,46.45,6,1,Cash on Delivery,2.0,0,1
+860,37,Female,rajshahi,2024,Standard,48.0,36.32,3,0,Cash on Delivery,1.0,1,0
+98,38,Male,dhaka,2024,Premium,8.0,47.55,5,1,debit card,3.0,1,1
+1377,50,Male,Dhka,2024,Premium,15.0,32.55,10,0,credit card,4.0,0,0
+2900,40,Male,Khlna,2023,Premium,3.0,30.33,7,0,,3.0,0,1
+1167,25,Female,Dhaka ,2023,Basic,12.0,37.08,5,3,DC,1.0,0,1
+578,36,Female,sylhet,2022,Standard,13.0,,4,0,E-Wallet,4.0,0,1
+1932,26,Male,Khulna,2021,Basic,2.0,24.75,6,1,E-Wallet,4.0,0,1
+254,59,Female,dhaka,2022,Premium,42.0,62.77,5,1,E-Wallet,1.0,1,1
+1045,48,Male,ctg,2021,Basic,3.0,23.91,4,1,Cash on Delivery,3.0,1,0
+1474,49,Male,khulna,2022,Basic,44.0,5.0,8,2,debit card,3.0,0,1
+2123,56,Male,DHAKA,2023,Basic,13.0,22.48,6,2,credit card,4.0,0,0
+939,20,Male,Khlna,2022,Basic,17.0,44.42,5,0,creditcard,2.0,1,0
+2046,23,Male,sylhet,2023,Standard,9.0,19.5,8,1,credit card,3.0,0,0
+859,61,Female,Chittagong,2021,Standard,14.0,48.08,8,1,debit card,3.0,1,1
+87,65,Male,DHAKA,2023,Premium,22.0,5.0,10,1,Debit Card,4.0,1,1
+2421,62,Female,dhaka,2022,Basic,29.0,34.28,7,1,credit card,5.0,0,0
+268,49,Female,DHAKA,2021,Basic,30.0,19.91,3,1,cod,1.0,0,1
+2467,59,Female,chattogram,2023,Basic,44.0,35.75,9,1,E-Wallet,1.0,0,0
+746,42,Male,rajshahi,2022,Basic,21.0,31.34,10,3,CC,4.0,1,1
+1758,46,Male,Sylhet,2022,Basic,12.0,23.72,11,0,E-Wallet,1.0,0,1
+214,34,Female,Chittagong,2021,Standard,7.0,32.86,7,2,CC,4.0,1,0
+1531,56,Female,ctg,2022,Standard,8.0,61.39,8,0,creditcard,2.0,1,0
+394,18,Male,khulna,2023,Basic,2.0,,5,1,debit card,5.0,0,1
+2835,18,Female,Sylhet,2022,Basic,20.0,49.82,6,2,creditcard,2.0,0,1
+1520,50,Male,Rajshahi,2024,Premium,11.0,33.77,5,1,credit card,1.0,0,0
+1789,69,Female,Dhaka,2023,Standard,2.0,37.93,6,3,ewallet,2.0,1,1
+898,20,Female,Dhaka ,2022,Basic,21.0,45.56,1,2,Credit Card,1.0,1,1
+1329,65,Male,Rajshahi,2023,Standard,18.0,37.91,4,1,debit card,2.0,0,0
+126,60,Other,Dhka,2023,Standard,48.0,16.27,5,1,Ewallet,3.0,0,0
+959,56,Female,khulna,2024,Basic,15.0,38.14,5,0,DC,2.0,1,0
+1413,66,Male,Dhaka,2023,Standard,1.0,18.7,9,1,Debit Card,1.0,0,1
+245,62,Male,dhaka,2022,Premium,13.0,42.02,5,1,DC,5.0,1,1
+2035,58,Female,Dhaka,2022,Basic,48.0,27.46,6,0,E-Wallet,5.0,0,0
+1772,23,Male,DHAKA,2021,Basic,4.0,22.03,3,0,credit card,5.0,0,1
+2670,40,Male,Chittagong,2022,Basic,18.0,47.74,5,2,COD,1.0,1,1
+731,69,Male,Chittagong,2022,Standard,20.0,43.56,6,1,Credit Card,5.0,0,0
+1700,47,Female,Dhka,2024,Standard,17.0,43.56,9,1,DC,1.0,1,0
+1882,48,Female,dhaka,2023,Basic,48.0,28.6,3,2,COD,3.0,1,0
+2034,46,Male,khulna,2024,Standard,2.0,40.83,2,4,cash on delivery,4.0,0,1
+872,33,Female,dhaka,2021,Standard,1.0,73.88,5,1,E-Wallet,2.0,1,0
+1761,67,Female,silhet,2023,Standard,7.0,50.12,9,2,credit card,5.0,0,0
+2682,63,Male,Dhaka ,2024,Standard,2.0,37.89,10,3,DC,5.0,1,0
+146,60,Female,Dhaka ,2022,Basic,11.0,48.67,11,1,Credit Card,5.0,0,0
+2468,23,Female,Dhaka,2024,Standard,3.0,39.99,6,1,DC,4.0,1,1
+2083,63,Female,Rajshai,2024,Basic,1.0,45.71,4,1,credit card,5.0,0,1
+1831,67,Male,dhaka,2024,Basic,6.0,42.79,5,1,Credit Card,2.0,1,1
+1489,23,Male,dhaka,2024,Standard,6.0,9.91,8,2,cash on delivery,4.0,0,0
+1612,57,Male,silhet,2021,Standard,29.0,5.0,4,2,E-Wallet,2.0,0,0
+1255,33,Female,rajshahi,2022,Standard,48.0,59.82,8,0,credit card,1.0,1,0
+2031,44,Female,khulna,2022,Basic,48.0,33.44,6,0,creditcard,2.0,1,0
+1696,42,Female,Dhaka,2024,Standard,6.0,55.17,7,0,COD,3.0,1,1
+1594,46,Male,Dhaka ,2023,Premium,23.0,35.31,3,1,debit card,5.0,0,0
+190,41,Female,khulna,2023,Standard,12.0,29.96,6,1,Ewallet,5.0,1,0
+1090,23,Female,Sylhet,2021,Basic,26.0,60.41,3,1,CC,2.0,1,0
+2556,21,Female,Khlna,2023,Basic,1.0,19.39,3,2,Debit Card,4.0,1,1
+1908,28,Male,sylhet,2023,Standard,6.0,50.59,4,0,credit card,4.0,1,0
+1280,65,Female,dhaka,2024,Basic,48.0,33.34,1,0,creditcard,5.0,0,0
+661,61,Female,SYLHET,2023,Standard,18.0,15.57,3,1,creditcard,4.0,0,0
+2631,36,Male,Rajshahi,2022,Premium,12.0,,8,0,Credit Card,4.0,0,0
+176,54,Female,Rajshai,2023,Standard,7.0,29.29,4,2,debit card,3.0,0,0
+2600,53,Male,dhaka,2024,Basic,14.0,36.7,5,1,creditcard,5.0,0,0
+2263,68,Male,DHAKA,2022,Basic,11.0,55.48,5,1,cash on delivery,1.0,1,1
+335,20,Male,DHAKA,2024,Premium,8.0,37.67,3,0,cash on delivery,4.0,1,0
+957,49,Male,dhaka,2023,Standard,18.0,33.04,9,1,debit card,4.0,1,0
+2130,21,Male,rajshahi,2024,Standard,7.0,18.77,4,0,COD,4.0,0,1
+2338,41,Female,Chittagong,2023,Basic,37.0,57.12,5,0,COD,5.0,0,0
+1398,21,Female,DHAKA,2021,Standard,33.0,16.48,7,1,Debit Card,4.0,0,0
+728,57,Female,rajshahi,2022,Standard,32.0,11.04,6,1,COD,3.0,1,0
+1551,29,Female,chattogram,2023,Standard,17.0,16.21,7,0,Credit Card,5.0,1,1
+587,26,Female,,2022,Basic,25.0,57.26,7,2,Credit Card,1.0,0,1
+2889,27,Male,DHAKA,2021,Basic,6.0,19.05,7,2,Credit Card,4.0,1,1
+40,53,Female,rajshahi,2024,Basic,9.0,37.25,4,2,creditcard,3.0,1,1
+2695,21,Male,dhaka,2024,Basic,8.0,44.22,7,3,e-wallet,3.0,1,1
+2459,36,Female,Khlna,2024,Standard,18.0,45.72,4,1,Ewallet,5.0,0,0
+1196,48,Male,Rajshai,2021,Standard,27.0,36.72,7,3,Credit Card,1.0,0,0
+842,57,Male,ctg,2021,Basic,1.0,43.63,10,0,CC,1.0,0,1
+20,66,Female,dhaka,2022,Basic,48.0,19.34,4,0,creditcard,2.0,1,0
+1261,50,Male,Rajshahi,2024,Premium,24.0,45.15,6,2,Credit Card,1.0,1,1
+2952,59,Female,silhet,2022,Standard,3.0,54.15,0,0,Cash on Delivery,5.0,0,1
+1227,64,Female,DHAKA,2022,Basic,2.0,15.26,6,0,cash on delivery,,0,1
+1729,62,Male,Rajshahi,2023,Standard,20.0,34.94,8,2,Debit Card,3.0,1,0
+1861,35,Male,chattogram,2023,Standard,2.0,30.92,2,0,cash on delivery,4.0,1,1
+1850,32,Male,Chittagong,2023,Standard,27.0,39.39,3,2,E-Wallet,1.0,1,0
+1018,23,Female,rajshahi,2024,Basic,6.0,31.34,5,1,creditcard,3.0,0,0
+2666,56,Female,Dhaka ,2023,Premium,1.0,42.23,11,3,ewallet,3.0,1,1
+2032,27,Male,Dhka,2022,Premium,12.0,29.0,5,1,ewallet,3.0,0,0
+1466,37,Female,DHAKA,2024,Basic,28.0,37.23,9,1,DC,5.0,1,0
+539,54,Male,Khulna,2024,Standard,2.0,35.47,9,4,Credit Card,2.0,1,1
+1480,40,Female,Chittagong,2022,Premium,21.0,38.48,6,1,e-wallet,3.0,0,0
+1811,54,Female,dhaka,2024,Standard,6.0,35.26,6,2,e-wallet,1.0,1,1
+788,50,Female,chattogram,2021,Premium,22.0,15.91,2,0,DC,3.0,1,0
+1013,60,Female,Rajshahi,2021,Basic,2.0,22.4,11,0,Debit Card,2.0,0,0
+1896,35,Male,SYLHET,2023,Premium,6.0,43.32,8,1,Ewallet,1.0,0,1
+699,65,Female,Khulna,2023,Basic,4.0,58.12,6,0,E-Wallet,4.0,0,0
+1650,21,Male,dhaka,2023,Premium,2.0,46.36,4,1,e-wallet,4.0,0,1
+2276,47,Female,Chattogram,2023,Premium,6.0,40.64,8,0,CC,2.0,1,0
+960,67,Female,Khulna,2022,Standard,1.0,21.07,4,4,credit card,2.0,0,1
+536,64,Male,Dhka,2024,Basic,2.0,41.58,9,1,cod,4.0,0,1
+55,59,Male,sylhet,2023,Basic,1.0,21.19,5,1,creditcard,4.0,1,0
+502,52,Female,dhaka,2024,Premium,7.0,23.11,4,0,debit card,5.0,0,0
+1362,33,Female,Dhaka,2023,Basic,24.0,30.11,5,1,Credit Card,5.0,0,1
+870,45,Male,ctg,2023,Basic,16.0,43.43,3,2,E-Wallet,3.0,1,1
+2426,58,Male,SYLHET,2021,Standard,40.0,22.9,4,1,,3.0,1,0
+1891,49,Female,Rajshai,2023,Standard,6.0,24.99,2,0,DC,4.0,0,0
+2179,45,Female,Dhaka ,2023,Premium,6.0,38.79,7,2,CC,5.0,0,1
+1060,51,Male,Dhka,2021,Standard,23.0,35.0,7,3,CC,4.0,0,0
+2388,21,Other,Rajshahi,2022,Basic,48.0,51.64,8,2,credit card,3.0,1,0
+1560,41,Female,silhet,2023,Basic,6.0,,5,2,e-wallet,2.0,1,1
+2539,24,Female,Chattogram,2021,Basic,1.0,64.43,5,3,cod,1.0,0,1
+412,37,Male,Dhka,2021,Basic,48.0,17.51,3,2,Credit Card,4.0,1,0
+519,54,Female,DHAKA,2021,Premium,24.0,43.97,5,1,Credit Card,3.0,1,0
+2342,44,Male,khulna,2022,Premium,8.0,58.97,5,0,Credit Card,3.0,1,0
+85,21,Male,Khlna,2021,Standard,2.0,50.14,2,1,Ewallet,3.0,1,1
+507,39,Male,Sylhet,2024,Standard,16.0,67.66,7,1,E-Wallet,1.0,1,0
+1158,39,Female,khulna,2021,Basic,5.0,38.97,1,1,credit card,,1,1
+2332,24,Male,Sylhet,2024,Premium,5.0,24.39,7,1,COD,4.0,1,0
+2716,40,Male,Rajshahi,2023,Premium,15.0,14.97,11,1,Ewallet,4.0,0,0
+1747,19,Female,ctg,2024,Premium,5.0,39.95,9,1,Ewallet,3.0,0,1
+2505,19,Female,ctg,2024,Basic,34.0,22.7,4,1,Credit Card,3.0,1,0
+2830,60,Male,sylhet,2024,Premium,48.0,68.82,9,0,Ewallet,5.0,0,0
+2811,54,Male,Rajshai,2024,Basic,1.0,23.54,6,1,DC,1.0,0,0
+2803,45,Male,Dhka,2024,Standard,1.0,19.05,8,1,e-wallet,3.0,0,0
+2853,65,Male,rajshahi,2022,Premium,2.0,62.99,1,1,DC,2.0,1,1
+685,28,Female,Rajshahi,2023,Basic,12.0,51.56,4,0,Ewallet,4.0,1,1
+2149,47,Male,Dhka,2023,Premium,7.0,57.08,5,0,Credit Card,2.0,0,1
+2502,67,Female,Rajshahi,2022,Standard,29.0,28.91,2,2,debit card,2.0,1,1
+2370,53,Female,,2024,Basic,13.0,28.77,4,1,cash on delivery,3.0,0,1
+2480,36,Male,Khlna,2022,Standard,22.0,5.0,10,0,CC,1.0,1,0
+2382,69,Male,Rajshahi,2022,Basic,1.0,44.16,10,0,creditcard,3.0,0,0
+468,21,Male,Rajshai,2022,Premium,31.0,25.66,2,0,cod,5.0,0,0
+1364,27,Female,dhaka,2024,Basic,3.0,11.33,6,0,E-Wallet,2.0,0,1
+1075,34,Female,rajshahi,2024,Basic,8.0,31.16,3,2,debit card,1.0,0,1
+2258,27,Female,Khlna,2024,Premium,4.0,43.99,10,2,cash on delivery,1.0,1,0
+2935,24,Male,Dhka,2023,Basic,4.0,5.0,8,2,E-Wallet,2.0,0,0
+555,43,Male,ctg,2023,Standard,28.0,30.34,5,1,debit card,3.0,0,0
+168,39,Female,dhaka,2021,Standard,34.0,64.1,8,1,DC,2.0,0,0
+933,19,Male,silhet,2023,Basic,7.0,49.19,3,5,Debit Card,2.0,0,1
+4,21,Female,Dhaka,2023,Basic,23.0,36.84,4,4,COD,4.0,1,0
+1867,20,Male,Rajshai,2023,Standard,17.0,5.0,7,4,Ewallet,2.0,0,0
+704,36,Female,Khulna,2024,Basic,1.0,44.53,7,3,debit card,1.0,0,1
+638,35,Female,Khlna,2023,Basic,2.0,64.82,5,1,E-Wallet,2.0,0,1
+2687,55,Female,Sylhet,2021,Premium,11.0,37.24,8,2,Credit Card,2.0,1,0
+1633,64,Female,Khlna,2023,Basic,3.0,8.31,7,0,credit card,4.0,0,0
+1416,61,Female,Sylhet,2023,Premium,1.0,42.77,5,1,credit card,3.0,1,1
+1011,33,Male,Dhka,2022,Basic,8.0,56.12,4,1,CC,5.0,0,0
+1800,56,Female,DHAKA,2023,Basic,32.0,27.96,5,1,DC,1.0,0,0
+2419,22,Female,rajshahi,2024,Basic,11.0,53.72,5,1,COD,5.0,1,1
+941,57,Male,Dhaka ,2023,Basic,48.0,38.45,12,2,credit card,2.0,0,0
+2975,20,Male,ctg,2022,Basic,27.0,38.28,3,2,credit card,5.0,0,1
+1963,28,Male,Rajshahi,2024,Standard,5.0,49.66,3,0,ewallet,1.0,0,0
+1804,37,Male,silhet,2022,Basic,21.0,45.98,5,1,Ewallet,5.0,1,0
+2027,48,Male,Khulna,2023,Standard,48.0,5.0,8,0,Credit Card,3.0,1,0
+2054,47,Female,Dhaka,2021,Premium,8.0,32.18,7,0,DC,3.0,1,0
+1135,59,Male,Rajshai,2024,Premium,13.0,17.99,10,3,creditcard,1.0,1,0
+2247,46,Male,Khlna,2022,Premium,2.0,37.73,8,4,ewallet,4.0,1,1
+1945,42,Male,Dhka,2022,Standard,11.0,60.16,1,2,cash on delivery,2.0,1,0
+681,20,Female,Dhaka ,2022,Standard,1.0,64.58,10,0,ewallet,4.0,0,1
+2462,18,Female,silhet,2023,Premium,6.0,15.02,4,0,Ewallet,4.0,1,0
+665,24,Male,dhaka,2021,Standard,15.0,63.78,9,1,ewallet,5.0,1,0
+2998,63,Female,Chittagong,2023,Standard,11.0,26.82,10,1,cash on delivery,5.0,0,0
+1199,20,Female,chattogram,2023,Standard,24.0,10.57,3,2,Credit Card,4.0,1,0
+2992,64,Male,ctg,2024,Premium,6.0,44.19,3,1,credit card,3.0,1,1
+2711,51,Female,SYLHET,2021,Standard,18.0,36.34,3,0,Ewallet,,0,0
+2096,58,Male,Sylhet,2024,Standard,36.0,45.4,3,0,cod,4.0,0,0
+392,44,Male,chattogram,2023,Premium,6.0,33.68,4,1,credit card,4.0,0,1
+35,56,Male,Rajshai,2024,Premium,3.0,44.37,5,0,debit card,2.0,0,1
+573,66,Female,chattogram,2024,Basic,18.0,72.81,9,0,Cash on Delivery,4.0,0,1
+1911,35,Female,Khlna,2023,Standard,6.0,52.02,5,3,Credit Card,5.0,1,1
+2613,50,Male,DHAKA,2023,Standard,37.0,,4,0,Credit Card,3.0,1,0
+1924,31,Female,Chittagong,2024,Basic,38.0,5.0,5,1,debit card,3.0,1,1
+2748,58,Male,khulna,2024,Standard,6.0,,6,2,ewallet,5.0,1,0
+1950,56,Female,chattogram,2023,Standard,4.0,41.64,4,2,ewallet,5.0,0,0
+2282,56,Male,Rajshai,2024,Basic,9.0,25.05,3,1,Debit Card,4.0,0,1
+694,64,Male,sylhet,2023,Basic,11.0,59.78,3,2,Ewallet,4.0,0,1
+1801,23,Female,Rajshahi,2024,Basic,8.0,51.83,5,0,debit card,5.0,1,1
+263,47,Female,Khlna,2022,Premium,7.0,39.71,7,1,CC,4.0,0,0
+1046,60,Male,Dhaka ,2023,Standard,5.0,65.29,5,1,CC,4.0,0,0
+965,50,Male,rajshahi,2023,Premium,10.0,39.1,8,0,cash on delivery,5.0,0,0
+1639,42,Male,Chittagong,2021,Standard,9.0,32.43,9,0,DC,4.0,0,0
+2720,19,Male,sylhet,2024,Basic,34.0,41.97,5,1,credit card,2.0,0,0
+1205,61,Female,Rajshai,2024,Standard,16.0,28.04,8,0,e-wallet,2.0,0,0
+68,51,Female,Khulna,2022,Basic,3.0,33.82,3,2,Credit Card,5.0,1,0
+2788,60,Male,Chattogram,2022,Premium,3.0,44.92,5,1,CC,5.0,1,1
+808,39,Female,DHAKA,2024,Basic,11.0,49.84,4,1,Debit Card,2.0,0,1
+1129,51,Male,Rajshai,2023,Standard,2.0,25.14,5,1,Debit Card,3.0,0,1
+1771,50,Female,chattogram,2021,Premium,7.0,31.98,7,2,Credit Card,5.0,0,0
+140,52,Male,ctg,2024,Standard,17.0,31.16,5,2,debit card,3.0,0,0
+1283,31,Female,Chattogram,2023,Premium,5.0,21.28,10,2,creditcard,5.0,0,0
+2078,50,Female,Chittagong,2023,Standard,36.0,28.52,4,1,Credit Card,1.0,0,0
+426,21,Male,DHAKA,2022,Premium,18.0,35.53,4,0,CC,1.0,1,0
+1478,42,Female,chattogram,2023,Basic,11.0,22.6,10,0,debit card,5.0,0,0
+1442,36,Female,chattogram,2024,Basic,9.0,36.0,6,3,,2.0,0,0
+1083,30,Male,silhet,2023,Basic,7.0,27.93,5,0,creditcard,1.0,1,1
+39,41,Male,Rajshai,2023,Standard,13.0,38.03,6,2,cod,4.0,0,0
+1378,35,Male,Khlna,2023,Standard,1.0,31.46,4,1,ewallet,1.0,0,1
+1751,43,Female,Dhaka,2024,Standard,22.0,32.83,4,1,creditcard,5.0,0,0
+424,20,Male,dhaka,2023,Standard,9.0,32.98,8,0,credit card,1.0,0,1
+390,45,Male,DHAKA,2024,Premium,11.0,43.05,10,1,CC,2.0,0,0
+640,22,Male,Khulna,2023,Standard,32.0,49.19,11,2,DC,4.0,0,0
+2737,31,Female,Rajshahi,2023,Standard,4.0,41.4,5,2,DC,3.0,1,0
+37,64,Male,DHAKA,2024,Standard,36.0,20.91,5,3,DC,3.0,1,0
+63,54,Female,Rajshahi,2022,Basic,14.0,65.3,5,2,Ewallet,3.0,1,0
+1322,59,Male,DHAKA,2024,Basic,10.0,50.0,3,1,CC,3.0,1,1
+1004,27,Male,Rajshahi,2023,Basic,12.0,48.26,3,3,Credit Card,3.0,1,1
+100,53,Male,Dhaka ,2022,Premium,17.0,,7,2,Debit Card,1.0,1,0
+2595,65,Male,Rajshai,2023,Basic,15.0,5.0,6,1,CC,3.0,1,1
+789,68,Male,Chittagong,2022,Basic,26.0,35.52,8,0,Cash on Delivery,4.0,0,1
+2887,41,Female,Chattogram,2021,Standard,1.0,40.74,5,0,Ewallet,2.0,1,1
+1731,48,Female,dhaka,2022,Basic,22.0,5.45,4,0,credit card,3.0,0,0
+992,32,Female,Sylhet,2021,Standard,48.0,44.15,9,2,Debit Card,5.0,0,0
+2021,37,Male,Dhaka ,2022,Standard,41.0,,3,2,Ewallet,4.0,0,0
+286,51,Other,chattogram,2023,Premium,27.0,30.41,6,2,Cash on Delivery,2.0,0,0
+150,67,Male,Khlna,2024,Basic,3.0,42.04,3,0,credit card,1.0,0,1
+2954,63,Female,Dhka,2021,Standard,17.0,34.82,3,0,Credit Card,1.0,0,0
+913,63,Female,Chattogram,2024,Standard,4.0,39.75,9,0,credit card,5.0,1,0
+2219,62,Female,Khlna,2024,Premium,1.0,43.43,12,3,credit card,5.0,1,0
+599,63,Male,Rajshahi,2024,Standard,3.0,33.07,2,0,Debit Card,4.0,0,0
+780,20,Female,SYLHET,2022,Premium,3.0,52.64,11,0,DC,1.0,1,1
+65,51,Male,khulna,2022,Premium,15.0,24.84,7,0,Credit Card,2.0,0,0
+2307,56,Male,Dhaka,2023,Premium,34.0,34.25,4,4,e-wallet,2.0,1,0
+1923,37,Male,Dhka,2024,Premium,11.0,,6,1,Ewallet,4.0,0,0
+2396,49,Female,Dhaka,2024,Basic,19.0,36.2,2,1,debit card,3.0,1,1
+321,23,Male,DHAKA,2023,Basic,19.0,26.89,3,2,e-wallet,4.0,0,1
+1002,47,Female,Rajshahi,2024,Standard,1.0,27.18,6,1,cod,3.0,1,0
+2429,27,Female,dhaka,2024,Basic,11.0,44.17,2,1,debit card,2.0,0,0
+2608,48,Female,Sylhet,2021,Standard,38.0,59.0,1,0,DC,1.0,0,0
+2243,40,Female,Sylhet,2024,Standard,3.0,31.15,6,0,Credit Card,3.0,1,1
+480,18,Female,Chattogram,2022,Premium,28.0,64.14,6,3,Credit Card,4.0,0,0
+951,49,Female,silhet,2022,Basic,2.0,28.41,11,1,CC,1.0,0,0
+1763,55,Female,sylhet,2024,Basic,12.0,53.63,8,1,e-wallet,1.0,1,1
+2960,48,Female,silhet,2024,Standard,6.0,47.16,9,0,Credit Card,2.0,0,0
+2321,47,Male,Rajshahi,2023,Basic,30.0,21.79,6,0,credit card,5.0,1,0
+1995,68,Female,dhaka,2021,Standard,3.0,32.02,10,0,Credit Card,5.0,0,1
+981,63,Female,dhaka,2024,Premium,15.0,21.38,7,0,debit card,2.0,1,0
+476,28,Male,Dhaka ,2021,Basic,24.0,41.63,7,1,DC,5.0,0,0
+1702,39,Female,Rajshai,2024,Premium,4.0,28.78,7,2,Debit Card,3.0,0,1
+538,62,Male,Chattogram,2023,Basic,1.0,31.48,5,0,CC,5.0,1,1
+1395,34,Female,Khulna,2023,Standard,13.0,,6,1,Debit Card,1.0,1,1
+2498,54,Female,chattogram,2022,Standard,35.0,43.0,6,0,Credit Card,5.0,1,0
+1133,40,Male,chattogram,2023,Basic,22.0,50.82,7,0,ewallet,3.0,1,0
+1666,26,Male,rajshahi,2022,Standard,12.0,36.45,5,3,Credit Card,3.0,0,0
+829,35,Female,ctg,2024,Standard,17.0,68.24,3,0,credit card,2.0,0,0
+714,18,Male,Dhaka,2023,Standard,17.0,57.69,0,1,Credit Card,2.0,0,1
+678,44,Female,ctg,2023,Standard,46.0,54.6,6,0,DC,2.0,1,0
+2734,25,Male,SYLHET,2021,Basic,5.0,23.66,6,0,debit card,2.0,1,0
+1209,26,Male,Chattogram,2024,Standard,5.0,31.25,7,0,DC,3.0,0,0
+2138,68,Female,Rajshai,2023,Standard,10.0,45.48,4,1,cod,5.0,1,0
+815,45,Female,ctg,2023,Basic,1.0,36.33,6,2,ewallet,2.0,1,1
+1830,39,Male,DHAKA,2022,Standard,18.0,64.46,6,1,creditcard,5.0,0,0
+105,44,Male,sylhet,2024,Basic,2.0,43.46,5,0,E-Wallet,3.0,0,1
+2705,25,Female,khulna,2022,Standard,37.0,34.03,8,2,Debit Card,3.0,0,0
+247,64,Female,khulna,2023,Standard,29.0,44.94,9,0,credit card,3.0,1,0
+1864,44,Male,Dhaka,2021,Standard,23.0,42.42,8,0,,4.0,0,0
+1994,61,Male,ctg,2021,Standard,27.0,12.82,10,1,Credit Card,3.0,0,0
+1625,46,Male,rajshahi,2023,Basic,6.0,14.42,5,2,E-Wallet,5.0,1,1
+2146,61,Female,rajshahi,2023,Standard,17.0,21.04,3,1,debit card,,0,0
+2660,62,Female,Khlna,2022,Standard,19.0,32.19,9,2,ewallet,3.0,0,0
+1127,46,Female,ctg,2023,Basic,23.0,36.54,1,2,COD,1.0,0,0
+698,31,Male,rajshahi,2021,Standard,9.0,5.0,6,0,Credit Card,4.0,0,0
+1566,65,Male,dhaka,2021,Basic,12.0,37.1,10,1,Cash on Delivery,2.0,1,1
+1150,48,Female,khulna,2024,Basic,16.0,36.4,5,0,E-Wallet,1.0,0,0
+1295,38,Male,Dhka,2023,Basic,30.0,27.54,5,1,credit card,1.0,1,1
+771,28,Male,sylhet,2023,Standard,6.0,37.62,6,0,E-Wallet,2.0,0,1
+2798,34,Male,Rajshahi,2023,Standard,3.0,57.2,5,1,Debit Card,2.0,0,1
+2596,28,Male,chattogram,2023,Basic,18.0,51.35,5,0,debit card,1.0,0,1
+2193,42,Female,Khulna,2024,Standard,2.0,34.36,6,0,credit card,2.0,1,0
+1440,31,Female,Chattogram,2022,Standard,33.0,27.91,7,0,Cash on Delivery,1.0,1,0
+600,51,Female,dhaka,2022,Basic,13.0,44.09,6,1,Debit Card,1.0,0,1
+792,38,Female,chattogram,2023,Basic,12.0,42.17,10,3,E-Wallet,4.0,0,1
+2401,44,Female,chattogram,2024,Basic,48.0,42.93,7,2,CC,4.0,1,0
+121,39,Male,Dhaka,2022,Basic,34.0,44.67,6,0,cash on delivery,2.0,0,1
+1636,36,Female,Dhka,2024,Standard,32.0,25.32,5,1,Debit Card,5.0,1,0
+1082,21,Male,Chattogram,2023,Standard,12.0,46.57,9,3,CC,1.0,0,0
+1798,23,Male,ctg,2023,Premium,1.0,69.64,5,0,ewallet,2.0,0,1
+1380,51,Other,chattogram,2024,Basic,9.0,16.13,3,1,ewallet,4.0,0,0
+1320,39,Female,DHAKA,2024,Standard,5.0,45.89,8,2,CC,3.0,0,0
+2384,54,Male,Khlna,2021,Standard,18.0,39.36,8,2,cod,3.0,0,0
+1865,36,Female,Dhaka,2023,Basic,6.0,40.22,3,2,Debit Card,1.0,0,1
+452,62,Male,rajshahi,2024,Standard,13.0,53.55,6,1,creditcard,2.0,0,0
+902,27,Female,khulna,2022,Standard,48.0,36.0,6,0,DC,2.0,0,0
+492,68,Male,silhet,2024,Basic,14.0,26.92,4,2,CC,4.0,1,0
+456,23,Female,chattogram,2024,Basic,30.0,44.67,10,0,creditcard,3.0,0,1
+2376,63,Female,Dhaka,2022,Premium,18.0,27.29,4,1,Debit Card,1.0,0,0
+1588,52,Male,Chattogram,2024,Basic,7.0,28.36,7,1,debit card,3.0,1,1
+2839,61,Male,dhaka,2023,Standard,3.0,18.63,4,0,ewallet,2.0,0,1
+2523,39,Male,chattogram,2021,Standard,17.0,5.0,8,1,credit card,4.0,1,1
+1962,48,Male,chattogram,2023,Standard,22.0,26.11,7,2,Ewallet,5.0,0,0
+2534,31,Male,rajshahi,2022,Premium,15.0,43.18,9,1,Cash on Delivery,2.0,1,0
+1663,59,Male,Chattogram,2021,Basic,3.0,38.84,6,0,Credit Card,3.0,1,1
+550,30,Female,,2022,Basic,12.0,44.02,6,1,CC,,0,0
+732,25,Female,DHAKA,2022,Standard,30.0,37.55,7,0,Cash on Delivery,2.0,1,0
+2856,32,Female,Khulna,2024,Standard,15.0,,3,1,Debit Card,3.0,0,0
+689,62,Male,sylhet,2024,Basic,1.0,33.28,4,1,ewallet,2.0,1,1
+1431,58,Male,silhet,2023,Standard,8.0,33.43,9,2,Credit Card,5.0,0,0
+152,59,Male,rajshahi,2022,Basic,2.0,25.9,3,1,ewallet,1.0,1,1
+751,65,Male,Dhaka,2024,Premium,10.0,20.76,9,2,COD,1.0,0,1
+1229,21,Male,,2024,Premium,27.0,,9,3,Credit Card,5.0,0,0
+1022,58,Female,Dhaka ,2023,Premium,48.0,72.73,7,1,cod,1.0,0,0
+979,67,Female,Rajshahi,2023,Basic,5.0,50.17,5,2,Debit Card,4.0,1,1
+1872,34,Male,Dhaka,2023,Standard,1.0,24.45,8,0,COD,,1,0
+1709,28,Female,Dhaka ,2022,Basic,8.0,19.16,4,2,Credit Card,4.0,0,1
+1326,30,Male,SYLHET,2023,Basic,3.0,24.82,12,3,Credit Card,2.0,0,1
+2283,48,Other,silhet,2024,Standard,7.0,52.19,5,0,Debit Card,3.0,1,0
+1833,68,Male,chattogram,2023,Premium,4.0,12.73,6,1,Cash on Delivery,3.0,0,1
+633,20,Male,,2024,Premium,10.0,43.29,5,1,Ewallet,3.0,0,1
+2088,37,Female,,2022,Premium,1.0,,6,1,e-wallet,3.0,1,0
+2126,47,Female,dhaka,2021,Basic,27.0,37.83,6,0,Debit Card,5.0,0,0
+1449,20,Female,Dhka,2024,Basic,17.0,11.67,9,0,Debit Card,2.0,0,1
+2265,52,Female,sylhet,2024,Basic,8.0,46.03,5,2,ewallet,2.0,0,1
+1765,59,Male,Khulna,2022,Standard,48.0,43.3,14,1,CC,2.0,0,0
+2518,47,Male,ctg,2024,Standard,8.0,35.82,4,3,e-wallet,5.0,1,0
+1544,41,Female,DHAKA,2022,Basic,22.0,14.76,6,1,Credit Card,3.0,1,1
+1628,42,Female,Khulna,2021,Standard,1.0,20.51,3,1,Debit Card,1.0,1,1
+2221,59,Male,DHAKA,2022,Standard,9.0,36.06,9,3,DC,2.0,1,0
+2262,24,Female,Dhaka,2022,Basic,30.0,29.16,3,1,COD,4.0,0,0
+1629,47,Male,SYLHET,2023,Standard,7.0,49.6,4,1,CC,3.0,0,1
+1839,23,Female,Khlna,2023,Standard,14.0,19.13,6,1,CC,2.0,1,1
+1519,64,Female,rajshahi,2023,Standard,1.0,38.09,10,0,Credit Card,5.0,1,0
+2616,24,Male,Khulna,2024,Basic,4.0,67.11,4,0,e-wallet,2.0,1,1
+2961,18,Male,silhet,2023,Standard,2.0,35.65,11,2,Credit Card,4.0,0,1
+2333,46,Female,chattogram,2021,Standard,40.0,30.95,5,2,CC,3.0,1,0
+803,20,Other,dhaka,2023,Basic,7.0,37.93,4,1,Cash on Delivery,4.0,1,1
+1648,52,Male,Dhaka,2024,Premium,9.0,47.59,3,1,Debit Card,4.0,1,0
+1949,33,Male,DHAKA,2022,Basic,39.0,17.72,5,0,credit card,2.0,1,0
+1735,44,Male,Dhaka ,2023,Basic,3.0,29.32,6,2,ewallet,4.0,0,1
+1658,50,Male,Chittagong,2022,Standard,3.0,29.39,6,0,debit card,2.0,0,1
+2515,64,Male,chattogram,2024,Premium,15.0,31.8,2,1,E-Wallet,3.0,0,1
+1383,23,Male,Dhaka ,2024,Standard,1.0,26.31,5,1,debit card,3.0,0,1
+405,29,Male,Dhaka,2022,Basic,12.0,10.02,9,1,Debit Card,3.0,1,1
+1723,43,Male,Dhaka,2023,Basic,48.0,50.03,5,0,cod,4.0,0,0
+1787,44,Male,Dhaka ,2022,Standard,9.0,33.85,5,1,Credit Card,4.0,0,0
+1483,53,Female,DHAKA,2024,Premium,11.0,59.02,8,0,creditcard,4.0,0,0
+2255,35,Female,Chittagong,2024,Standard,4.0,20.34,4,0,DC,1.0,0,1
+1085,67,Male,ctg,2023,Premium,10.0,34.75,4,0,Debit Card,1.0,0,1
+234,60,Male,Dhaka ,2024,Premium,25.0,58.07,7,2,creditcard,1.0,0,0
+2085,56,Female,Khlna,2024,Standard,48.0,25.84,6,1,credit card,2.0,1,0
+2722,44,Male,Dhaka,2023,Premium,25.0,35.69,7,1,Debit Card,1.0,0,1
+1028,39,Female,DHAKA,2024,Basic,5.0,29.7,5,0,Debit Card,3.0,1,1
+1815,46,Male,dhaka,2022,Standard,9.0,63.17,5,1,creditcard,5.0,1,0
+1020,20,Female,ctg,2023,Standard,36.0,22.19,4,2,Credit Card,3.0,0,0
+2703,43,Male,Chittagong,2021,Basic,3.0,49.58,8,3,Credit Card,2.0,0,1
+1010,34,Female,ctg,2021,Standard,37.0,38.08,5,0,Debit Card,1.0,0,1
+2629,60,Female,sylhet,2024,Basic,42.0,42.0,4,2,,2.0,1,0
+747,18,Male,silhet,2023,Basic,10.0,5.0,5,1,Debit Card,4.0,1,0
+1485,48,Male,khulna,2024,Basic,1.0,51.32,3,2,Credit Card,4.0,0,1
+2198,64,Female,Dhka,2024,Standard,8.0,33.29,5,2,E-Wallet,5.0,1,1
+1690,50,Female,Dhaka,2022,Standard,8.0,28.23,10,1,Ewallet,3.0,1,0
+2371,26,Female,chattogram,2024,Standard,6.0,25.77,6,1,CC,5.0,0,0
+2003,22,Male,Rajshai,2023,Basic,11.0,32.8,9,0,credit card,3.0,1,0
+1856,43,Male,Khulna,2023,Standard,25.0,46.21,5,0,e-wallet,5.0,1,0
+1610,54,Female,Dhaka,2023,Basic,2.0,40.99,7,1,COD,1.0,0,0
+78,35,Female,Khulna,2022,Standard,6.0,48.51,7,2,Ewallet,3.0,0,1
+553,43,Female,rajshahi,2022,Standard,22.0,32.39,8,1,credit card,3.0,1,1
+2603,37,Male,Khulna,2022,Standard,20.0,29.96,8,1,Debit Card,3.0,1,0
+2150,34,Female,Khlna,2024,Premium,10.0,22.68,8,0,ewallet,5.0,1,0
+945,63,Male,khulna,2024,Standard,4.0,39.74,5,1,CC,3.0,1,1
+1149,49,Male,rajshahi,2023,Basic,1.0,42.65,5,0,CC,4.0,0,1
+10,41,Female,Dhaka,2022,Basic,9.0,24.57,5,0,creditcard,4.0,1,1
+1154,54,Female,rajshahi,2022,Basic,17.0,23.28,8,0,Cash on Delivery,5.0,1,0
+252,39,Other,ctg,2024,Standard,1.0,39.92,7,1,Debit Card,5.0,0,1
+2174,50,Male,silhet,2022,Basic,21.0,14.34,6,1,debit card,2.0,1,0
+2246,68,Female,Rajshai,2023,Basic,11.0,,9,1,cash on delivery,4.0,0,1
+1808,61,Male,silhet,2023,Basic,5.0,24.1,8,0,COD,1.0,0,0
+69,37,Female,ctg,2022,Basic,32.0,26.08,3,1,CC,2.0,0,0
+1997,25,Female,khulna,2022,Basic,5.0,24.99,11,0,creditcard,1.0,1,1
+953,60,Male,Rajshai,2024,Basic,48.0,54.41,7,0,creditcard,2.0,1,1
+76,27,Male,Rajshai,2024,Premium,6.0,54.25,3,2,DC,5.0,1,0
+1573,66,Female,Rajshahi,2021,Basic,1.0,38.64,5,0,debit card,1.0,0,0
+904,66,Male,,2022,Basic,12.0,33.31,2,0,cod,2.0,0,1
+1988,53,Male,DHAKA,2023,Standard,19.0,28.13,6,0,creditcard,5.0,1,0
+43,37,Female,Khulna,2022,Premium,6.0,57.9,3,3,ewallet,4.0,1,1
+2585,67,Female,Dhaka ,2022,Basic,3.0,6.33,8,1,e-wallet,2.0,0,1
+1148,40,Female,Khlna,2022,Basic,26.0,22.89,2,1,Debit Card,3.0,1,0
+1578,69,Male,Dhaka,2023,Basic,47.0,44.52,2,2,CC,3.0,0,1
+919,29,Female,Rajshahi,2023,Standard,7.0,26.51,2,2,creditcard,5.0,0,1
+1956,47,Male,rajshahi,2023,Standard,48.0,20.42,7,4,CC,3.0,0,0
+1107,24,Female,DHAKA,2023,Standard,7.0,62.67,5,0,Cash on Delivery,2.0,1,0
+130,59,Male,Chittagong,2024,Standard,1.0,42.34,8,3,E-Wallet,1.0,1,1
+908,54,Male,SYLHET,2023,Premium,1.0,19.56,3,1,CC,4.0,1,1
+1366,51,Female,sylhet,2023,Basic,15.0,45.96,6,2,creditcard,5.0,1,0
+2827,21,Female,SYLHET,2022,Standard,27.0,47.76,10,1,DC,4.0,0,0
+235,46,Female,Rajshai,2024,Standard,1.0,26.6,2,2,debit card,5.0,1,0
+327,47,Female,dhaka,2024,Premium,23.0,50.07,2,2,debit card,5.0,0,0
+966,25,Female,Sylhet,2022,Basic,1.0,30.5,6,1,ewallet,4.0,0,1
+1871,68,Other,chattogram,2023,Standard,14.0,38.91,6,0,DC,5.0,0,1
+2106,63,Male,sylhet,2024,Standard,2.0,18.12,7,2,DC,2.0,0,0
+2604,29,Female,khulna,2024,Standard,48.0,24.48,6,2,Debit Card,5.0,1,0
+1661,19,Female,Chittagong,2022,Basic,30.0,51.57,6,1,COD,1.0,0,0
+2196,34,Male,Khlna,2021,Standard,44.0,47.4,4,1,creditcard,4.0,0,0
+2368,61,Male,Dhaka ,2023,Standard,29.0,31.48,3,1,credit card,1.0,1,0
+1347,35,Male,Chattogram,2021,Standard,5.0,24.87,7,2,credit card,4.0,0,1
+2176,28,Female,Khlna,2021,Basic,2.0,55.83,2,0,CC,2.0,0,1
+1617,68,Male,dhaka,2021,Basic,11.0,21.78,4,0,Credit Card,3.0,0,1
+2693,63,Female,khulna,2024,Standard,12.0,42.12,4,2,credit card,3.0,0,1
+1458,42,Female,Rajshai,2021,Standard,4.0,36.73,7,2,CC,3.0,0,1
+1510,42,Male,SYLHET,2022,Standard,11.0,10.54,5,1,E-Wallet,3.0,0,0
+1222,37,Other,chattogram,2023,Basic,12.0,35.73,4,1,creditcard,2.0,0,1
+940,49,Male,Dhaka,2023,Basic,3.0,30.72,4,0,Debit Card,1.0,0,1
+2391,25,Male,Khlna,2024,Basic,19.0,29.54,10,0,E-Wallet,2.0,1,1
+2576,31,Male,Rajshai,2022,Basic,12.0,9.83,7,2,Credit Card,3.0,0,1
+1435,66,Female,ctg,2022,Standard,48.0,13.75,3,2,credit card,5.0,1,0
+1662,39,Female,ctg,2021,Basic,1.0,39.35,4,1,CC,3.0,0,1
+2950,69,Female,Khlna,2021,Premium,10.0,44.53,7,0,Debit Card,1.0,0,0
+1056,32,Male,Chittagong,2024,Standard,18.0,40.49,6,1,Debit Card,2.0,0,0
+988,40,Female,Dhaka,2024,Basic,40.0,42.14,5,1,CC,3.0,0,0
+2253,67,Female,chattogram,2023,Premium,11.0,26.06,5,2,Debit Card,2.0,1,0
+131,59,Female,khulna,2021,Standard,7.0,49.01,5,1,e-wallet,1.0,0,0
+1289,26,Female,Rajshahi,2021,Standard,2.0,30.4,3,0,e-wallet,5.0,0,1
+1954,58,Female,rajshahi,2023,Standard,25.0,26.05,7,0,COD,5.0,0,1
+2373,37,Male,Chittagong,2024,Basic,10.0,29.57,5,1,debit card,2.0,1,0
+2671,47,Female,Khulna,2023,Basic,22.0,20.26,7,0,credit card,5.0,1,0
+2544,58,Male,DHAKA,2024,Basic,39.0,34.75,9,3,E-Wallet,2.0,1,1
+27,62,Male,Dhaka ,2022,Basic,14.0,40.55,3,1,cash on delivery,4.0,1,1
+1722,66,Male,Rajshai,2024,Basic,45.0,32.75,3,1,e-wallet,2.0,1,0
+2562,43,Female,DHAKA,2023,Basic,7.0,29.24,10,0,COD,4.0,1,1
+1306,31,Female,Chattogram,2024,Basic,1.0,19.76,10,2,DC,2.0,1,1
+2367,47,Female,Sylhet,2023,Basic,1.0,42.92,3,1,debit card,1.0,0,1
+849,57,Female,Dhka,2023,Standard,9.0,45.63,9,0,debit card,5.0,1,0
+336,30,Male,Dhaka,2023,Premium,3.0,32.69,12,0,e-wallet,3.0,0,0
+619,40,Male,Chittagong,2022,Premium,2.0,28.18,6,2,credit card,1.0,0,1
+2005,48,Male,Dhaka,2023,Basic,19.0,5.0,2,1,CC,5.0,1,0
+228,26,Male,Dhka,2024,Basic,15.0,45.4,7,0,Ewallet,1.0,1,0
+2762,21,Female,Rajshahi,2021,Standard,3.0,31.88,9,1,creditcard,1.0,0,0
+2955,51,Male,SYLHET,2022,Premium,48.0,37.47,6,1,credit card,5.0,1,0
